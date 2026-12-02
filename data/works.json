@@ -9300,5 +9300,21 @@
     "duration_s": 10
    }
   ]
+ },
+ {
+  "id": 456,
+  "section": "游戏",
+  "title": "Lemur Blocks — pixel-art climbing game",
+  "title_zh": "Lemur Blocks 像素风攀爬游戏",
+  "description": "A pixel-art climbing game: a lemur climbs from the forest to the summit through 33 zones, mining blocks, crafting gear and flying between planets. Free, playable in the browser.",
+  "description_zh": "像素风攀爬游戏：一只狐猴从森林爬到山顶，穿越 33 个区域，挖方块、打造装备、在星球之间飞行。免费，浏览器里能玩",
+  "added": "2026-12-02",
+  "author": "jakalijey1",
+  "url": "https://lemurblocks.heylogram.com",
+  "extra_links": [],
+  "post": "https://x.com/jakalijey1/status/2128199127779492197",
+  "likes": 0,
+  "preview": "assets/gifs/456.gif",
+  "videos": []
  }
 ]
