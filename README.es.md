@@ -5,9 +5,9 @@
 <h3>Lo que la gente creó con Claude Fable 5.2 y que puedes abrir y jugar</h3>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Works](https://img.shields.io/badge/obras-282-6b4eff)](#-juegos)
-[![Demos](https://img.shields.io/badge/demos_en_video-164-ff7a59)](#-demos-en-video)
-[![Links checked](https://img.shields.io/badge/enlaces_revisados-2026--12--03-2ea44f)](#-contribuir)
+[![Works](https://img.shields.io/badge/obras-286-6b4eff)](#-juegos)
+[![Demos](https://img.shields.io/badge/demos_en_video-165-ff7a59)](#-demos-en-video)
+[![Links checked](https://img.shields.io/badge/enlaces_revisados-2026--12--04-2ea44f)](#-contribuir)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · **Español** · [Português](README.pt-BR.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Русский](README.ru.md)
@@ -18,11 +18,11 @@
 
 </div>
 
-282 obras en línea y 164 demos en video hechas con Claude Fable 5.2, enlaces revisados el 2026-12-03. Se actualiza a diario; una ⭐ ayuda.
+286 obras en línea y 165 demos en video hechas con Claude Fable 5.2, enlaces revisados el 2026-12-04. Se actualiza a diario; una ⭐ ayuda.
 
 ## 📑 Contenido
 
-[⭐ Los más queridos](#-los-más-queridos) · [🆕 Recientes](#-recientes) · [🎮 Juegos](#-juegos) 135 · [🌍 Mundos y escenas 3D](#-mundos-y-escenas-3d) 59 · [🧰 Páginas web y herramientas](#-páginas-web-y-herramientas) 67 · [🎬 Animación y cine](#-animación-y-cine) 21 · [📺 Demos en video](#-demos-en-video) 164 · [🤝 Contribuir](#-contribuir)
+[⭐ Los más queridos](#-los-más-queridos) · [🆕 Recientes](#-recientes) · [🎮 Juegos](#-juegos) 138 · [🌍 Mundos y escenas 3D](#-mundos-y-escenas-3d) 60 · [🧰 Páginas web y herramientas](#-páginas-web-y-herramientas) 67 · [🎬 Animación y cine](#-animación-y-cine) 21 · [📺 Demos en video](#-demos-en-video) 165 · [🤝 Contribuir](#-contribuir)
 
 ## ⭐ Los más queridos
 
@@ -82,22 +82,23 @@ Publicados en los últimos 3 días, por número de me gusta.
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://xikhar.github.io/emberwick-demo/"><img src="assets/gifs/440.gif" width="100%" alt="Emberwick — un metroidvania en píxeles"></a><br>
-<b><a href="https://xikhar.github.io/emberwick-demo/">Emberwick — un metroidvania en píxeles</a></b><br>
-<sub>🆕 · <a href="https://x.com/xikhar">@xikhar</a> · ♥ 5.8k · <a href="https://x.com/xikhar/status/2127443467651747840">▶ Video</a></sub><br>
-<sub>Demo jugable de un metroidvania pixelado hecho en un día con Fable 5.2 y fal MCP. Corre en el navegador sin motor de juego, sin librerías y sin sprites: todo es procedural y se renderiza como píxeles en tiempo real con WebGL2.</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://www.spawn.co/@izkimar/serpent-s-sun"><img src="assets/gifs/451.gif" width="100%" alt="Serpent's Sun — un enorme mundo MMORPG de la Edad del Bronce"></a><br>
 <b><a href="https://www.spawn.co/@izkimar/serpent-s-sun">Serpent's Sun — un enorme mundo MMORPG de la Edad del Bronce</a></b><br>
-<sub>🆕 · <a href="https://x.com/Izkimar">@Izkimar</a> · ♥ 3.2k · <a href="https://x.com/Izkimar/status/2127835103841681724">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Izkimar">@Izkimar</a> · ♥ 3.3k · <a href="https://x.com/Izkimar/status/2127835103841681724">▶ Video</a></sub><br>
 <sub>Un mundo MMORPG tan grande que su autor lleva más de 10 horas explorándolo y apenas ha rascado la superficie: Morrowind se cruza con Conan en un mundo de la Edad del Bronce construido sobre las ruinas de una civilización estelar caída, sin caminos marcados ni guías. Hecho con Fable 5.2 + Spawn y jugable en el navegador.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://aphelion.pplx.app"><img src="assets/gifs/439.gif" width="100%" alt="Aphelion Station — un shooter de arena inspirado en Quake 3"></a><br>
-<b><a href="https://aphelion.pplx.app">Aphelion Station — un shooter de arena inspirado en Quake 3</a></b><br>
-<sub>🆕 · <a href="https://x.com/AravSrinivas">@AravSrinivas</a> · ♥ 699 · <a href="https://x.com/AravSrinivas/status/2127435993674641499">▶ Video</a></sub><br>
-<sub>Un shooter de arena para el navegador: te abres paso entre guardias armados por una estación espacial hasta sus cubiertas abiertas, con cuatro armas de energía. Los proyectiles de plasma, el rayo de riel, las estelas de cohetes, los arcos eléctricos y las marcas de quemadura que brillan son shaders en tiempo real. Hecho en Perplexity en modo multiagente, con Fable 5.2 como orquestador y subagentes Gemini Neon, por unos $1240.</sub>
+<a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp"><img src="assets/gifs/446.gif" width="100%" alt="Pachinko Noise Synth — un sintetizador modular de ruido áspero con estética pachinko"></a><br>
+<b><a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp">Pachinko Noise Synth — un sintetizador modular de ruido áspero con estética pachinko</a></b><br>
+<sub><a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 628 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ Video</a></sub><br>
+<sub>Un sintetizador modular de harsh noise llevado al extremo, con visuales exagerados al estilo pachinko e inspirado en la estética hiperbarroca. Totalmente parcheable, con presets aleatorizables y efectos punch-in. Hecho con Fable 5.2, Opus 5.5 y Astra 6.2.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://kevintngo.github.io/last-lantern/"><img src="assets/gifs/459.gif" width="100%" alt="The Last Lantern — un tower defense con estilo de dibujos de los 90"></a><br>
+<b><a href="https://kevintngo.github.io/last-lantern/">The Last Lantern — un tower defense con estilo de dibujos de los 90</a></b><br>
+<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 520 · <a href="https://x.com/kevin_t_ngo/status/2128480691809890782">▶ Video</a></sub><br>
+<sub>Un juego de tower defense que parece una caricatura de los 90, jugable en el navegador. Hecho con fal y Fable 5.2; el prompt está publicado en el repositorio.</sub><br>
+<sub><a href="https://github.com/kevintngo/last-lantern">Código fuente</a></sub>
 </td>
 </tr>
 </table>
@@ -146,7 +147,7 @@ Publicados en los últimos 3 días, por número de me gusta.
 <td width="33%" valign="top">
 <a href="https://xikhar.github.io/emberwick-demo/"><img src="assets/gifs/440.gif" width="100%" alt="Emberwick — un metroidvania en píxeles"></a><br>
 <b><a href="https://xikhar.github.io/emberwick-demo/">Emberwick — un metroidvania en píxeles</a></b><br>
-<sub>🆕 · <a href="https://x.com/xikhar">@xikhar</a> · ♥ 5.8k · <a href="https://x.com/xikhar/status/2127443467651747840">▶ Video</a></sub><br>
+<sub><a href="https://x.com/xikhar">@xikhar</a> · ♥ 5.8k · <a href="https://x.com/xikhar/status/2127443467651747840">▶ Video</a></sub><br>
 <sub>Demo jugable de un metroidvania pixelado hecho en un día con Fable 5.2 y fal MCP. Corre en el navegador sin motor de juego, sin librerías y sin sprites: todo es procedural y se renderiza como píxeles en tiempo real con WebGL2.</sub>
 </td>
 </tr>
@@ -167,7 +168,7 @@ Publicados en los últimos 3 días, por número de me gusta.
 <td width="33%" valign="top">
 <a href="https://www.spawn.co/@izkimar/serpent-s-sun"><img src="assets/gifs/451.gif" width="100%" alt="Serpent's Sun — un enorme mundo MMORPG de la Edad del Bronce"></a><br>
 <b><a href="https://www.spawn.co/@izkimar/serpent-s-sun">Serpent's Sun — un enorme mundo MMORPG de la Edad del Bronce</a></b><br>
-<sub>🆕 · <a href="https://x.com/Izkimar">@Izkimar</a> · ♥ 3.2k · <a href="https://x.com/Izkimar/status/2127835103841681724">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Izkimar">@Izkimar</a> · ♥ 3.3k · <a href="https://x.com/Izkimar/status/2127835103841681724">▶ Video</a></sub><br>
 <sub>Un mundo MMORPG tan grande que su autor lleva más de 10 horas explorándolo y apenas ha rascado la superficie: Morrowind se cruza con Conan en un mundo de la Edad del Bronce construido sobre las ruinas de una civilización estelar caída, sin caminos marcados ni guías. Hecho con Fable 5.2 + Spawn y jugable en el navegador.</sub>
 </td>
 </tr>
@@ -279,13 +280,13 @@ Publicados en los últimos 3 días, por número de me gusta.
 <td width="33%" valign="top">
 <a href="https://thaxnay.com/ramayana/"><img src="assets/gifs/389.gif" width="100%" alt="Ramayana: The Sacred Fires"></a><br>
 <b><a href="https://thaxnay.com/ramayana/">Ramayana: The Sacred Fires</a></b><br>
-<sub><a href="https://x.com/Thaxnay">@Thaxnay</a> · ♥ 985 · <a href="https://x.com/Thaxnay/status/2124574054296219939">▶ Video</a></sub><br>
+<sub><a href="https://x.com/Thaxnay">@Thaxnay</a> · ♥ 982 · <a href="https://x.com/Thaxnay/status/2124574054296219939">▶ Video</a></sub><br>
 <sub>Aventura de acción en tercera persona en la que juegas como Rama: cruzas un valle abierto, proteges a los sabios y descubres secretos. Funciona en el navegador, en ordenador y en móvil.</sub>
 </td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/games.es.md">Ver los 135 →</a></b></p>
+<p align="center"><b><a href="all/games.es.md">Ver los 138 →</a></b></p>
 
 <div align="right"><a href="#-contenido">↑ Volver al contenido</a></div>
 
@@ -348,14 +349,14 @@ Publicados en los últimos 3 días, por número de me gusta.
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/room-at-dawn"><img src="assets/gifs/219.gif" width="100%" alt="Room at Dawn"></a><br>
 <b><a href="https://github.com/Leonxlnx/room-at-dawn">Room at Dawn</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 855 · <a href="https://x.com/LexnLin/status/2120910879361548565">▶ Video</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 856 · <a href="https://x.com/LexnLin/status/2120910879361548565">▶ Video</a></sub><br>
 <sub>Un dormitorio fotorrealista en three.js sin modelos ni texturas prefabricados; todo es código.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/es/prompts/?w=room-at-dawn&ref=gh"><b>✨ Consigue el prompt</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://fable-rover.vercel.app"><img src="assets/gifs/278.gif" width="100%" alt="ER-6 Terrain Explorer — un rover marciano autónomo"></a><br>
 <b><a href="https://fable-rover.vercel.app">ER-6 Terrain Explorer — un rover marciano autónomo</a></b><br>
-<sub><a href="https://x.com/DilumSanjaya">@DilumSanjaya</a> · ♥ 845 · <a href="https://x.com/DilumSanjaya/status/2120561077385867663">▶ Video</a></sub><br>
+<sub><a href="https://x.com/DilumSanjaya">@DilumSanjaya</a> · ♥ 846 · <a href="https://x.com/DilumSanjaya/status/2120561077385867663">▶ Video</a></sub><br>
 <sub>Fable 5.2 diseñó una suspensión rocker-bogie como la de los rovers de la NASA y simuló su conducción por terreno alienígena.</sub>
 </td>
 </tr>
@@ -363,7 +364,7 @@ Publicados en los últimos 3 días, por número de me gusta.
 <td width="33%" valign="top">
 <a href="http://exponential.scottsun.io"><img src="assets/gifs/422.gif" width="100%" alt="Exponential — una nave espacial en primera persona en el navegador"></a><br>
 <b><a href="http://exponential.scottsun.io">Exponential — una nave espacial en primera persona en el navegador</a></b><br>
-<sub><a href="https://x.com/scottstts">@scottstts</a> · ♥ 807 · <a href="https://x.com/scottstts/status/2126411782411427883">▶ Video</a></sub><br>
+<sub><a href="https://x.com/scottstts">@scottstts</a> · ♥ 808 · <a href="https://x.com/scottstts/status/2126411782411427883">▶ Video</a></sub><br>
 <sub>Una experiencia de nave espacial en 3D y primera persona cuya base sentó Fable 5.2 y que neon siguió puliendo. Hecha con WebGPU, iluminación basada en física y acústica espacial, te permite explorar una nave fotorrealista completa de dentro afuera.</sub>
 </td>
 <td width="33%" valign="top">
@@ -428,7 +429,7 @@ Publicados en los últimos 3 días, por número de me gusta.
 <td width="33%" valign="top">
 <a href="https://opengame.io/@ball-zee/a-journey"><img src="assets/gifs/441.gif" width="100%" alt="A Journey — un mundo surfeable dentro de un cilindro de O'Neill"></a><br>
 <b><a href="https://opengame.io/@ball-zee/a-journey">A Journey — un mundo surfeable dentro de un cilindro de O'Neill</a></b><br>
-<sub>🆕 · <a href="https://x.com/KaladinOG">@KaladinOG</a> · ♥ 238 · <a href="https://x.com/KaladinOG/status/2127480224874889592">▶ Video</a></sub><br>
+<sub><a href="https://x.com/KaladinOG">@KaladinOG</a> · ♥ 238 · <a href="https://x.com/KaladinOG/status/2127480224874889592">▶ Video</a></sub><br>
 <sub>Explora desierto, nieve y praderas por el interior de un cilindro de O'Neill, en tabla o con jetpack. three.js + WebGPU, hecho con Claude Fable 5.2 en unos pocos días.</sub>
 </td>
 <td width="33%" valign="top">
@@ -470,7 +471,7 @@ Publicados en los últimos 3 días, por número de me gusta.
 </tr>
 </table>
 
-<p align="center"><b><a href="all/3d-worlds.es.md">Ver los 59 →</a></b></p>
+<p align="center"><b><a href="all/3d-worlds.es.md">Ver los 60 →</a></b></p>
 
 <div align="right"><a href="#-contenido">↑ Volver al contenido</a></div>
 
@@ -566,7 +567,7 @@ Publicados en los últimos 3 días, por número de me gusta.
 <td width="33%" valign="top">
 <a href="https://github.com/deedy/chess-chatarunga"><img src="assets/gifs/420.gif" width="100%" alt="Chatarunga — un motor de ajedrez en Rust sin dependencias"></a><br>
 <b><a href="https://github.com/deedy/chess-chatarunga">Chatarunga — un motor de ajedrez en Rust sin dependencias</a></b><br>
-<sub><a href="https://x.com/deedydas">@deedydas</a> · ♥ 904 · <a href="https://x.com/deedydas/status/2126140365208224057">Publicación</a></sub><br>
+<sub><a href="https://x.com/deedydas">@deedydas</a> · ♥ 901 · <a href="https://x.com/deedydas/status/2126140365208224057">Publicación</a></sub><br>
 <sub>Un motor de ajedrez escrito desde cero en Rust sin dependencias, con ELO 3533, entre los 50 y 100 mejores del mundo. Saca un 37% frente a Stockfish, el motor número uno, y le da jaque mate en el 7% de las partidas. Totalmente de código abierto, hecho con unos $50 de cómputo usando Fable y algunas herramientas más.</sub>
 </td>
 </tr>
@@ -603,13 +604,13 @@ Publicados en los últimos 3 días, por número de me gusta.
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp"><img src="assets/gifs/446.gif" width="100%" alt="Pachinko Noise Synth — un sintetizador modular de ruido áspero con estética pachinko"></a><br>
 <b><a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp">Pachinko Noise Synth — un sintetizador modular de ruido áspero con estética pachinko</a></b><br>
-<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 626 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ Video</a></sub><br>
+<sub><a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 628 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ Video</a></sub><br>
 <sub>Un sintetizador modular de harsh noise llevado al extremo, con visuales exagerados al estilo pachinko e inspirado en la estética hiperbarroca. Totalmente parcheable, con presets aleatorizables y efectos punch-in. Hecho con Fable 5.2, Opus 5.5 y Astra 6.2.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://auden-english-135.netlify.app/"><img src="assets/gifs/281.gif" width="100%" alt="La clase de poesía perdida de Auden de 1941, reconstruida"></a><br>
 <b><a href="https://auden-english-135.netlify.app/">La clase de poesía perdida de Auden de 1941, reconstruida</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 594 · <a href="https://x.com/emollick/status/2121641417483169934">Publicación</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 593 · <a href="https://x.com/emollick/status/2121641417483169934">Publicación</a></sub><br>
 <sub>Fable 5.2 reconstruyó la clase de W. H. Auden, "la más difícil de las humanidades", a partir de un libro poco conocido del Internet Archive y notas dispersas.</sub>
 </td>
 </tr>
@@ -629,7 +630,7 @@ Publicados en los últimos 3 días, por número de me gusta.
 <td width="33%" valign="top">
 <a href="https://www.bubbbly.com/christmas-cards"><img src="assets/gifs/315.gif" width="100%" alt="Christmas Cards: tarjetas de Navidad interactivas"></a><br>
 <b><a href="https://www.bubbbly.com/christmas-cards">Christmas Cards: tarjetas de Navidad interactivas</a></b><br>
-<sub><a href="https://x.com/ann_nnng">@ann_nnng</a> · ♥ 485 · <a href="https://x.com/ann_nnng/status/2122283549000712249">▶ Video</a></sub><br>
+<sub><a href="https://x.com/ann_nnng">@ann_nnng</a> · ♥ 486 · <a href="https://x.com/ann_nnng/status/2122283549000712249">▶ Video</a></sub><br>
 <sub>Un conjunto de tarjetas de Navidad interactivas, como un gato con bufanda roja en un alféizar viendo caer la nieve.</sub>
 </td>
 </tr>
@@ -651,7 +652,7 @@ Publicados en los últimos 3 días, por número de me gusta.
 <td width="33%" valign="top">
 <a href="https://gsplan.org"><img src="assets/gifs/206.gif" width="100%" alt="Vista de asientos de Galatasaray"></a><br>
 <b><a href="https://gsplan.org">Vista de asientos de Galatasaray</a></b><br>
-<sub><a href="https://x.com/molenbeek84">@molenbeek84</a> · ♥ 430 · <a href="https://x.com/molenbeek84/status/2120847639411331097">Publicación</a></sub><br>
+<sub><a href="https://x.com/molenbeek84">@molenbeek84</a> · ♥ 429 · <a href="https://x.com/molenbeek84/status/2120847639411331097">Publicación</a></sub><br>
 <sub>Mira la vista de la cancha desde cada sector del RAMS Park antes de comprar un boleto.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/es/prompts/?w=galatasaray-seat-view&ref=gh"><b>✨ Consigue el prompt</b></a></sub>
 </td>
@@ -690,8 +691,14 @@ Publicados en los últimos 3 días, por número de me gusta.
 <td width="33%" valign="top">
 <a href="https://github.com/amirmushichge/shred-kit"><img src="assets/gifs/269.gif" width="100%" alt="Plantilla de trituración de papel Shred Kit"></a><br>
 <b><a href="https://github.com/amirmushichge/shred-kit">Plantilla de trituración de papel Shred Kit</a></b><br>
-<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 444 · <a href="https://x.com/AmirMushich/status/2121339167800213934">▶ Video</a></sub><br>
+<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 445 · <a href="https://x.com/AmirMushich/status/2121339167800213934">▶ Video</a></sub><br>
 <sub>Un reel de 8 segundos de papel triturado hecho con Fable 5.2 y Blender, compartido como plantilla gratuita.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/Leonxlnx/mechanical-moon"><img src="assets/gifs/336.gif" width="100%" alt="Mechanical Moon"></a><br>
+<b><a href="https://github.com/Leonxlnx/mechanical-moon">Mechanical Moon</a></b><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 361 · <a href="https://x.com/LexnLin/status/2122823164635881853">▶ Video</a></sub><br>
+<sub>Un corto procedural de Blender de 45 segundos: una luna partida con una megaestructura dorada de relojería dentro, construida solo con scripts de Python y renderizada en EEVEE.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/pelican-riding-a-bicycle"><img src="assets/gifs/150.gif" width="100%" alt="The Pelican, Tired of the Road"></a><br>
@@ -700,12 +707,6 @@ Publicados en los últimos 3 días, por número de me gusta.
 <sub>Una película de 60 segundos con aspecto de pintura a mano sobre el pelícano de la prueba SVG. Un archivo HTML; cada píxel y cada sonido es código.</sub><br>
 <sub><a href="https://github.com/ChetasLua/mona-lisa-js">Mona Lisa in JS</a></sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/es/prompts/?w=the-pelican-tired-of-the-road&ref=gh"><b>✨ Consigue el prompt</b></a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/Leonxlnx/mechanical-moon"><img src="assets/gifs/336.gif" width="100%" alt="Mechanical Moon"></a><br>
-<b><a href="https://github.com/Leonxlnx/mechanical-moon">Mechanical Moon</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 359 · <a href="https://x.com/LexnLin/status/2122823164635881853">▶ Video</a></sub><br>
-<sub>Un corto procedural de Blender de 45 segundos: una luna partida con una megaestructura dorada de relojería dentro, construida solo con scripts de Python y renderizada en EEVEE.</sub>
 </td>
 </tr>
 <tr>
@@ -718,7 +719,7 @@ Publicados en los últimos 3 días, por número de me gusta.
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/Ri6CzrAWoVdyGTTrpwMW44"><img src="assets/gifs/434.gif" width="100%" alt="Momotaro — un corto estilo anime sin generación de vídeo"></a><br>
 <b><a href="https://claude.ai/artifact/Ri6CzrAWoVdyGTTrpwMW44">Momotaro — un corto estilo anime sin generación de vídeo</a></b><br>
-<sub><a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 324 · <a href="https://x.com/nakazakifam/status/2126487354131275887">▶ Video</a></sub><br>
+<sub><a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 325 · <a href="https://x.com/nakazakifam/status/2126487354131275887">▶ Video</a></sub><br>
 <sub>Un corto estilo anime que cuenta la historia de Momotaro en varias escenas, hecho sin ninguna IA de generación de vídeo. Los fondos están construidos en 3D con capas de celuloide colocadas en el espacio, y el fuego, el vapor y la luz se dibujan con código. Hecho con Claude Code (Opus 5.5 / Fable 5.2) y three.js.</sub>
 </td>
 <td width="33%" valign="top">
@@ -966,7 +967,7 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-demos.es.md">Ver los 164 →</a></b></p>
+<p align="center"><b><a href="all/video-demos.es.md">Ver los 165 →</a></b></p>
 
 ## 🤝 Contribuir
 
@@ -986,8 +987,8 @@ Todas las obras pertenecen a sus creadores. Este repositorio solo las indexa, co
 
 ## 📰 Novedades
 
+- **2026-12-04**: +4 obras y +1 demos en video.
 - **2026-12-03**: +5 obras y +0 demos en video.
 - **2026-12-02**: +4 obras y +3 demos en video.
 - **2026-12-01**: +9 obras y +1 demos en video.
-- **2026-11-30**: +11 obras y +3 demos en video.
 - **2026-11-10**: Primera versión: 57 obras + 61 demos en video, cada una con vista previa en GIF.

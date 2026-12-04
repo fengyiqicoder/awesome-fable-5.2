@@ -1,4 +1,4 @@
-# 🌍 3D Worlds & Scenes · all 59
+# 🌍 3D Worlds & Scenes · all 60
 
 [← Back to the main list](../README.md) · **English** · [简体中文](3d-worlds.zh-CN.md) · [繁體中文](3d-worlds.zh-TW.md) · [日本語](3d-worlds.ja.md) · [한국어](3d-worlds.ko.md) · [Español](3d-worlds.es.md) · [Português](3d-worlds.pt-BR.md) · [Français](3d-worlds.fr.md) · [Deutsch](3d-worlds.de.md) · [Русский](3d-worlds.ru.md)
 
@@ -61,14 +61,14 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/room-at-dawn"><img src="../assets/gifs/219.gif" width="100%" alt="Room at Dawn"></a><br>
 <b><a href="https://github.com/Leonxlnx/room-at-dawn">Room at Dawn</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 855 · <a href="https://x.com/LexnLin/status/2120910879361548565">▶ Video</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 856 · <a href="https://x.com/LexnLin/status/2120910879361548565">▶ Video</a></sub><br>
 <sub>A photoreal bedroom in three.js with no pre-made models or textures; everything is code.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/prompts/?w=room-at-dawn&ref=gh"><b>✨ Get the prompt</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://fable-rover.vercel.app"><img src="../assets/gifs/278.gif" width="100%" alt="ER-6 Terrain Explorer — a self-driving Mars rover"></a><br>
 <b><a href="https://fable-rover.vercel.app">ER-6 Terrain Explorer — a self-driving Mars rover</a></b><br>
-<sub><a href="https://x.com/DilumSanjaya">@DilumSanjaya</a> · ♥ 845 · <a href="https://x.com/DilumSanjaya/status/2120561077385867663">▶ Video</a></sub><br>
+<sub><a href="https://x.com/DilumSanjaya">@DilumSanjaya</a> · ♥ 846 · <a href="https://x.com/DilumSanjaya/status/2120561077385867663">▶ Video</a></sub><br>
 <sub>Fable 5.2 designed a rocker-bogie suspension like NASA's Mars rovers, then simulated it driving over alien terrain.</sub>
 </td>
 </tr>
@@ -76,7 +76,7 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <td width="33%" valign="top">
 <a href="http://exponential.scottsun.io"><img src="../assets/gifs/422.gif" width="100%" alt="Exponential — a first-person spaceship in the browser"></a><br>
 <b><a href="http://exponential.scottsun.io">Exponential — a first-person spaceship in the browser</a></b><br>
-<sub><a href="https://x.com/scottstts">@scottstts</a> · ♥ 807 · <a href="https://x.com/scottstts/status/2126411782411427883">▶ Video</a></sub><br>
+<sub><a href="https://x.com/scottstts">@scottstts</a> · ♥ 808 · <a href="https://x.com/scottstts/status/2126411782411427883">▶ Video</a></sub><br>
 <sub>A first-person 3D spaceship experience that Fable 5.2 laid the foundation for and neon kept polishing. Built with WebGPU, physically based lighting and spatial acoustics, it lets you explore a complete photorealistic ship from the inside out.</sub>
 </td>
 <td width="33%" valign="top">
@@ -141,7 +141,7 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <td width="33%" valign="top">
 <a href="https://opengame.io/@ball-zee/a-journey"><img src="../assets/gifs/441.gif" width="100%" alt="A Journey — a surfable world inside an O'Neill cylinder"></a><br>
 <b><a href="https://opengame.io/@ball-zee/a-journey">A Journey — a surfable world inside an O'Neill cylinder</a></b><br>
-<sub>🆕 · <a href="https://x.com/KaladinOG">@KaladinOG</a> · ♥ 238 · <a href="https://x.com/KaladinOG/status/2127480224874889592">▶ Video</a></sub><br>
+<sub><a href="https://x.com/KaladinOG">@KaladinOG</a> · ♥ 238 · <a href="https://x.com/KaladinOG/status/2127480224874889592">▶ Video</a></sub><br>
 <sub>Explore desert, snow and meadows on the inside of an O'Neill cylinder, on a board or a jetpack. three.js + WebGPU, built with Claude Fable 5.2 over a few days.</sub>
 </td>
 <td width="33%" valign="top">
@@ -185,14 +185,14 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <td width="33%" valign="top">
 <a href="https://zalo.github.io/LanternTown/town/"><img src="../assets/gifs/404.gif" width="100%" alt="LanternTown: a lantern-lit town square"></a><br>
 <b><a href="https://zalo.github.io/LanternTown/town/">LanternTown: a lantern-lit town square</a></b><br>
-<sub><a href="https://x.com/makeshifted">@makeshifted</a> · ♥ 194 · <a href="https://x.com/makeshifted/status/2125331267512377844">Post</a></sub><br>
+<sub><a href="https://x.com/makeshifted">@makeshifted</a> · ♥ 196 · <a href="https://x.com/makeshifted/status/2125331267512377844">Post</a></sub><br>
 <sub>An experimental three.js town square. Every asset is parametrically defined and the lighting is baked into vertex colors, so it runs light.</sub><br>
 <sub><a href="https://github.com/zalo/LanternTown">Source</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://starknightt.github.io/sky-islands"><img src="../assets/gifs/411.gif" width="100%" alt="Sky Islands — fly through floating islands above a sea of clouds"></a><br>
 <b><a href="https://starknightt.github.io/sky-islands">Sky Islands — fly through floating islands above a sea of clouds</a></b><br>
-<sub><a href="https://x.com/prasenx">@prasenx</a> · ♥ 169 · <a href="https://x.com/prasenx/status/2125637810011201981">▶ Video</a></sub><br>
+<sub><a href="https://x.com/prasenx">@prasenx</a> · ♥ 170 · <a href="https://x.com/prasenx/status/2125637810011201981">▶ Video</a></sub><br>
 <sub>Floating islands, waterfalls and a sea of clouds you can fly through. The whole thing is a single HTML file under 100 KB.</sub><br>
 <sub><a href="https://github.com/StarKnightt/sky-islands">Source</a></sub>
 </td>
@@ -274,7 +274,7 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <td width="33%" valign="top">
 <a href="https://tbm-teardown.pages.dev/"><img src="../assets/gifs/447.gif" width="100%" alt="TBM Teardown — an exploded 3D view of a tunnel boring machine"></a><br>
 <b><a href="https://tbm-teardown.pages.dev/">TBM Teardown — an exploded 3D view of a tunnel boring machine</a></b><br>
-<sub>🆕 · <a href="https://x.com/miles_mazy">@miles_mazy</a> · ♥ 66 · <a href="https://x.com/miles_mazy/status/2127747957340385589">▶ Video</a></sub><br>
+<sub><a href="https://x.com/miles_mazy">@miles_mazy</a> · ♥ 66 · <a href="https://x.com/miles_mazy/status/2127747957340385589">▶ Video</a></sub><br>
 <sub>An interactive exploded view of the EPB-6280 tunnel boring machine you can rotate and take apart layer by layer, made for the author's kid after a subway museum visit. Fable 5.2 + three.js.</sub>
 </td>
 <td width="33%" valign="top">
@@ -286,7 +286,7 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <td width="33%" valign="top">
 <a href="https://airsup.ai/lab/bridge-layer"><img src="../assets/gifs/415.gif" width="100%" alt="Bridge Layer — a bridge-laying machine you can take apart"></a><br>
 <b><a href="https://airsup.ai/lab/bridge-layer">Bridge Layer — a bridge-laying machine you can take apart</a></b><br>
-<sub><a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 47 · <a href="https://x.com/konstantinsaifo/status/2126074879992570105">▶ Video</a></sub><br>
+<sub><a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 48 · <a href="https://x.com/konstantinsaifo/status/2126074879992570105">▶ Video</a></sub><br>
 <sub>An armoured bridge layer Fable 5.2 designed part by part, 4,370 parts in all. Take it apart, set the river gap, then watch it lay a 26 m bridge from bank to bank.</sub>
 </td>
 </tr>
@@ -392,20 +392,26 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <sub><a href="https://fablelist.000ooo.ooo/prompts/?w=hx-6-hexapod-three-worlds&ref=gh"><b>✨ Get the prompt</b></a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://madebysourasith-sudo.github.io/lantern-night-v2/"><img src="../assets/gifs/464.gif" width="100%" alt="Hongdeng — a three.js landing page you can walk inside"></a><br>
+<b><a href="https://madebysourasith-sudo.github.io/lantern-night-v2/">Hongdeng — a three.js landing page you can walk inside</a></b><br>
+<sub>🆕 · <a href="https://x.com/titepommee">@titepommee</a> · ♥ 11 · <a href="https://x.com/titepommee/status/2128544640332865581">▶ Video</a></sub><br>
+<sub>A walkable three.js landing page with red lanterns, a temple bell and sky lanterns over the clouds. Watercolor concept first, Fable 5.2 for the first pass, Opus 5.5 to refine.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://zondark.com"><img src="../assets/gifs/033.gif" width="100%" alt="One-way Trip to a Black Hole"></a><br>
 <b><a href="https://zondark.com">One-way Trip to a Black Hole</a></b><br>
 <sub><a href="https://x.com/ZondarkAI">@ZondarkAI</a> · ♥ 9 · <a href="https://x.com/ZondarkAI/status/2120106341423571097">▶ Video</a></sub><br>
 <sub>A personal site rebuilt as a scroll journey from Earth to a black hole.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/prompts/?w=one-way-trip-to-a-black-hole&ref=gh"><b>✨ Get the prompt</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://madebysourasith-sudo.github.io/red-wing-jet/"><img src="../assets/gifs/265.gif" width="100%" alt="Red Wing private jet"></a><br>
 <b><a href="https://madebysourasith-sudo.github.io/red-wing-jet/">Red Wing private jet</a></b><br>
 <sub><a href="https://x.com/titepommee">@titepommee</a> · ♥ 8 · <a href="https://x.com/titepommee/status/2121259736217911357">▶ Video</a></sub><br>
 <sub>Walk around the jet, click the door, the stairs come down and you step in: lounge, bedroom, even the bathroom.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://davinci-mechanics.vercel.app/"><img src="../assets/gifs/289.gif" width="100%" alt="Da Vinci's Living Codex"></a><br>
 <b><a href="https://davinci-mechanics.vercel.app/">Da Vinci's Living Codex</a></b><br>
@@ -420,6 +426,8 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <sub>~20,000 orbiting asteroids; it keeps adding rocks until your device drops below 30 fps.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/prompts/?w=belt-stress-test&ref=gh"><b>✨ Get the prompt</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/BCDCNHRTq3y9W4Px3xc4DN"><img src="../assets/gifs/030.gif" width="100%" alt="A Hamlet on a Giant Snail"></a><br>
 <b><a href="https://claude.ai/artifact/BCDCNHRTq3y9W4Px3xc4DN">A Hamlet on a Giant Snail</a></b><br>
@@ -427,8 +435,6 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <sub>"Bring a 3D castle to life in an HTML file." Hand-written WebGL2, no libraries, ~5,500 trees, day/night cycle.</sub><br>
 <sub><a href="https://x.com/L34342Lin/status/2120030246108066195">📝 Creator's prompt (free)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/UqU4w7jSr6pzF2McsbyQjJ"><img src="../assets/gifs/031.gif" width="100%" alt="Wooden Pagoda Transformation"></a><br>
 <b><a href="https://claude.ai/artifact/UqU4w7jSr6pzF2McsbyQjJ">Wooden Pagoda Transformation</a></b><br>

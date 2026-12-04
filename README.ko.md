@@ -5,9 +5,9 @@
 <h3>Claude Fable 5.2로 만든, 바로 열어 즐길 수 있는 작품들</h3>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Works](https://img.shields.io/badge/작품-282-6b4eff)](#-게임)
-[![Demos](https://img.shields.io/badge/영상_데모-164-ff7a59)](#-영상-데모)
-[![Links checked](https://img.shields.io/badge/링크_확인-2026--12--03-2ea44f)](#-기여하기)
+[![Works](https://img.shields.io/badge/작품-286-6b4eff)](#-게임)
+[![Demos](https://img.shields.io/badge/영상_데모-165-ff7a59)](#-영상-데모)
+[![Links checked](https://img.shields.io/badge/링크_확인-2026--12--04-2ea44f)](#-기여하기)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · **한국어** · [Español](README.es.md) · [Português](README.pt-BR.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Русский](README.ru.md)
@@ -18,11 +18,11 @@
 
 </div>
 
-Claude Fable 5.2로 만든 작품 282개와 영상 데모 164개, 링크는 2026-12-03에 모두 확인. 매일 업데이트되니 도움이 되면 ⭐ 눌러 주세요.
+Claude Fable 5.2로 만든 작품 286개와 영상 데모 165개, 링크는 2026-12-04에 모두 확인. 매일 업데이트되니 도움이 되면 ⭐ 눌러 주세요.
 
 ## 📑 목차
 
-[⭐ 가장 사랑받은 작품](#-가장-사랑받은-작품) · [🆕 최신](#-최신) · [🎮 게임](#-게임) 135 · [🌍 3D 월드와 장면](#-3d-월드와-장면) 59 · [🧰 웹 페이지와 도구](#-웹-페이지와-도구) 67 · [🎬 애니메이션과 영상](#-애니메이션과-영상) 21 · [📺 영상 데모](#-영상-데모) 164 · [🤝 기여하기](#-기여하기)
+[⭐ 가장 사랑받은 작품](#-가장-사랑받은-작품) · [🆕 최신](#-최신) · [🎮 게임](#-게임) 138 · [🌍 3D 월드와 장면](#-3d-월드와-장면) 60 · [🧰 웹 페이지와 도구](#-웹-페이지와-도구) 67 · [🎬 애니메이션과 영상](#-애니메이션과-영상) 21 · [📺 영상 데모](#-영상-데모) 165 · [🤝 기여하기](#-기여하기)
 
 ## ⭐ 가장 사랑받은 작품
 
@@ -82,22 +82,23 @@ Claude Fable 5.2로 만든 작품 282개와 영상 데모 164개, 링크는 2026
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://xikhar.github.io/emberwick-demo/"><img src="assets/gifs/440.gif" width="100%" alt="Emberwick — 픽셀 메트로배니아"></a><br>
-<b><a href="https://xikhar.github.io/emberwick-demo/">Emberwick — 픽셀 메트로배니아</a></b><br>
-<sub>🆕 · <a href="https://x.com/xikhar">@xikhar</a> · ♥ 5.8k · <a href="https://x.com/xikhar/status/2127443467651747840">▶ 영상</a></sub><br>
-<sub>Fable 5.2와 fal MCP로 하루 만에 만든 플레이 가능한 픽셀 메트로배니아 데모. 게임 엔진도, 라이브러리도, 스프라이트도 없이 브라우저에서 돌아간다. 모든 것이 절차적으로 생성되고 WebGL2로 실시간 픽셀 렌더링된다.</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://www.spawn.co/@izkimar/serpent-s-sun"><img src="assets/gifs/451.gif" width="100%" alt="Serpent's Sun — 거대한 청동기 시대 MMORPG 세계"></a><br>
 <b><a href="https://www.spawn.co/@izkimar/serpent-s-sun">Serpent's Sun — 거대한 청동기 시대 MMORPG 세계</a></b><br>
-<sub>🆕 · <a href="https://x.com/Izkimar">@Izkimar</a> · ♥ 3.2k · <a href="https://x.com/Izkimar/status/2127835103841681724">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Izkimar">@Izkimar</a> · ♥ 3.3k · <a href="https://x.com/Izkimar/status/2127835103841681724">▶ 영상</a></sub><br>
 <sub>제작자가 10시간 넘게 탐험하고도 겉만 훑었을 만큼 넓은 MMORPG 세계. 모로윈드와 코난 더 바바리안을 섞은 듯한, 몰락한 성간 문명의 폐허 위에 세워진 청동기 시대 세계로, 정해진 길도 친절한 안내도 없습니다. Fable 5.2 + Spawn으로 만들었고 브라우저에서 플레이할 수 있습니다.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://aphelion.pplx.app"><img src="assets/gifs/439.gif" width="100%" alt="Aphelion Station — Quake 3에서 영감을 받은 아레나 슈터"></a><br>
-<b><a href="https://aphelion.pplx.app">Aphelion Station — Quake 3에서 영감을 받은 아레나 슈터</a></b><br>
-<sub>🆕 · <a href="https://x.com/AravSrinivas">@AravSrinivas</a> · ♥ 699 · <a href="https://x.com/AravSrinivas/status/2127435993674641499">▶ 영상</a></sub><br>
-<sub>브라우저 아레나 슈터. 우주 정거장 안에서 무장 경비병과 싸우며 탁 트인 갑판까지 나아간다. 에너지 무기는 네 가지. 플라즈마 탄, 레일 빔, 로켓 궤적, 아크 번개, 빛나는 그을음 자국까지 모두 실시간 셰이더다. Perplexity의 멀티 에이전트 모드에서 Fable 5.2가 오케스트레이터, Gemini Neon이 서브에이전트를 맡아 제작했고 비용은 약 $1240.</sub>
+<a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp"><img src="assets/gifs/446.gif" width="100%" alt="Pachinko Noise Synth — 파친코 스타일 비주얼의 하시 노이즈 모듈러 신스"></a><br>
+<b><a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp">Pachinko Noise Synth — 파친코 스타일 비주얼의 하시 노이즈 모듈러 신스</a></b><br>
+<sub><a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 628 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ 영상</a></sub><br>
+<sub>하이퍼바로크 미학에서 영감을 받은 과하게 튀긴 듯한 하시 노이즈 모듈러 신시사이저로, 과장된 파친코 스타일 비주얼이 붙어 있습니다. 자유롭게 패치할 수 있고 프리셋 랜덤화와 펀치인 이펙트도 지원합니다. Fable 5.2, Opus 5.5, Astra 6.2로 제작.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://kevintngo.github.io/last-lantern/"><img src="assets/gifs/459.gif" width="100%" alt="The Last Lantern — 90년대 만화풍 타워 디펜스"></a><br>
+<b><a href="https://kevintngo.github.io/last-lantern/">The Last Lantern — 90년대 만화풍 타워 디펜스</a></b><br>
+<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 520 · <a href="https://x.com/kevin_t_ngo/status/2128480691809890782">▶ 영상</a></sub><br>
+<sub>90년대 만화처럼 보이는 타워 디펜스 게임으로, 브라우저에서 플레이할 수 있습니다. fal과 Fable 5.2로 만들었고 프롬프트는 저장소에 공개되어 있습니다.</sub><br>
+<sub><a href="https://github.com/kevintngo/last-lantern">소스 코드</a></sub>
 </td>
 </tr>
 </table>
@@ -146,7 +147,7 @@ Claude Fable 5.2로 만든 작품 282개와 영상 데모 164개, 링크는 2026
 <td width="33%" valign="top">
 <a href="https://xikhar.github.io/emberwick-demo/"><img src="assets/gifs/440.gif" width="100%" alt="Emberwick — 픽셀 메트로배니아"></a><br>
 <b><a href="https://xikhar.github.io/emberwick-demo/">Emberwick — 픽셀 메트로배니아</a></b><br>
-<sub>🆕 · <a href="https://x.com/xikhar">@xikhar</a> · ♥ 5.8k · <a href="https://x.com/xikhar/status/2127443467651747840">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/xikhar">@xikhar</a> · ♥ 5.8k · <a href="https://x.com/xikhar/status/2127443467651747840">▶ 영상</a></sub><br>
 <sub>Fable 5.2와 fal MCP로 하루 만에 만든 플레이 가능한 픽셀 메트로배니아 데모. 게임 엔진도, 라이브러리도, 스프라이트도 없이 브라우저에서 돌아간다. 모든 것이 절차적으로 생성되고 WebGL2로 실시간 픽셀 렌더링된다.</sub>
 </td>
 </tr>
@@ -167,7 +168,7 @@ Claude Fable 5.2로 만든 작품 282개와 영상 데모 164개, 링크는 2026
 <td width="33%" valign="top">
 <a href="https://www.spawn.co/@izkimar/serpent-s-sun"><img src="assets/gifs/451.gif" width="100%" alt="Serpent's Sun — 거대한 청동기 시대 MMORPG 세계"></a><br>
 <b><a href="https://www.spawn.co/@izkimar/serpent-s-sun">Serpent's Sun — 거대한 청동기 시대 MMORPG 세계</a></b><br>
-<sub>🆕 · <a href="https://x.com/Izkimar">@Izkimar</a> · ♥ 3.2k · <a href="https://x.com/Izkimar/status/2127835103841681724">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Izkimar">@Izkimar</a> · ♥ 3.3k · <a href="https://x.com/Izkimar/status/2127835103841681724">▶ 영상</a></sub><br>
 <sub>제작자가 10시간 넘게 탐험하고도 겉만 훑었을 만큼 넓은 MMORPG 세계. 모로윈드와 코난 더 바바리안을 섞은 듯한, 몰락한 성간 문명의 폐허 위에 세워진 청동기 시대 세계로, 정해진 길도 친절한 안내도 없습니다. Fable 5.2 + Spawn으로 만들었고 브라우저에서 플레이할 수 있습니다.</sub>
 </td>
 </tr>
@@ -279,13 +280,13 @@ Claude Fable 5.2로 만든 작품 282개와 영상 데모 164개, 링크는 2026
 <td width="33%" valign="top">
 <a href="https://thaxnay.com/ramayana/"><img src="assets/gifs/389.gif" width="100%" alt="Ramayana: The Sacred Fires"></a><br>
 <b><a href="https://thaxnay.com/ramayana/">Ramayana: The Sacred Fires</a></b><br>
-<sub><a href="https://x.com/Thaxnay">@Thaxnay</a> · ♥ 985 · <a href="https://x.com/Thaxnay/status/2124574054296219939">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/Thaxnay">@Thaxnay</a> · ♥ 982 · <a href="https://x.com/Thaxnay/status/2124574054296219939">▶ 영상</a></sub><br>
 <sub>라마가 되어 탁 트인 계곡을 누비며 현자들을 지키고 숨겨진 비밀을 찾는 3인칭 액션 어드벤처. PC와 모바일 브라우저에서 바로 플레이할 수 있습니다.</sub>
 </td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/games.ko.md">전체 135개 보기 →</a></b></p>
+<p align="center"><b><a href="all/games.ko.md">전체 138개 보기 →</a></b></p>
 
 <div align="right"><a href="#-목차">↑ 목차로</a></div>
 
@@ -348,14 +349,14 @@ Claude Fable 5.2로 만든 작품 282개와 영상 데모 164개, 링크는 2026
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/room-at-dawn"><img src="assets/gifs/219.gif" width="100%" alt="Room at Dawn"></a><br>
 <b><a href="https://github.com/Leonxlnx/room-at-dawn">Room at Dawn</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 855 · <a href="https://x.com/LexnLin/status/2120910879361548565">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 856 · <a href="https://x.com/LexnLin/status/2120910879361548565">▶ 영상</a></sub><br>
 <sub>미리 만든 모델이나 텍스처 없이 three.js로 만든 사실적인 침실. 모든 것이 코드.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ko/prompts/?w=room-at-dawn&ref=gh"><b>✨ 프롬프트 받기</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://fable-rover.vercel.app"><img src="assets/gifs/278.gif" width="100%" alt="ER-6 Terrain Explorer — 스스로 달리는 화성 탐사차"></a><br>
 <b><a href="https://fable-rover.vercel.app">ER-6 Terrain Explorer — 스스로 달리는 화성 탐사차</a></b><br>
-<sub><a href="https://x.com/DilumSanjaya">@DilumSanjaya</a> · ♥ 845 · <a href="https://x.com/DilumSanjaya/status/2120561077385867663">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/DilumSanjaya">@DilumSanjaya</a> · ♥ 846 · <a href="https://x.com/DilumSanjaya/status/2120561077385867663">▶ 영상</a></sub><br>
 <sub>Fable 5.2가 NASA 화성 탐사차처럼 로커-보기 서스펜션을 설계하고, 외계 지형을 달리는 시뮬레이션까지 만들었습니다.</sub>
 </td>
 </tr>
@@ -363,7 +364,7 @@ Claude Fable 5.2로 만든 작품 282개와 영상 데모 164개, 링크는 2026
 <td width="33%" valign="top">
 <a href="http://exponential.scottsun.io"><img src="assets/gifs/422.gif" width="100%" alt="Exponential — 브라우저에서 즐기는 1인칭 우주선"></a><br>
 <b><a href="http://exponential.scottsun.io">Exponential — 브라우저에서 즐기는 1인칭 우주선</a></b><br>
-<sub><a href="https://x.com/scottstts">@scottstts</a> · ♥ 807 · <a href="https://x.com/scottstts/status/2126411782411427883">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/scottstts">@scottstts</a> · ♥ 808 · <a href="https://x.com/scottstts/status/2126411782411427883">▶ 영상</a></sub><br>
 <sub>Fable 5.2 가 토대를 잡고 neon 으로 계속 다듬은 1인칭 3D 우주선 경험. WebGPU, 물리 기반 조명, 공간 음향으로 제작되어 완전한 사실적 우주선을 안팎으로 탐험할 수 있다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -428,7 +429,7 @@ Claude Fable 5.2로 만든 작품 282개와 영상 데모 164개, 링크는 2026
 <td width="33%" valign="top">
 <a href="https://opengame.io/@ball-zee/a-journey"><img src="assets/gifs/441.gif" width="100%" alt="A Journey — 오닐 실린더 안에서 서핑하는 세계"></a><br>
 <b><a href="https://opengame.io/@ball-zee/a-journey">A Journey — 오닐 실린더 안에서 서핑하는 세계</a></b><br>
-<sub>🆕 · <a href="https://x.com/KaladinOG">@KaladinOG</a> · ♥ 238 · <a href="https://x.com/KaladinOG/status/2127480224874889592">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/KaladinOG">@KaladinOG</a> · ♥ 238 · <a href="https://x.com/KaladinOG/status/2127480224874889592">▶ 영상</a></sub><br>
 <sub>오닐 실린더 안쪽의 사막, 설원, 초원을 보드나 제트팩으로 탐험한다. three.js + WebGPU, Claude Fable 5.2로 며칠에 걸쳐 제작.</sub>
 </td>
 <td width="33%" valign="top">
@@ -470,7 +471,7 @@ Claude Fable 5.2로 만든 작품 282개와 영상 데모 164개, 링크는 2026
 </tr>
 </table>
 
-<p align="center"><b><a href="all/3d-worlds.ko.md">전체 59개 보기 →</a></b></p>
+<p align="center"><b><a href="all/3d-worlds.ko.md">전체 60개 보기 →</a></b></p>
 
 <div align="right"><a href="#-목차">↑ 목차로</a></div>
 
@@ -566,7 +567,7 @@ Claude Fable 5.2로 만든 작품 282개와 영상 데모 164개, 링크는 2026
 <td width="33%" valign="top">
 <a href="https://github.com/deedy/chess-chatarunga"><img src="assets/gifs/420.gif" width="100%" alt="Chatarunga — 의존성 없는 Rust 체스 엔진"></a><br>
 <b><a href="https://github.com/deedy/chess-chatarunga">Chatarunga — 의존성 없는 Rust 체스 엔진</a></b><br>
-<sub><a href="https://x.com/deedydas">@deedydas</a> · ♥ 904 · <a href="https://x.com/deedydas/status/2126140365208224057">게시물</a></sub><br>
+<sub><a href="https://x.com/deedydas">@deedydas</a> · ♥ 901 · <a href="https://x.com/deedydas/status/2126140365208224057">게시물</a></sub><br>
 <sub>Rust로 처음부터 작성한 의존성 제로 체스 엔진. ELO 3533으로 세계 50~100위권에 든다. 1위 엔진 Stockfish를 상대로 37%를 득점하고 7%의 대국에서 체크메이트를 만든다. 전부 오픈소스이며 약 50달러어치 연산을 Fable과 몇 가지 도구로 써서 만들었다.</sub>
 </td>
 </tr>
@@ -603,13 +604,13 @@ Claude Fable 5.2로 만든 작품 282개와 영상 데모 164개, 링크는 2026
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp"><img src="assets/gifs/446.gif" width="100%" alt="Pachinko Noise Synth — 파친코 스타일 비주얼의 하시 노이즈 모듈러 신스"></a><br>
 <b><a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp">Pachinko Noise Synth — 파친코 스타일 비주얼의 하시 노이즈 모듈러 신스</a></b><br>
-<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 626 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 628 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ 영상</a></sub><br>
 <sub>하이퍼바로크 미학에서 영감을 받은 과하게 튀긴 듯한 하시 노이즈 모듈러 신시사이저로, 과장된 파친코 스타일 비주얼이 붙어 있습니다. 자유롭게 패치할 수 있고 프리셋 랜덤화와 펀치인 이펙트도 지원합니다. Fable 5.2, Opus 5.5, Astra 6.2로 제작.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://auden-english-135.netlify.app/"><img src="assets/gifs/281.gif" width="100%" alt="사라진 Auden의 1941년 시 수업 복원"></a><br>
 <b><a href="https://auden-english-135.netlify.app/">사라진 Auden의 1941년 시 수업 복원</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 594 · <a href="https://x.com/emollick/status/2121641417483169934">게시물</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 593 · <a href="https://x.com/emollick/status/2121641417483169934">게시물</a></sub><br>
 <sub>Fable 5.2가 Internet Archive의 잘 알려지지 않은 책과 흩어진 메모를 바탕으로 W. H. Auden의 '인문학에서 가장 어려운' 수업을 재구성했습니다.</sub>
 </td>
 </tr>
@@ -629,7 +630,7 @@ Claude Fable 5.2로 만든 작품 282개와 영상 데모 164개, 링크는 2026
 <td width="33%" valign="top">
 <a href="https://www.bubbbly.com/christmas-cards"><img src="assets/gifs/315.gif" width="100%" alt="Christmas Cards: 인터랙티브 크리스마스 카드"></a><br>
 <b><a href="https://www.bubbbly.com/christmas-cards">Christmas Cards: 인터랙티브 크리스마스 카드</a></b><br>
-<sub><a href="https://x.com/ann_nnng">@ann_nnng</a> · ♥ 485 · <a href="https://x.com/ann_nnng/status/2122283549000712249">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/ann_nnng">@ann_nnng</a> · ♥ 486 · <a href="https://x.com/ann_nnng/status/2122283549000712249">▶ 영상</a></sub><br>
 <sub>인터랙티브 크리스마스 카드 모음. 빨간 목도리를 두른 고양이가 창가에서 내리는 눈을 바라보는 카드 등이 있다.</sub>
 </td>
 </tr>
@@ -651,7 +652,7 @@ Claude Fable 5.2로 만든 작품 282개와 영상 데모 164개, 링크는 2026
 <td width="33%" valign="top">
 <a href="https://gsplan.org"><img src="assets/gifs/206.gif" width="100%" alt="Galatasaray 좌석 시야"></a><br>
 <b><a href="https://gsplan.org">Galatasaray 좌석 시야</a></b><br>
-<sub><a href="https://x.com/molenbeek84">@molenbeek84</a> · ♥ 430 · <a href="https://x.com/molenbeek84/status/2120847639411331097">게시물</a></sub><br>
+<sub><a href="https://x.com/molenbeek84">@molenbeek84</a> · ♥ 429 · <a href="https://x.com/molenbeek84/status/2120847639411331097">게시물</a></sub><br>
 <sub>티켓을 사기 전에 RAMS Park의 모든 블록에서 경기장이 어떻게 보이는지 확인하세요.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ko/prompts/?w=galatasaray-seat-view&ref=gh"><b>✨ 프롬프트 받기</b></a></sub>
 </td>
@@ -690,8 +691,14 @@ Claude Fable 5.2로 만든 작품 282개와 영상 데모 164개, 링크는 2026
 <td width="33%" valign="top">
 <a href="https://github.com/amirmushichge/shred-kit"><img src="assets/gifs/269.gif" width="100%" alt="Shred Kit 종이 파쇄 템플릿"></a><br>
 <b><a href="https://github.com/amirmushichge/shred-kit">Shred Kit 종이 파쇄 템플릿</a></b><br>
-<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 444 · <a href="https://x.com/AmirMushich/status/2121339167800213934">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 445 · <a href="https://x.com/AmirMushich/status/2121339167800213934">▶ 영상</a></sub><br>
 <sub>Fable 5.2와 Blender로 만든 8초짜리 종이 파쇄 릴, 무료 템플릿으로 공유.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/Leonxlnx/mechanical-moon"><img src="assets/gifs/336.gif" width="100%" alt="Mechanical Moon"></a><br>
+<b><a href="https://github.com/Leonxlnx/mechanical-moon">Mechanical Moon</a></b><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 361 · <a href="https://x.com/LexnLin/status/2122823164635881853">▶ 영상</a></sub><br>
+<sub>갈라진 달 안에 황금빛 태엽 거대 구조물이 들어 있는 45초 프로시저럴 Blender 영상. 전부 Python 스크립트로 만들고 EEVEE로 렌더링.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/ChetasLua/pelican-riding-a-bicycle"><img src="assets/gifs/150.gif" width="100%" alt="The Pelican, Tired of the Road"></a><br>
@@ -700,12 +707,6 @@ Claude Fable 5.2로 만든 작품 282개와 영상 데모 164개, 링크는 2026
 <sub>SVG 테스트용 펠리컨을 다룬 60초짜리 손그림 느낌의 필름. HTML 파일 하나, 모든 픽셀과 소리가 코드.</sub><br>
 <sub><a href="https://github.com/ChetasLua/mona-lisa-js">Mona Lisa in JS</a></sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ko/prompts/?w=the-pelican-tired-of-the-road&ref=gh"><b>✨ 프롬프트 받기</b></a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/Leonxlnx/mechanical-moon"><img src="assets/gifs/336.gif" width="100%" alt="Mechanical Moon"></a><br>
-<b><a href="https://github.com/Leonxlnx/mechanical-moon">Mechanical Moon</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 359 · <a href="https://x.com/LexnLin/status/2122823164635881853">▶ 영상</a></sub><br>
-<sub>갈라진 달 안에 황금빛 태엽 거대 구조물이 들어 있는 45초 프로시저럴 Blender 영상. 전부 Python 스크립트로 만들고 EEVEE로 렌더링.</sub>
 </td>
 </tr>
 <tr>
@@ -718,7 +719,7 @@ Claude Fable 5.2로 만든 작품 282개와 영상 데모 164개, 링크는 2026
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/Ri6CzrAWoVdyGTTrpwMW44"><img src="assets/gifs/434.gif" width="100%" alt="Momotaro — 영상 생성 없이 만든 애니메이션풍 단편"></a><br>
 <b><a href="https://claude.ai/artifact/Ri6CzrAWoVdyGTTrpwMW44">Momotaro — 영상 생성 없이 만든 애니메이션풍 단편</a></b><br>
-<sub><a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 324 · <a href="https://x.com/nakazakifam/status/2126487354131275887">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 325 · <a href="https://x.com/nakazakifam/status/2126487354131275887">▶ 영상</a></sub><br>
 <sub>여러 장면으로 모모타로 이야기를 들려주는 애니메이션풍 단편. 영상 생성 AI는 전혀 쓰지 않았다. 배경은 3D로 만들고 그 공간에 셀 레이어를 배치했으며, 불과 김, 빛은 코드로 그렸다. Claude Code(Opus 5.5 / Fable 5.2)와 three.js로 제작.</sub>
 </td>
 <td width="33%" valign="top">
@@ -966,7 +967,7 @@ Claude Fable 5.2로 만든 작품 282개와 영상 데모 164개, 링크는 2026
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-demos.ko.md">전체 164개 보기 →</a></b></p>
+<p align="center"><b><a href="all/video-demos.ko.md">전체 165개 보기 →</a></b></p>
 
 ## 🤝 기여하기
 
@@ -986,8 +987,8 @@ Claude Fable 5.2로 만든 작품 282개와 영상 데모 164개, 링크는 2026
 
 ## 📰 소식
 
+- **2026-12-04**: 작품 +4, 영상 데모 +1.
 - **2026-12-03**: 작품 +5, 영상 데모 +0.
 - **2026-12-02**: 작품 +4, 영상 데모 +3.
 - **2026-12-01**: 작품 +9, 영상 데모 +1.
-- **2026-11-30**: 작품 +11, 영상 데모 +3.
 - **2026-11-10**: 첫 공개 — 작품 57개 + 영상 데모 61개, 모두 GIF 미리보기 포함.

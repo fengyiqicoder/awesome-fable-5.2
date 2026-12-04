@@ -1,4 +1,4 @@
-# 🌍 3D 世界與場景 · 全部 59 個
+# 🌍 3D 世界與場景 · 全部 60 個
 
 [← 回到首頁](../README.zh-TW.md) · [English](3d-worlds.md) · [简体中文](3d-worlds.zh-CN.md) · **繁體中文** · [日本語](3d-worlds.ja.md) · [한국어](3d-worlds.ko.md) · [Español](3d-worlds.es.md) · [Português](3d-worlds.pt-BR.md) · [Français](3d-worlds.fr.md) · [Deutsch](3d-worlds.de.md) · [Русский](3d-worlds.ru.md)
 
@@ -61,14 +61,14 @@
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/room-at-dawn"><img src="../assets/gifs/219.gif" width="100%" alt="Room at Dawn"></a><br>
 <b><a href="https://github.com/Leonxlnx/room-at-dawn">Room at Dawn</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 855 · <a href="https://x.com/LexnLin/status/2120910879361548565">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 856 · <a href="https://x.com/LexnLin/status/2120910879361548565">▶ 影片</a></sub><br>
 <sub>three.js 打造的擬真臥室，沒有預製模型或貼圖；一切都是程式碼。</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/zh-tw/prompts/?w=room-at-dawn&ref=gh"><b>✨ 取得提示詞</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://fable-rover.vercel.app"><img src="../assets/gifs/278.gif" width="100%" alt="ER-6 Terrain Explorer — 自動駕駛的火星車"></a><br>
 <b><a href="https://fable-rover.vercel.app">ER-6 Terrain Explorer — 自動駕駛的火星車</a></b><br>
-<sub><a href="https://x.com/DilumSanjaya">@DilumSanjaya</a> · ♥ 845 · <a href="https://x.com/DilumSanjaya/status/2120561077385867663">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/DilumSanjaya">@DilumSanjaya</a> · ♥ 846 · <a href="https://x.com/DilumSanjaya/status/2120561077385867663">▶ 影片</a></sub><br>
 <sub>Fable 5.2 設計了 NASA 火星車那種搖臂轉向架懸吊，再模擬它在外星地形上行駛。</sub>
 </td>
 </tr>
@@ -76,7 +76,7 @@
 <td width="33%" valign="top">
 <a href="http://exponential.scottsun.io"><img src="../assets/gifs/422.gif" width="100%" alt="Exponential — 瀏覽器裡的第一人稱飛船"></a><br>
 <b><a href="http://exponential.scottsun.io">Exponential — 瀏覽器裡的第一人稱飛船</a></b><br>
-<sub><a href="https://x.com/scottstts">@scottstts</a> · ♥ 807 · <a href="https://x.com/scottstts/status/2126411782411427883">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/scottstts">@scottstts</a> · ♥ 808 · <a href="https://x.com/scottstts/status/2126411782411427883">▶ 影片</a></sub><br>
 <sub>由 Fable 5.2 打下基礎、再用 neon 持續打磨的第一人稱 3D 飛船體驗。以 WebGPU、物理光照和空間音效打造，讓你從內到外探索一艘完整的擬真飛船。</sub>
 </td>
 <td width="33%" valign="top">
@@ -141,7 +141,7 @@
 <td width="33%" valign="top">
 <a href="https://opengame.io/@ball-zee/a-journey"><img src="../assets/gifs/441.gif" width="100%" alt="A Journey — 歐尼爾圓筒裡可以衝浪的世界"></a><br>
 <b><a href="https://opengame.io/@ball-zee/a-journey">A Journey — 歐尼爾圓筒裡可以衝浪的世界</a></b><br>
-<sub>🆕 · <a href="https://x.com/KaladinOG">@KaladinOG</a> · ♥ 238 · <a href="https://x.com/KaladinOG/status/2127480224874889592">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/KaladinOG">@KaladinOG</a> · ♥ 238 · <a href="https://x.com/KaladinOG/status/2127480224874889592">▶ 影片</a></sub><br>
 <sub>在歐尼爾圓筒的內壁上探索沙漠、雪地和草原，可以踩滑板或揹噴射背包。three.js + WebGPU，用 Claude Fable 5.2 花幾天做成。</sub>
 </td>
 <td width="33%" valign="top">
@@ -185,14 +185,14 @@
 <td width="33%" valign="top">
 <a href="https://zalo.github.io/LanternTown/town/"><img src="../assets/gifs/404.gif" width="100%" alt="LanternTown — 燈籠點亮的小鎮廣場"></a><br>
 <b><a href="https://zalo.github.io/LanternTown/town/">LanternTown — 燈籠點亮的小鎮廣場</a></b><br>
-<sub><a href="https://x.com/makeshifted">@makeshifted</a> · ♥ 194 · <a href="https://x.com/makeshifted/status/2125331267512377844">原文</a></sub><br>
+<sub><a href="https://x.com/makeshifted">@makeshifted</a> · ♥ 196 · <a href="https://x.com/makeshifted/status/2125331267512377844">原文</a></sub><br>
 <sub>實驗性的 three.js 小鎮廣場。所有模型都以參數定義，光照烘焙進頂點顏色，所以跑起來很輕。</sub><br>
 <sub><a href="https://github.com/zalo/LanternTown">原始碼</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://starknightt.github.io/sky-islands"><img src="../assets/gifs/411.gif" width="100%" alt="Sky Islands — 飛越雲海上的浮空島"></a><br>
 <b><a href="https://starknightt.github.io/sky-islands">Sky Islands — 飛越雲海上的浮空島</a></b><br>
-<sub><a href="https://x.com/prasenx">@prasenx</a> · ♥ 169 · <a href="https://x.com/prasenx/status/2125637810011201981">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/prasenx">@prasenx</a> · ♥ 170 · <a href="https://x.com/prasenx/status/2125637810011201981">▶ 影片</a></sub><br>
 <sub>浮空島、瀑布和一片雲海，可以在裡面自由飛行。整個作品只是一個不到 100 KB 的 HTML 檔案。</sub><br>
 <sub><a href="https://github.com/StarKnightt/sky-islands">原始碼</a></sub>
 </td>
@@ -274,7 +274,7 @@
 <td width="33%" valign="top">
 <a href="https://tbm-teardown.pages.dev/"><img src="../assets/gifs/447.gif" width="100%" alt="TBM Teardown — 盾構機 3D 爆炸拆解圖"></a><br>
 <b><a href="https://tbm-teardown.pages.dev/">TBM Teardown — 盾構機 3D 爆炸拆解圖</a></b><br>
-<sub>🆕 · <a href="https://x.com/miles_mazy">@miles_mazy</a> · ♥ 66 · <a href="https://x.com/miles_mazy/status/2127747957340385589">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/miles_mazy">@miles_mazy</a> · ♥ 66 · <a href="https://x.com/miles_mazy/status/2127747957340385589">▶ 影片</a></sub><br>
 <sub>EPB-6280 盾構機的互動式爆炸拆解圖，可以旋轉視角、一層層拆開來看，是作者帶孩子逛完地鐵博物館後做的。Fable 5.2 + three.js。</sub>
 </td>
 <td width="33%" valign="top">
@@ -286,7 +286,7 @@
 <td width="33%" valign="top">
 <a href="https://airsup.ai/lab/bridge-layer"><img src="../assets/gifs/415.gif" width="100%" alt="Bridge Layer — 可以拆開看的架橋車"></a><br>
 <b><a href="https://airsup.ai/lab/bridge-layer">Bridge Layer — 可以拆開看的架橋車</a></b><br>
-<sub><a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 47 · <a href="https://x.com/konstantinsaifo/status/2126074879992570105">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 48 · <a href="https://x.com/konstantinsaifo/status/2126074879992570105">▶ 影片</a></sub><br>
 <sub>Fable 5.2 一個零件一個零件設計出來的裝甲架橋車，共 4,370 個零件。把它拆開、設定河面寬度，再看它把 26 m 的橋從一岸架到另一岸。</sub>
 </td>
 </tr>
@@ -392,20 +392,26 @@
 <sub><a href="https://fablelist.000ooo.ooo/zh-tw/prompts/?w=hx-6-hexapod-three-worlds&ref=gh"><b>✨ 取得提示詞</b></a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://madebysourasith-sudo.github.io/lantern-night-v2/"><img src="../assets/gifs/464.gif" width="100%" alt="Hongdeng — 可以走進去的 three.js 落地頁"></a><br>
+<b><a href="https://madebysourasith-sudo.github.io/lantern-night-v2/">Hongdeng — 可以走進去的 three.js 落地頁</a></b><br>
+<sub>🆕 · <a href="https://x.com/titepommee">@titepommee</a> · ♥ 11 · <a href="https://x.com/titepommee/status/2128544640332865581">▶ 影片</a></sub><br>
+<sub>可以在裡面走動的 three.js 落地頁：紅燈籠、寺廟大鐘、雲海上的天燈。先畫水彩概念圖，Fable 5.2 做第一版，再用 Opus 5.5 細修。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://zondark.com"><img src="../assets/gifs/033.gif" width="100%" alt="單程黑洞之旅"></a><br>
 <b><a href="https://zondark.com">單程黑洞之旅</a></b><br>
 <sub><a href="https://x.com/ZondarkAI">@ZondarkAI</a> · ♥ 9 · <a href="https://x.com/ZondarkAI/status/2120106341423571097">▶ 影片</a></sub><br>
 <sub>把個人網站改造成從地球一路捲動到黑洞的旅程。</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/zh-tw/prompts/?w=one-way-trip-to-a-black-hole&ref=gh"><b>✨ 取得提示詞</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://madebysourasith-sudo.github.io/red-wing-jet/"><img src="../assets/gifs/265.gif" width="100%" alt="Red Wing 私人噴射機"></a><br>
 <b><a href="https://madebysourasith-sudo.github.io/red-wing-jet/">Red Wing 私人噴射機</a></b><br>
 <sub><a href="https://x.com/titepommee">@titepommee</a> · ♥ 8 · <a href="https://x.com/titepommee/status/2121259736217911357">▶ 影片</a></sub><br>
 <sub>繞著噴射機走，點擊艙門，舷梯放下，你走進去：客廳、臥室，連浴室都有。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://davinci-mechanics.vercel.app/"><img src="../assets/gifs/289.gif" width="100%" alt="達文西活手稿"></a><br>
 <b><a href="https://davinci-mechanics.vercel.app/">達文西活手稿</a></b><br>
@@ -420,6 +426,8 @@
 <sub>約 20,000 顆環繞的小行星；它會一直加石頭，直到你的裝置掉到 30 fps 以下。</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/zh-tw/prompts/?w=belt-stress-test&ref=gh"><b>✨ 取得提示詞</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/BCDCNHRTq3y9W4Px3xc4DN"><img src="../assets/gifs/030.gif" width="100%" alt="巨型蝸牛上的小村落"></a><br>
 <b><a href="https://claude.ai/artifact/BCDCNHRTq3y9W4Px3xc4DN">巨型蝸牛上的小村落</a></b><br>
@@ -427,8 +435,6 @@
 <sub>「讓 3D 城堡在一個 HTML 檔案裡活起來。」手寫 WebGL2、不用任何函式庫、約 5,500 棵樹、日夜循環。</sub><br>
 <sub><a href="https://x.com/L34342Lin/status/2120030246108066195">📝 作者公開的提示詞（免費）</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/UqU4w7jSr6pzF2McsbyQjJ"><img src="../assets/gifs/031.gif" width="100%" alt="木塔變身"></a><br>
 <b><a href="https://claude.ai/artifact/UqU4w7jSr6pzF2McsbyQjJ">木塔變身</a></b><br>

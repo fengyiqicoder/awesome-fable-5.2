@@ -1,4 +1,4 @@
-# 🌍 3D 월드와 장면 · 전체 59개
+# 🌍 3D 월드와 장면 · 전체 60개
 
 [← 메인 목록으로](../README.ko.md) · [English](3d-worlds.md) · [简体中文](3d-worlds.zh-CN.md) · [繁體中文](3d-worlds.zh-TW.md) · [日本語](3d-worlds.ja.md) · **한국어** · [Español](3d-worlds.es.md) · [Português](3d-worlds.pt-BR.md) · [Français](3d-worlds.fr.md) · [Deutsch](3d-worlds.de.md) · [Русский](3d-worlds.ru.md)
 
@@ -61,14 +61,14 @@
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/room-at-dawn"><img src="../assets/gifs/219.gif" width="100%" alt="Room at Dawn"></a><br>
 <b><a href="https://github.com/Leonxlnx/room-at-dawn">Room at Dawn</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 855 · <a href="https://x.com/LexnLin/status/2120910879361548565">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 856 · <a href="https://x.com/LexnLin/status/2120910879361548565">▶ 영상</a></sub><br>
 <sub>미리 만든 모델이나 텍스처 없이 three.js로 만든 사실적인 침실. 모든 것이 코드.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ko/prompts/?w=room-at-dawn&ref=gh"><b>✨ 프롬프트 받기</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://fable-rover.vercel.app"><img src="../assets/gifs/278.gif" width="100%" alt="ER-6 Terrain Explorer — 스스로 달리는 화성 탐사차"></a><br>
 <b><a href="https://fable-rover.vercel.app">ER-6 Terrain Explorer — 스스로 달리는 화성 탐사차</a></b><br>
-<sub><a href="https://x.com/DilumSanjaya">@DilumSanjaya</a> · ♥ 845 · <a href="https://x.com/DilumSanjaya/status/2120561077385867663">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/DilumSanjaya">@DilumSanjaya</a> · ♥ 846 · <a href="https://x.com/DilumSanjaya/status/2120561077385867663">▶ 영상</a></sub><br>
 <sub>Fable 5.2가 NASA 화성 탐사차처럼 로커-보기 서스펜션을 설계하고, 외계 지형을 달리는 시뮬레이션까지 만들었습니다.</sub>
 </td>
 </tr>
@@ -76,7 +76,7 @@
 <td width="33%" valign="top">
 <a href="http://exponential.scottsun.io"><img src="../assets/gifs/422.gif" width="100%" alt="Exponential — 브라우저에서 즐기는 1인칭 우주선"></a><br>
 <b><a href="http://exponential.scottsun.io">Exponential — 브라우저에서 즐기는 1인칭 우주선</a></b><br>
-<sub><a href="https://x.com/scottstts">@scottstts</a> · ♥ 807 · <a href="https://x.com/scottstts/status/2126411782411427883">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/scottstts">@scottstts</a> · ♥ 808 · <a href="https://x.com/scottstts/status/2126411782411427883">▶ 영상</a></sub><br>
 <sub>Fable 5.2 가 토대를 잡고 neon 으로 계속 다듬은 1인칭 3D 우주선 경험. WebGPU, 물리 기반 조명, 공간 음향으로 제작되어 완전한 사실적 우주선을 안팎으로 탐험할 수 있다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -141,7 +141,7 @@
 <td width="33%" valign="top">
 <a href="https://opengame.io/@ball-zee/a-journey"><img src="../assets/gifs/441.gif" width="100%" alt="A Journey — 오닐 실린더 안에서 서핑하는 세계"></a><br>
 <b><a href="https://opengame.io/@ball-zee/a-journey">A Journey — 오닐 실린더 안에서 서핑하는 세계</a></b><br>
-<sub>🆕 · <a href="https://x.com/KaladinOG">@KaladinOG</a> · ♥ 238 · <a href="https://x.com/KaladinOG/status/2127480224874889592">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/KaladinOG">@KaladinOG</a> · ♥ 238 · <a href="https://x.com/KaladinOG/status/2127480224874889592">▶ 영상</a></sub><br>
 <sub>오닐 실린더 안쪽의 사막, 설원, 초원을 보드나 제트팩으로 탐험한다. three.js + WebGPU, Claude Fable 5.2로 며칠에 걸쳐 제작.</sub>
 </td>
 <td width="33%" valign="top">
@@ -185,14 +185,14 @@
 <td width="33%" valign="top">
 <a href="https://zalo.github.io/LanternTown/town/"><img src="../assets/gifs/404.gif" width="100%" alt="LanternTown — 등불이 켜진 마을 광장"></a><br>
 <b><a href="https://zalo.github.io/LanternTown/town/">LanternTown — 등불이 켜진 마을 광장</a></b><br>
-<sub><a href="https://x.com/makeshifted">@makeshifted</a> · ♥ 194 · <a href="https://x.com/makeshifted/status/2125331267512377844">게시물</a></sub><br>
+<sub><a href="https://x.com/makeshifted">@makeshifted</a> · ♥ 196 · <a href="https://x.com/makeshifted/status/2125331267512377844">게시물</a></sub><br>
 <sub>실험적인 three.js 마을 광장. 모든 에셋이 파라메트릭으로 정의되고 조명은 버텍스 컬러에 구워져 있어 가볍게 돌아간다.</sub><br>
 <sub><a href="https://github.com/zalo/LanternTown">소스 코드</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://starknightt.github.io/sky-islands"><img src="../assets/gifs/411.gif" width="100%" alt="Sky Islands — 구름바다 위 떠 있는 섬들을 날아다니기"></a><br>
 <b><a href="https://starknightt.github.io/sky-islands">Sky Islands — 구름바다 위 떠 있는 섬들을 날아다니기</a></b><br>
-<sub><a href="https://x.com/prasenx">@prasenx</a> · ♥ 169 · <a href="https://x.com/prasenx/status/2125637810011201981">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/prasenx">@prasenx</a> · ♥ 170 · <a href="https://x.com/prasenx/status/2125637810011201981">▶ 영상</a></sub><br>
 <sub>떠 있는 섬과 폭포, 구름바다 사이를 직접 날아다닐 수 있다. 전체가 100 KB도 안 되는 HTML 파일 하나다.</sub><br>
 <sub><a href="https://github.com/StarKnightt/sky-islands">소스 코드</a></sub>
 </td>
@@ -274,7 +274,7 @@
 <td width="33%" valign="top">
 <a href="https://tbm-teardown.pages.dev/"><img src="../assets/gifs/447.gif" width="100%" alt="TBM Teardown — 터널 굴착기(TBM) 3D 분해도"></a><br>
 <b><a href="https://tbm-teardown.pages.dev/">TBM Teardown — 터널 굴착기(TBM) 3D 분해도</a></b><br>
-<sub>🆕 · <a href="https://x.com/miles_mazy">@miles_mazy</a> · ♥ 66 · <a href="https://x.com/miles_mazy/status/2127747957340385589">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/miles_mazy">@miles_mazy</a> · ♥ 66 · <a href="https://x.com/miles_mazy/status/2127747957340385589">▶ 영상</a></sub><br>
 <sub>EPB-6280 터널 굴착기를 돌려 보며 한 겹씩 분해해 볼 수 있는 인터랙티브 분해도. 작가가 아이와 지하철 박물관에 다녀온 뒤 만들었습니다. Fable 5.2 + three.js.</sub>
 </td>
 <td width="33%" valign="top">
@@ -286,7 +286,7 @@
 <td width="33%" valign="top">
 <a href="https://airsup.ai/lab/bridge-layer"><img src="../assets/gifs/415.gif" width="100%" alt="Bridge Layer — 분해해 볼 수 있는 교량 가설 장비"></a><br>
 <b><a href="https://airsup.ai/lab/bridge-layer">Bridge Layer — 분해해 볼 수 있는 교량 가설 장비</a></b><br>
-<sub><a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 47 · <a href="https://x.com/konstantinsaifo/status/2126074879992570105">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/konstantinsaifo">@konstantinsaifo</a> · ♥ 48 · <a href="https://x.com/konstantinsaifo/status/2126074879992570105">▶ 영상</a></sub><br>
 <sub>Fable 5.2 가 부품 하나하나 설계한 장갑 교량 가설 차량, 총 4,370개 부품. 분해해 보고, 강폭을 정한 뒤, 26 m 다리를 이쪽 강둑에서 저쪽 강둑까지 놓는 모습을 볼 수 있다.</sub>
 </td>
 </tr>
@@ -392,20 +392,26 @@
 <sub><a href="https://fablelist.000ooo.ooo/ko/prompts/?w=hx-6-hexapod-three-worlds&ref=gh"><b>✨ 프롬프트 받기</b></a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://madebysourasith-sudo.github.io/lantern-night-v2/"><img src="../assets/gifs/464.gif" width="100%" alt="Hongdeng — 안으로 걸어 들어갈 수 있는 three.js 랜딩 페이지"></a><br>
+<b><a href="https://madebysourasith-sudo.github.io/lantern-night-v2/">Hongdeng — 안으로 걸어 들어갈 수 있는 three.js 랜딩 페이지</a></b><br>
+<sub>🆕 · <a href="https://x.com/titepommee">@titepommee</a> · ♥ 11 · <a href="https://x.com/titepommee/status/2128544640332865581">▶ 영상</a></sub><br>
+<sub>걸어 다닐 수 있는 three.js 랜딩 페이지: 붉은 등롱, 사원의 종, 구름 위로 떠오르는 풍등. 수채화 콘셉트를 먼저 그리고 Fable 5.2 로 초안, Opus 5.5 로 다듬었습니다.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://zondark.com"><img src="../assets/gifs/033.gif" width="100%" alt="블랙홀로 가는 편도 여행"></a><br>
 <b><a href="https://zondark.com">블랙홀로 가는 편도 여행</a></b><br>
 <sub><a href="https://x.com/ZondarkAI">@ZondarkAI</a> · ♥ 9 · <a href="https://x.com/ZondarkAI/status/2120106341423571097">▶ 영상</a></sub><br>
 <sub>개인 사이트를 지구에서 블랙홀까지 스크롤로 떠나는 여정으로 다시 제작.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ko/prompts/?w=one-way-trip-to-a-black-hole&ref=gh"><b>✨ 프롬프트 받기</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://madebysourasith-sudo.github.io/red-wing-jet/"><img src="../assets/gifs/265.gif" width="100%" alt="Red Wing 전용기"></a><br>
 <b><a href="https://madebysourasith-sudo.github.io/red-wing-jet/">Red Wing 전용기</a></b><br>
 <sub><a href="https://x.com/titepommee">@titepommee</a> · ♥ 8 · <a href="https://x.com/titepommee/status/2121259736217911357">▶ 영상</a></sub><br>
 <sub>전용기를 걸어 다니다 문을 클릭하면 계단이 내려오고 안으로 들어갑니다: 라운지, 침실, 욕실까지.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://davinci-mechanics.vercel.app/"><img src="../assets/gifs/289.gif" width="100%" alt="다빈치의 살아 있는 코덱스"></a><br>
 <b><a href="https://davinci-mechanics.vercel.app/">다빈치의 살아 있는 코덱스</a></b><br>
@@ -420,6 +426,8 @@
 <sub>약 20,000개의 소행성이 공전하며, 기기가 30 fps 아래로 떨어질 때까지 바위를 계속 추가.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ko/prompts/?w=belt-stress-test&ref=gh"><b>✨ 프롬프트 받기</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/BCDCNHRTq3y9W4Px3xc4DN"><img src="../assets/gifs/030.gif" width="100%" alt="거대한 달팽이 위의 마을"></a><br>
 <b><a href="https://claude.ai/artifact/BCDCNHRTq3y9W4Px3xc4DN">거대한 달팽이 위의 마을</a></b><br>
@@ -427,8 +435,6 @@
 <sub>"HTML 파일 하나로 3D 성에 생명을 불어넣어줘." 라이브러리 없이 손으로 쓴 WebGL2, 나무 약 5,500그루, 낮과 밤의 순환.</sub><br>
 <sub><a href="https://x.com/L34342Lin/status/2120030246108066195">📝 제작자 공개 프롬프트 (무료)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/UqU4w7jSr6pzF2McsbyQjJ"><img src="../assets/gifs/031.gif" width="100%" alt="목조 불탑의 변신"></a><br>
 <b><a href="https://claude.ai/artifact/UqU4w7jSr6pzF2McsbyQjJ">목조 불탑의 변신</a></b><br>

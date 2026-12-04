@@ -94,7 +94,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/deedy/chess-chatarunga"><img src="../assets/gifs/420.gif" width="100%" alt="Chatarunga — 零相依的 Rust 象棋引擎"></a><br>
 <b><a href="https://github.com/deedy/chess-chatarunga">Chatarunga — 零相依的 Rust 象棋引擎</a></b><br>
-<sub><a href="https://x.com/deedydas">@deedydas</a> · ♥ 904 · <a href="https://x.com/deedydas/status/2126140365208224057">原文</a></sub><br>
+<sub><a href="https://x.com/deedydas">@deedydas</a> · ♥ 901 · <a href="https://x.com/deedydas/status/2126140365208224057">原文</a></sub><br>
 <sub>從零用 Rust 寫的西洋棋引擎，零相依套件，ELO 3533，能排進全球前 50–100；對陣頭號引擎 Stockfish 勝率 37%、7% 的對局能將死它；全部開源，約 50 美元算力由 Fable 搭配其他幾樣工具寫成。</sub>
 </td>
 </tr>
@@ -131,13 +131,13 @@
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp"><img src="../assets/gifs/446.gif" width="100%" alt="Pachinko Noise Synth — 帶柏青哥風視覺的刺耳噪音模組合成器"></a><br>
 <b><a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp">Pachinko Noise Synth — 帶柏青哥風視覺的刺耳噪音模組合成器</a></b><br>
-<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 626 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 628 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ 影片</a></sub><br>
 <sub>受「超巴洛克」美學啟發的炸裂刺耳噪音模組合成器，搭配誇張的柏青哥風格視覺。可自由跳線，預設可隨機生成，還有插入式效果。用 Fable 5.2、Opus 5.5 和 Astra 6.2 製作。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://auden-english-135.netlify.app/"><img src="../assets/gifs/281.gif" width="100%" alt="重建 Auden 失傳的 1941 年詩歌課"></a><br>
 <b><a href="https://auden-english-135.netlify.app/">重建 Auden 失傳的 1941 年詩歌課</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 594 · <a href="https://x.com/emollick/status/2121641417483169934">原文</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 593 · <a href="https://x.com/emollick/status/2121641417483169934">原文</a></sub><br>
 <sub>Fable 5.2 從網際網路檔案館一本冷門書和零散筆記中，重建了 W. H. Auden 那門「人文學科最難」的課。</sub>
 </td>
 </tr>
@@ -157,7 +157,7 @@
 <td width="33%" valign="top">
 <a href="https://www.bubbbly.com/christmas-cards"><img src="../assets/gifs/315.gif" width="100%" alt="Christmas Cards：互動聖誕賀卡"></a><br>
 <b><a href="https://www.bubbbly.com/christmas-cards">Christmas Cards：互動聖誕賀卡</a></b><br>
-<sub><a href="https://x.com/ann_nnng">@ann_nnng</a> · ♥ 485 · <a href="https://x.com/ann_nnng/status/2122283549000712249">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/ann_nnng">@ann_nnng</a> · ♥ 486 · <a href="https://x.com/ann_nnng/status/2122283549000712249">▶ 影片</a></sub><br>
 <sub>一組可以互動的聖誕賀卡，例如圍著紅圍巾的貓在窗台上看雪落下。</sub>
 </td>
 </tr>
@@ -179,7 +179,7 @@
 <td width="33%" valign="top">
 <a href="https://gsplan.org"><img src="../assets/gifs/206.gif" width="100%" alt="Galatasaray 座位視野"></a><br>
 <b><a href="https://gsplan.org">Galatasaray 座位視野</a></b><br>
-<sub><a href="https://x.com/molenbeek84">@molenbeek84</a> · ♥ 430 · <a href="https://x.com/molenbeek84/status/2120847639411331097">原文</a></sub><br>
+<sub><a href="https://x.com/molenbeek84">@molenbeek84</a> · ♥ 429 · <a href="https://x.com/molenbeek84/status/2120847639411331097">原文</a></sub><br>
 <sub>買票前就能看到 RAMS Park 每個看台區望向球場的視野。</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/zh-tw/prompts/?w=galatasaray-seat-view&ref=gh"><b>✨ 取得提示詞</b></a></sub>
 </td>
@@ -195,7 +195,7 @@
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/21kNbBUfWZ1pmQGQuYYNQW"><img src="../assets/gifs/443.gif" width="100%" alt="Tape Ambient Setup — 磁帶循環氛圍樂器"></a><br>
 <b><a href="https://claude.ai/artifact/21kNbBUfWZ1pmQGQuYYNQW">Tape Ambient Setup — 磁帶循環氛圍樂器</a></b><br>
-<sub>🆕 · <a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 349 · <a href="https://x.com/parhelion318/status/2126537926393880831">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 349 · <a href="https://x.com/parhelion318/status/2126537926393880831">▶ 影片</a></sub><br>
 <sub>瀏覽器裡的磁帶氛圍音樂裝置，現在加入了電路改造的玩具鋼琴、壞掉的 CD 和磁帶、接觸式麥克風等。用 Fable 5.2、Opus 和其他幾個 Agent 製作。</sub>
 </td>
 <td width="33%" valign="top">
@@ -209,7 +209,7 @@
 <td width="33%" valign="top">
 <a href="https://aureliengmz.github.io/glasslight/"><img src="../assets/gifs/456.gif" width="100%" alt="Glasslight — 夕陽下的一杯水"></a><br>
 <b><a href="https://aureliengmz.github.io/glasslight/">Glasslight — 夕陽下的一杯水</a></b><br>
-<sub>🆕 · <a href="https://x.com/Aurelien_Gz">@Aurelien_Gz</a> · ♥ 230 · <a href="https://x.com/Aurelien_Gz/status/2128158126171881721">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Aurelien_Gz">@Aurelien_Gz</a> · ♥ 248 · <a href="https://x.com/Aurelien_Gz/status/2128158126171881721">▶ 影片</a></sub><br>
 <sub>即時玻璃折射實驗：低角度陽光照著一杯水，折射與焦散都在瀏覽器裡即時計算。作者拍下自家水杯的光影，讓 Fable 5.2 幾乎一比一重現，之後開源。</sub><br>
 <sub><a href="https://github.com/Aureliengmz/glasslight">原始碼</a></sub>
 </td>
@@ -242,24 +242,24 @@
 <sub><a href="https://fablelist.000ooo.ooo/zh-tw/prompts/?w=typed&ref=gh"><b>✨ 取得提示詞</b></a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://stormy.ai/hands"><img src="../assets/gifs/316.gif" width="100%" alt="Hands：機器人的手怎麼運作"></a><br>
+<b><a href="https://stormy.ai/hands">Hands：機器人的手怎麼運作</a></b><br>
+<sub><a href="https://x.com/Karmedge">@Karmedge</a> · ♥ 154 · <a href="https://x.com/Karmedge/status/2122394153497842080">▶ 影片</a></sub><br>
+<sub>互動講解頁：人形機器人的手怎麼運作、為什麼難做、成本多少。用了超過 10 億 token。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://clockendbader.github.io/fable-builds/heartbeat/"><img src="../assets/gifs/259.gif" width="100%" alt="One Heartbeat"></a><br>
 <b><a href="https://clockendbader.github.io/fable-builds/heartbeat/">One Heartbeat</a></b><br>
 <sub><a href="https://x.com/clockendbader">@clockendbader</a> · ♥ 153 · <a href="https://x.com/clockendbader/status/2121246903207961069">原文</a></sub><br>
 <sub>跳動的 3D 心臟，有即時心電圖與壓力曲線及心音；可比較正常、心房顫動、心臟傳導阻滯與主動脈瓣狹窄。它還自己寫了測試。</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/zh-tw/prompts/?w=one-heartbeat&ref=gh"><b>✨ 取得提示詞</b></a></sub>
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://stormy.ai/hands"><img src="../assets/gifs/316.gif" width="100%" alt="Hands：機器人的手怎麼運作"></a><br>
-<b><a href="https://stormy.ai/hands">Hands：機器人的手怎麼運作</a></b><br>
-<sub><a href="https://x.com/Karmedge">@Karmedge</a> · ♥ 153 · <a href="https://x.com/Karmedge/status/2122394153497842080">▶ 影片</a></sub><br>
-<sub>互動講解頁：人形機器人的手怎麼運作、為什麼難做、成本多少。用了超過 10 億 token。</sub>
-</td>
 <td width="33%" valign="top">
 <a href="https://motionsites.ai/?prompt=vante-ribbon-hero"><img src="../assets/gifs/048.gif" width="100%" alt="Ribbon Hero"></a><br>
 <b><a href="https://motionsites.ai/?prompt=vante-ribbon-hero">Ribbon Hero</a></b><br>
-<sub><a href="https://x.com/viktoroddy">@viktoroddy</a> · ♥ 140 · <a href="https://x.com/viktoroddy/status/2119985044542705916">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/viktoroddy">@viktoroddy</a> · ♥ 141 · <a href="https://x.com/viktoroddy/status/2119985044542705916">▶ 影片</a></sub><br>
 <sub>以 Fable 5.2 ＋ GPT Image 2.6 製作的首屏區塊。</sub>
 </td>
 <td width="33%" valign="top">
@@ -295,7 +295,7 @@
 <td width="33%" valign="top">
 <a href="https://crt-ident.vercel.app"><img src="../assets/gifs/444.gif" width="100%" alt="CRT Ident — 把你的名字做成 1986 年的標誌動畫"></a><br>
 <b><a href="https://crt-ident.vercel.app">CRT Ident — 把你的名字做成 1986 年的標誌動畫</a></b><br>
-<sub>🆕 · <a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 124 · <a href="https://x.com/AmirMushich/status/2127549864737399142">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 124 · <a href="https://x.com/AmirMushich/status/2127549864737399142">▶ 影片</a></sub><br>
 <sub>輸入名字，就能得到一段 1986 年 CRT 風格的標誌片頭動畫。作者用它為 Bethesda 做了一個。</sub>
 </td>
 <td width="33%" valign="top">
@@ -327,14 +327,20 @@
 <sub>不訓練神經網路就做出的 AI 文字偵測器。Claude 把每句話壓縮成另一種語言的筆記，第二個 Claude 用三種方式重寫，再把重寫結果和原文比對。作者表示誤判率低於 1%。</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://kevintngo.com/slow-light/"><img src="../assets/gifs/457.gif" width="100%" alt="Slow Light — 90 年代科幻動畫風無限縮放"></a><br>
+<b><a href="https://kevintngo.com/slow-light/">Slow Light — 90 年代科幻動畫風無限縮放</a></b><br>
+<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 64 · <a href="https://x.com/kevin_t_ngo/status/2128245482740933048">原文</a></sub><br>
+<sub>用二十張畫講一部太空歌劇，每張畫都藏在上一張裡面，一路放大故事就一路往下走，畫風是 90 年代科幻動畫。概念圖用 fal 生成，再由 Fable 5.2 用 JavaScript 重新畫出來。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://sael.net/seat-arena"><img src="../assets/gifs/182.gif" width="100%" alt="Best Seat in the House"></a><br>
 <b><a href="https://sael.net/seat-arena">Best Seat in the House</a></b><br>
 <sub><a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 62 · <a href="https://x.com/RyanSael/status/2120544205558915329">▶ 影片</a></sub><br>
 <sub>演唱會座位圖，買票前就能看到每個座位的實際視野。完全可互動。</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/zh-tw/prompts/?w=best-seat-in-the-house&ref=gh"><b>✨ 取得提示詞</b></a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="http://promptronic3000.com"><img src="../assets/gifs/358.gif" width="100%" alt="Promptronic 3000 Agent 模組合成器"></a><br>
 <b><a href="http://promptronic3000.com">Promptronic 3000 Agent 模組合成器</a></b><br>
@@ -347,20 +353,14 @@
 <sub><a href="https://x.com/andreysuperior">@andreysuperior</a> · ♥ 54 · <a href="https://x.com/andreysuperior/status/2124274426225008910">▶ 影片</a></sub><br>
 <sub>一片可以旋轉的 ζ 函數地形。102 個零點在瀏覽器裡即時找出並驗證，全都落在同一條線上，再加總起來重建質數。單一 HTML 檔，不用任何函式庫。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://tetriss22.github.io/pc-build-lab/"><img src="../assets/gifs/147.gif" width="100%" alt="PC Build Lab"></a><br>
 <b><a href="https://tetriss22.github.io/pc-build-lab/">PC Build Lab</a></b><br>
 <sub><a href="https://x.com/Tetriss112">@Tetriss112</a> · ♥ 50 · <a href="https://x.com/Tetriss112/status/2120520587411935288">▶ 影片</a></sub><br>
 <sub>在 3D 中分 8 步逐件組裝一台 $1,279 的電競主機——並在碰真零件前故意把它弄壞。</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/zh-tw/prompts/?w=pc-build-lab&ref=gh"><b>✨ 取得提示詞</b></a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://kevintngo.com/slow-light/"><img src="../assets/gifs/457.gif" width="100%" alt="Slow Light — 90 年代科幻動畫風無限縮放"></a><br>
-<b><a href="https://kevintngo.com/slow-light/">Slow Light — 90 年代科幻動畫風無限縮放</a></b><br>
-<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 43 · <a href="https://x.com/kevin_t_ngo/status/2128245482740933048">原文</a></sub><br>
-<sub>用二十張畫講一部太空歌劇，每張畫都藏在上一張裡面，一路放大故事就一路往下走，畫風是 90 年代科幻動畫。概念圖用 fal 生成，再由 Fable 5.2 用 JavaScript 重新畫出來。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://zkevinbai.com/apps/tesla-fsd"><img src="../assets/gifs/394.gif" width="100%" alt="How FSD Drives"></a><br>
@@ -400,7 +400,7 @@
 <td width="33%" valign="top">
 <a href="https://noclipepe.com/city"><img src="../assets/gifs/445.gif" width="100%" alt="DRIVE ANYWHERE — 把地球上任何地方變成可以開車的 3D 城市"></a><br>
 <b><a href="https://noclipepe.com/city">DRIVE ANYWHERE — 把地球上任何地方變成可以開車的 3D 城市</a></b><br>
-<sub>🆕 · <a href="https://x.com/noclipepe">@noclipepe</a> · ♥ 18 · <a href="https://x.com/noclipepe/status/2127411215534043630">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/noclipepe">@noclipepe</a> · ♥ 18 · <a href="https://x.com/noclipepe/status/2127411215534043630">▶ 影片</a></sub><br>
 <sub>在地圖上選一個點，按下 Build，看城市從地面長出來，然後用 WASD 開車，或匯出成 .glb 給 Blender。真實的街道和建築高度，在瀏覽器裡執行，不用註冊，不用 API key。</sub>
 </td>
 <td width="33%" valign="top">
