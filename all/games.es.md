@@ -185,18 +185,18 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://kevintngo.github.io/hollowcore/"><img src="../assets/gifs/467.gif" width="100%" alt="HOLLOWCORE — un bullet hell de estilo anime"></a><br>
+<b><a href="https://kevintngo.github.io/hollowcore/">HOLLOWCORE — un bullet hell de estilo anime</a></b><br>
+<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 904 · <a href="https://x.com/kevin_t_ngo/status/2129620714445844975">▶ Video</a></sub><br>
+<sub>Un shooter bullet hell de estilo anime con niveles procedurales, hecho con fal y Fable 5.2. Cada partida es distinta; se juega en el navegador.</sub><br>
+<sub><a href="https://github.com/kevintngo/hollowcore">Código fuente</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://noclipepe.pages.dev/chase"><img src="../assets/gifs/406.gif" width="100%" alt="Red Clay Chase — una persecución policial por caminos de tierra roja"></a><br>
 <b><a href="https://noclipepe.pages.dev/chase">Red Clay Chase — una persecución policial por caminos de tierra roja</a></b><br>
 <sub><a href="https://x.com/noclipepe">@noclipepe</a> · ♥ 871 · <a href="https://x.com/noclipepe/status/2124805085393813586">▶ Video</a></sub><br>
 <sub>Una persecución policial al estilo GTA que se juega en el navegador. Sin motor de juego y sin ningún recurso externo. El autor dice que Fable 5.2 le dedicó 2,5 horas y 115 dólares.</sub><br>
 <sub><a href="https://github.com/noclipepe/red-clay-chase">Código fuente</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://kevintngo.github.io/hollowcore/"><img src="../assets/gifs/467.gif" width="100%" alt="HOLLOWCORE — un bullet hell de estilo anime"></a><br>
-<b><a href="https://kevintngo.github.io/hollowcore/">HOLLOWCORE — un bullet hell de estilo anime</a></b><br>
-<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 832 · <a href="https://x.com/kevin_t_ngo/status/2129620714445844975">▶ Video</a></sub><br>
-<sub>Un shooter bullet hell de estilo anime con niveles procedurales, hecho con fal y Fable 5.2. Cada partida es distinta; se juega en el navegador.</sub><br>
-<sub><a href="https://github.com/kevintngo/hollowcore">Código fuente</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://patch.gg/play/blendi/solar"><img src="../assets/gifs/323.gif" width="100%" alt="Solar: un sistema solar diminuto que puedes recorrer volando"></a><br>
@@ -224,12 +224,18 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://www.spawn.co/@mattshumer/voxel-engine"><img src="../assets/gifs/004.gif" width="100%" alt="Voxel Engine"></a><br>
 <b><a href="https://www.spawn.co/@mattshumer/voxel-engine">Voxel Engine</a></b><br>
-<sub><a href="https://x.com/mattshumer_">@mattshumer_</a> · ♥ 748 · <a href="https://x.com/mattshumer_/status/2119870965106483384">▶ Video</a></sub><br>
+<sub><a href="https://x.com/mattshumer_">@mattshumer_</a> · ♥ 746 · <a href="https://x.com/mattshumer_/status/2119870965106483384">▶ Video</a></sub><br>
 <sub>Hecho con un solo prompt. Con sonido.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/es/prompts/?w=voxel-engine&ref=gh"><b>✨ Consigue el prompt</b></a></sub>
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://aphelion.pplx.app"><img src="../assets/gifs/439.gif" width="100%" alt="Aphelion Station — un shooter de arena inspirado en Quake 3"></a><br>
+<b><a href="https://aphelion.pplx.app">Aphelion Station — un shooter de arena inspirado en Quake 3</a></b><br>
+<sub><a href="https://x.com/AravSrinivas">@AravSrinivas</a> · ♥ 701 · <a href="https://x.com/AravSrinivas/status/2127435993674641499">▶ Video</a></sub><br>
+<sub>Un shooter de arena para el navegador: te abres paso entre guardias armados por una estación espacial hasta sus cubiertas abiertas, con cuatro armas de energía. Los proyectiles de plasma, el rayo de riel, las estelas de cohetes, los arcos eléctricos y las marcas de quemadura que brillan son shaders en tiempo real. Hecho en Perplexity en modo multiagente, con Fable 5.2 como orquestador y subagentes Gemini Neon, por unos $1240.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://tesana.com/game/ebb"><img src="../assets/gifs/379.gif" width="100%" alt="EBB — un plataformas de agua que cambia de forma"></a><br>
 <b><a href="https://tesana.com/game/ebb">EBB — un plataformas de agua que cambia de forma</a></b><br>
@@ -237,15 +243,9 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <sub>Un plataformas de físicas en el que eres agua que se derrite, se congela y flota para resolver puzles. Totalmente procedural, 190 KB, hecho en una hora.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://aphelion.pplx.app"><img src="../assets/gifs/439.gif" width="100%" alt="Aphelion Station — un shooter de arena inspirado en Quake 3"></a><br>
-<b><a href="https://aphelion.pplx.app">Aphelion Station — un shooter de arena inspirado en Quake 3</a></b><br>
-<sub><a href="https://x.com/AravSrinivas">@AravSrinivas</a> · ♥ 700 · <a href="https://x.com/AravSrinivas/status/2127435993674641499">▶ Video</a></sub><br>
-<sub>Un shooter de arena para el navegador: te abres paso entre guardias armados por una estación espacial hasta sus cubiertas abiertas, con cuatro armas de energía. Los proyectiles de plasma, el rayo de riel, las estelas de cohetes, los arcos eléctricos y las marcas de quemadura que brillan son shaders en tiempo real. Hecho en Perplexity en modo multiagente, con Fable 5.2 como orquestador y subagentes Gemini Neon, por unos $1240.</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://patch.gg/blendi/patchwork-quilt"><img src="../assets/gifs/190.gif" width="100%" alt="Patchwork Quilt"></a><br>
 <b><a href="https://patch.gg/blendi/patchwork-quilt">Patchwork Quilt</a></b><br>
-<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 670 · <a href="https://x.com/BlendiByl/status/2120746541636047347">▶ Video</a></sub><br>
+<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 669 · <a href="https://x.com/BlendiByl/status/2120746541636047347">▶ Video</a></sub><br>
 <sub>Un fragmento de juego estilo patchwork y stop-motion. Todo el mapa es código. Código abierto.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/es/prompts/?w=patchwork-quilt&ref=gh"><b>✨ Consigue el prompt</b></a></sub>
 </td>
@@ -288,7 +288,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://tesana.com/game/getting-there"><img src="../assets/gifs/442.gif" width="100%" alt="Getting There — un juego de cuento sobre un niño, un perro y un largo camino a casa"></a><br>
 <b><a href="https://tesana.com/game/getting-there">Getting There — un juego de cuento sobre un niño, un perro y un largo camino a casa</a></b><br>
-<sub><a href="https://x.com/Rubzem">@Rubzem</a> · ♥ 482 · <a href="https://x.com/Rubzem/status/2127489547328233732">▶ Video</a></sub><br>
+<sub><a href="https://x.com/Rubzem">@Rubzem</a> · ♥ 481 · <a href="https://x.com/Rubzem/status/2127489547328233732">▶ Video</a></sub><br>
 <sub>Un juego 2D tranquilo con aire de pintado a mano, hecho desde cero en 5 horas. Los 11 capítulos nuevos incluyen Machu Picchu, el Taj Mahal, la Gran Muralla, las pirámides, Río, un bosque de mariposas y un mercado navideño. Todo lo que ves y oyes se hizo con IA.</sub>
 </td>
 </tr>
@@ -451,7 +451,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://spawn.co/@robot/frontline-warfare-deathmatch"><img src="../assets/gifs/012.gif" width="100%" alt="Frontline Warfare Deathmatch"></a><br>
 <b><a href="https://spawn.co/@robot/frontline-warfare-deathmatch">Frontline Warfare Deathmatch</a></b><br>
-<sub><a href="https://x.com/alightinastorm">@alightinastorm</a> · ♥ 161 · <a href="https://x.com/alightinastorm/status/2120020469487440210">▶ Video</a></sub><br>
+<sub><a href="https://x.com/alightinastorm">@alightinastorm</a> · ♥ 162 · <a href="https://x.com/alightinastorm/status/2120020469487440210">▶ Video</a></sub><br>
 <sub>Un shooter al estilo Call of Duty en el navegador.</sub>
 </td>
 <td width="33%" valign="top">
@@ -486,7 +486,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://www.playreelbound.com/"><img src="../assets/gifs/458.gif" width="100%" alt="Reelbound — un RPG de acción para jugar en el navegador"></a><br>
 <b><a href="https://www.playreelbound.com/">Reelbound — un RPG de acción para jugar en el navegador</a></b><br>
-<sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 145 · <a href="https://x.com/kevin_t_ngo/status/2128354817794064456">▶ Video</a></sub><br>
+<sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 147 · <a href="https://x.com/kevin_t_ngo/status/2128354817794064456">▶ Video</a></sub><br>
 <sub>Un RPG de acción que dos personas hicieron en cuatro días con fal, Fable 5.2 y Unreal Engine 5.9, jugable en el navegador de escritorio. Una página aparte cuenta cómo se hizo.</sub><br>
 <sub><a href="https://reelbound-game.vercel.app/">Cómo se hizo</a></sub>
 </td>

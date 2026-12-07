@@ -94,7 +94,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/deedy/chess-chatarunga"><img src="../assets/gifs/420.gif" width="100%" alt="Chatarunga — 依存ゼロのRust製チェスエンジン"></a><br>
 <b><a href="https://github.com/deedy/chess-chatarunga">Chatarunga — 依存ゼロのRust製チェスエンジン</a></b><br>
-<sub><a href="https://x.com/deedydas">@deedydas</a> · ♥ 907 · <a href="https://x.com/deedydas/status/2126140365208224057">投稿</a></sub><br>
+<sub><a href="https://x.com/deedydas">@deedydas</a> · ♥ 906 · <a href="https://x.com/deedydas/status/2126140365208224057">投稿</a></sub><br>
 <sub>Rustでゼロから書いた依存関係なしのチェスエンジン。ELO 3533で世界トップ50〜100に入る実力。首位エンジンStockfish相手に37%のスコアを挙げ、7%の対局で詰ませる。すべてオープンソースで、約50ドルの計算資源をFableと他のいくつかのツールで使って作られた。</sub>
 </td>
 </tr>
@@ -137,7 +137,7 @@
 <td width="33%" valign="top">
 <a href="https://auden-english-135.netlify.app/"><img src="../assets/gifs/281.gif" width="100%" alt="失われた Auden の 1941 年の詩の授業を復元"></a><br>
 <b><a href="https://auden-english-135.netlify.app/">失われた Auden の 1941 年の詩の授業を復元</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 594 · <a href="https://x.com/emollick/status/2121641417483169934">投稿</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 593 · <a href="https://x.com/emollick/status/2121641417483169934">投稿</a></sub><br>
 <sub>Fable 5.2 が Internet Archive のマイナーな本と散らばったメモから、W. H. Auden の「人文学で最も難しい」授業を再構成した。</sub>
 </td>
 </tr>
@@ -188,7 +188,7 @@
 <td width="33%" valign="top">
 <a href="https://guizang.ai"><img src="../assets/gifs/469.gif" width="100%" alt="Guizang — 個人サイト"></a><br>
 <b><a href="https://guizang.ai">Guizang — 個人サイト</a></b><br>
-<sub>🆕 · <a href="https://x.com/op7418">@op7418</a> · ♥ 381 · <a href="https://x.com/op7418/status/2129473465493471252">投稿</a></sub><br>
+<sub>🆕 · <a href="https://x.com/op7418">@op7418</a> · ♥ 384 · <a href="https://x.com/op7418/status/2129473465493471252">投稿</a></sub><br>
 <sub>デザイナー兼クリエイターが、主に Fable 5.2、Google Neon、Opus 5.5 で個人サイトを作り直しました。素材は Jimeng CLI と Tripo CLI、データは自身の個人 Agent メモリプロジェクトから。</sub>
 </td>
 <td width="33%" valign="top">
@@ -215,7 +215,7 @@
 <td width="33%" valign="top">
 <a href="https://aureliengmz.github.io/glasslight/"><img src="../assets/gifs/456.gif" width="100%" alt="Glasslight — 夕日の中の一杯の水"></a><br>
 <b><a href="https://aureliengmz.github.io/glasslight/">Glasslight — 夕日の中の一杯の水</a></b><br>
-<sub><a href="https://x.com/Aurelien_Gz">@Aurelien_Gz</a> · ♥ 257 · <a href="https://x.com/Aurelien_Gz/status/2128158126171881721">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/Aurelien_Gz">@Aurelien_Gz</a> · ♥ 258 · <a href="https://x.com/Aurelien_Gz/status/2128158126171881721">▶ 動画</a></sub><br>
 <sub>リアルタイムのガラス屈折実験。低い日差しに照らされたコップの水で、屈折とコースティクスをブラウザ上でリアルタイムに計算します。作者が自分のコップを撮影し、Fable 5.2 にほぼ 1:1 で再現させ、オープンソース化しました。</sub><br>
 <sub><a href="https://github.com/Aureliengmz/glasslight">ソースコード</a></sub>
 </td>
@@ -265,7 +265,7 @@
 <td width="33%" valign="top">
 <a href="https://motionsites.ai/?prompt=vante-ribbon-hero"><img src="../assets/gifs/048.gif" width="100%" alt="Ribbon Hero"></a><br>
 <b><a href="https://motionsites.ai/?prompt=vante-ribbon-hero">Ribbon Hero</a></b><br>
-<sub><a href="https://x.com/viktoroddy">@viktoroddy</a> · ♥ 140 · <a href="https://x.com/viktoroddy/status/2119985044542705916">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/viktoroddy">@viktoroddy</a> · ♥ 141 · <a href="https://x.com/viktoroddy/status/2119985044542705916">▶ 動画</a></sub><br>
 <sub>Fable 5.2 + GPT Image 2.6 で作ったヒーローセクション。</sub>
 </td>
 </tr>
@@ -301,7 +301,7 @@
 <td width="33%" valign="top">
 <a href="https://crt-ident.vercel.app"><img src="../assets/gifs/444.gif" width="100%" alt="CRT Ident — あなたの名前を 1986 年のロゴアニメーションに"></a><br>
 <b><a href="https://crt-ident.vercel.app">CRT Ident — あなたの名前を 1986 年のロゴアニメーションに</a></b><br>
-<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 123 · <a href="https://x.com/AmirMushich/status/2127549864737399142">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 124 · <a href="https://x.com/AmirMushich/status/2127549864737399142">▶ 動画</a></sub><br>
 <sub>名前を入力すると、1986 年のブラウン管風ロゴアイデント・アニメーションができる。作者はこれで Bethesda のロゴを作った。</sub>
 </td>
 <td width="33%" valign="top">
@@ -316,13 +316,13 @@
 <td width="33%" valign="top">
 <a href="https://kevintngo.com/slow-light/"><img src="../assets/gifs/457.gif" width="100%" alt="Slow Light — 90年代SFアニメ風の無限ズーム"></a><br>
 <b><a href="https://kevintngo.com/slow-light/">Slow Light — 90年代SFアニメ風の無限ズーム</a></b><br>
-<sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 76 · <a href="https://x.com/kevin_t_ngo/status/2128245482740933048">投稿</a></sub><br>
+<sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 77 · <a href="https://x.com/kevin_t_ngo/status/2128245482740933048">投稿</a></sub><br>
 <sub>20枚の絵で語るスペースオペラ。各絵は前の絵の中に隠れていて、ズームし続けると物語が進みます。90年代SFアニメ風。コンセプト画像は fal で作り、Fable 5.2 が JavaScript で描き直しました。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://andreysuperiorgit.github.io/v8/"><img src="../assets/gifs/373.gif" width="100%" alt="V8 Four-Stroke"></a><br>
 <b><a href="https://andreysuperiorgit.github.io/v8/">V8 Four-Stroke</a></b><br>
-<sub><a href="https://x.com/andreysuperior">@andreysuperior</a> · ♥ 73 · <a href="https://x.com/andreysuperior/status/2123928682603430384">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/andreysuperior">@andreysuperior</a> · ♥ 74 · <a href="https://x.com/andreysuperior/status/2123928682603430384">▶ 動画</a></sub><br>
 <sub>ブラウザのタブで空ぶかしできる 7.0 リッター V8。ピストン、クランク、カムシャフト、16 本のバルブが実寸どおりに動き、回転が上がるとエキマニが赤く光る。124 KB の HTML ファイル 1 つ、プロンプト 1 回と追加指示 23 回。</sub>
 </td>
 <td width="33%" valign="top">
@@ -358,7 +358,7 @@
 <td width="33%" valign="top">
 <a href="https://andreysuperiorgit.github.io/riemann"><img src="../assets/gifs/381.gif" width="100%" alt="Riemann Hypothesis, live"></a><br>
 <b><a href="https://andreysuperiorgit.github.io/riemann">Riemann Hypothesis, live</a></b><br>
-<sub><a href="https://x.com/andreysuperior">@andreysuperior</a> · ♥ 52 · <a href="https://x.com/andreysuperior/status/2124274426225008910">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/andreysuperior">@andreysuperior</a> · ♥ 53 · <a href="https://x.com/andreysuperior/status/2124274426225008910">▶ 動画</a></sub><br>
 <sub>回して眺められるゼータ関数の地形。102 個の零点をブラウザ上でその場で求めて検証し、すべてが 1 本の線上に並び、足し合わせると素数が再現されます。ライブラリなしの HTML ファイル 1 つ。</sub>
 </td>
 <td width="33%" valign="top">

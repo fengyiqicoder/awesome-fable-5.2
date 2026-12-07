@@ -5,8 +5,8 @@
 <h3>Что люди сделали с Claude Fable 5.2 — открывай и играй</h3>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Works](https://img.shields.io/badge/работы-296-6b4eff)](#-игры)
-[![Demos](https://img.shields.io/badge/видеодемо-169-ff7a59)](#-видеодемо)
+[![Works](https://img.shields.io/badge/работы-297-6b4eff)](#-игры)
+[![Demos](https://img.shields.io/badge/видеодемо-171-ff7a59)](#-видеодемо)
 [![Links checked](https://img.shields.io/badge/ссылки_проверены-2026--12--07-2ea44f)](#-как-помочь)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 
@@ -18,11 +18,11 @@
 
 </div>
 
-296 работ онлайн и 169 видеодемо на Claude Fable 5.2, все ссылки проверены 2026-12-07. Обновляется каждый день; ⭐ помогает.
+297 работ онлайн и 171 видеодемо на Claude Fable 5.2, все ссылки проверены 2026-12-07. Обновляется каждый день; ⭐ помогает.
 
 ## 📑 Содержание
 
-[⭐ Самые любимые](#-самые-любимые) · [🆕 Новое](#-новое) · [🎮 Игры](#-игры) 141 · [🌍 3D-миры и сцены](#-3d-миры-и-сцены) 64 · [🧰 Сайты и инструменты](#-сайты-и-инструменты) 70 · [🎬 Анимация и фильмы](#-анимация-и-фильмы) 21 · [📺 Видеодемо](#-видеодемо) 169 · [🤝 Как помочь](#-как-помочь)
+[⭐ Самые любимые](#-самые-любимые) · [🆕 Новое](#-новое) · [🎮 Игры](#-игры) 141 · [🌍 3D-миры и сцены](#-3d-миры-и-сцены) 65 · [🧰 Сайты и инструменты](#-сайты-и-инструменты) 70 · [🎬 Анимация и фильмы](#-анимация-и-фильмы) 21 · [📺 Видеодемо](#-видеодемо) 171 · [🤝 Как помочь](#-как-помочь)
 
 ## ⭐ Самые любимые
 
@@ -89,14 +89,14 @@
 <td width="33%" valign="top">
 <a href="https://kevintngo.github.io/hollowcore/"><img src="assets/gifs/467.gif" width="100%" alt="HOLLOWCORE — аниме-буллет-хелл"></a><br>
 <b><a href="https://kevintngo.github.io/hollowcore/">HOLLOWCORE — аниме-буллет-хелл</a></b><br>
-<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 832 · <a href="https://x.com/kevin_t_ngo/status/2129620714445844975">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 904 · <a href="https://x.com/kevin_t_ngo/status/2129620714445844975">▶ Видео</a></sub><br>
 <sub>Аниме-шутер в жанре буллет-хелл с процедурными уровнями, сделанный с fal и Fable 5.2. Каждый забег разный; играть можно в браузере.</sub><br>
 <sub><a href="https://github.com/kevintngo/hollowcore">Исходный код</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://aureliengmz.github.io/cloud-surfing/"><img src="assets/gifs/468.gif" width="100%" alt="Cloud Surfing"></a><br>
 <b><a href="https://aureliengmz.github.io/cloud-surfing/">Cloud Surfing</a></b><br>
-<sub>🆕 · <a href="https://x.com/Aurelien_Gz">@Aurelien_Gz</a> · ♥ 549 · <a href="https://x.com/Aurelien_Gz/status/2128890930107208027">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Aurelien_Gz">@Aurelien_Gz</a> · ♥ 553 · <a href="https://x.com/Aurelien_Gz/status/2128890930107208027">▶ Видео</a></sub><br>
 <sub>Опенсорсный эксперимент, где вы сёрфите по морю облаков, сделанный с Fable 5.2. Работает в браузере.</sub><br>
 <sub><a href="https://github.com/Aureliengmz/cloud-surfing">Исходный код</a></sub>
 </td>
@@ -388,25 +388,25 @@
 <sub>3D-сцена в стиле ар-деко из мультсериала о Бэтмене, целиком нарисованная кодом. Открытый исходный код.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://aureliengmz.github.io/cloud-surfing/"><img src="assets/gifs/468.gif" width="100%" alt="Cloud Surfing"></a><br>
+<b><a href="https://aureliengmz.github.io/cloud-surfing/">Cloud Surfing</a></b><br>
+<sub>🆕 · <a href="https://x.com/Aurelien_Gz">@Aurelien_Gz</a> · ♥ 553 · <a href="https://x.com/Aurelien_Gz/status/2128890930107208027">▶ Видео</a></sub><br>
+<sub>Опенсорсный эксперимент, где вы сёрфите по морю облаков, сделанный с Fable 5.2. Работает в браузере.</sub><br>
+<sub><a href="https://github.com/Aureliengmz/cloud-surfing">Исходный код</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://supernatural-ft.vercel.app/fire-in-ice"><img src="assets/gifs/221.gif" width="100%" alt="Fire in Ice"></a><br>
 <b><a href="https://supernatural-ft.vercel.app/fire-in-ice">Fire in Ice</a></b><br>
 <sub><a href="https://x.com/tkm_hmng8">@tkm_hmng8</a> · ♥ 550 · <a href="https://x.com/tkm_hmng8/status/2120813043101946324">▶ Видео</a></sub><br>
 <sub>Реалистичный огонь, горящий внутри льда, на чистом WebGPU без three.js.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ru/prompts/?w=fire-in-ice&ref=gh"><b>✨ Получить промпт</b></a></sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://aureliengmz.github.io/cloud-surfing/"><img src="assets/gifs/468.gif" width="100%" alt="Cloud Surfing"></a><br>
-<b><a href="https://aureliengmz.github.io/cloud-surfing/">Cloud Surfing</a></b><br>
-<sub>🆕 · <a href="https://x.com/Aurelien_Gz">@Aurelien_Gz</a> · ♥ 549 · <a href="https://x.com/Aurelien_Gz/status/2128890930107208027">▶ Видео</a></sub><br>
-<sub>Опенсорсный эксперимент, где вы сёрфите по морю облаков, сделанный с Fable 5.2. Работает в браузере.</sub><br>
-<sub><a href="https://github.com/Aureliengmz/cloud-surfing">Исходный код</a></sub>
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/walking-block"><img src="assets/gifs/318.gif" width="100%" alt="Walking Block: шагающая советская панелька"></a><br>
 <b><a href="https://github.com/Leonxlnx/walking-block">Walking Block: шагающая советская панелька</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 419 · <a href="https://x.com/LexnLin/status/2122359035751989341">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 420 · <a href="https://x.com/LexnLin/status/2122359035751989341">▶ Видео</a></sub><br>
 <sub>Огромная советская панельная многоэтажка на восьми механических ногах идёт через мокрое поле в сумеречном тумане. Геометрия, текстуры и шейдеры целиком написаны на three.js, а из той же сцены отрендерен 45-секундный фильм.</sub>
 </td>
 <td width="33%" valign="top">
@@ -442,7 +442,7 @@
 <td width="33%" valign="top">
 <a href="https://opengame.io/@ball-zee/a-journey"><img src="assets/gifs/441.gif" width="100%" alt="A Journey — мир для сёрфинга внутри цилиндра О'Нила"></a><br>
 <b><a href="https://opengame.io/@ball-zee/a-journey">A Journey — мир для сёрфинга внутри цилиндра О'Нила</a></b><br>
-<sub><a href="https://x.com/KaladinOG">@KaladinOG</a> · ♥ 239 · <a href="https://x.com/KaladinOG/status/2127480224874889592">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/KaladinOG">@KaladinOG</a> · ♥ 241 · <a href="https://x.com/KaladinOG/status/2127480224874889592">▶ Видео</a></sub><br>
 <sub>Исследуйте пустыню, снега и луга на внутренней поверхности цилиндра О'Нила — на доске или с джетпаком. three.js + WebGPU, сделано с Claude Fable 5.2 за несколько дней.</sub>
 </td>
 </tr>
@@ -470,7 +470,7 @@
 </tr>
 </table>
 
-<p align="center"><b><a href="all/3d-worlds.ru.md">Смотреть все 64 →</a></b></p>
+<p align="center"><b><a href="all/3d-worlds.ru.md">Смотреть все 65 →</a></b></p>
 
 <div align="right"><a href="#-содержание">↑ К содержанию</a></div>
 
@@ -566,7 +566,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/deedy/chess-chatarunga"><img src="assets/gifs/420.gif" width="100%" alt="Chatarunga — шахматный движок на Rust без зависимостей"></a><br>
 <b><a href="https://github.com/deedy/chess-chatarunga">Chatarunga — шахматный движок на Rust без зависимостей</a></b><br>
-<sub><a href="https://x.com/deedydas">@deedydas</a> · ♥ 907 · <a href="https://x.com/deedydas/status/2126140365208224057">Пост</a></sub><br>
+<sub><a href="https://x.com/deedydas">@deedydas</a> · ♥ 906 · <a href="https://x.com/deedydas/status/2126140365208224057">Пост</a></sub><br>
 <sub>Шахматный движок, написанный с нуля на Rust без зависимостей, с рейтингом ELO 3533, входит в топ-50–100 мира. Набирает 37% против движка номер один Stockfish и ставит ему мат в 7% партий. Полностью с открытым кодом, сделан примерно за $50 вычислений с помощью Fable и ещё нескольких инструментов.</sub>
 </td>
 </tr>
@@ -609,7 +609,7 @@
 <td width="33%" valign="top">
 <a href="https://auden-english-135.netlify.app/"><img src="assets/gifs/281.gif" width="100%" alt="Утраченный курс поэзии Одена 1941 года, восстановленный"></a><br>
 <b><a href="https://auden-english-135.netlify.app/">Утраченный курс поэзии Одена 1941 года, восстановленный</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 594 · <a href="https://x.com/emollick/status/2121641417483169934">Пост</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 593 · <a href="https://x.com/emollick/status/2121641417483169934">Пост</a></sub><br>
 <sub>Fable 5.2 восстановил курс У. Х. Одена, «самый сложный в гуманитарных науках», по малоизвестной книге из Internet Archive и разрозненным заметкам.</sub>
 </td>
 </tr>
@@ -966,7 +966,7 @@
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-demos.ru.md">Смотреть все 169 →</a></b></p>
+<p align="center"><b><a href="all/video-demos.ru.md">Смотреть все 171 →</a></b></p>
 
 ## 🤝 Как помочь
 
@@ -986,7 +986,7 @@
 
 ## 📰 Новости
 
-- **2026-12-07**: +10 работ и +4 видеодемо.
+- **2026-12-07**: +11 работ и +6 видеодемо.
 - **2026-12-04**: +4 работ и +1 видеодемо.
 - **2026-12-03**: +5 работ и +0 видеодемо.
 - **2026-12-02**: +4 работ и +3 видеодемо.

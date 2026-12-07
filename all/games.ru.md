@@ -185,18 +185,18 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://kevintngo.github.io/hollowcore/"><img src="../assets/gifs/467.gif" width="100%" alt="HOLLOWCORE — аниме-буллет-хелл"></a><br>
+<b><a href="https://kevintngo.github.io/hollowcore/">HOLLOWCORE — аниме-буллет-хелл</a></b><br>
+<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 904 · <a href="https://x.com/kevin_t_ngo/status/2129620714445844975">▶ Видео</a></sub><br>
+<sub>Аниме-шутер в жанре буллет-хелл с процедурными уровнями, сделанный с fal и Fable 5.2. Каждый забег разный; играть можно в браузере.</sub><br>
+<sub><a href="https://github.com/kevintngo/hollowcore">Исходный код</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://noclipepe.pages.dev/chase"><img src="../assets/gifs/406.gif" width="100%" alt="Red Clay Chase — полицейская погоня по красным грунтовым дорогам"></a><br>
 <b><a href="https://noclipepe.pages.dev/chase">Red Clay Chase — полицейская погоня по красным грунтовым дорогам</a></b><br>
 <sub><a href="https://x.com/noclipepe">@noclipepe</a> · ♥ 871 · <a href="https://x.com/noclipepe/status/2124805085393813586">▶ Видео</a></sub><br>
 <sub>Полицейская погоня в духе GTA, работает прямо в браузере. Без игрового движка и без единого ассета. По словам автора, Fable 5.2 потратила на неё 2,5 часа и 115 долларов.</sub><br>
 <sub><a href="https://github.com/noclipepe/red-clay-chase">Исходный код</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://kevintngo.github.io/hollowcore/"><img src="../assets/gifs/467.gif" width="100%" alt="HOLLOWCORE — аниме-буллет-хелл"></a><br>
-<b><a href="https://kevintngo.github.io/hollowcore/">HOLLOWCORE — аниме-буллет-хелл</a></b><br>
-<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 832 · <a href="https://x.com/kevin_t_ngo/status/2129620714445844975">▶ Видео</a></sub><br>
-<sub>Аниме-шутер в жанре буллет-хелл с процедурными уровнями, сделанный с fal и Fable 5.2. Каждый забег разный; играть можно в браузере.</sub><br>
-<sub><a href="https://github.com/kevintngo/hollowcore">Исходный код</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://patch.gg/play/blendi/solar"><img src="../assets/gifs/323.gif" width="100%" alt="Solar — крошечная Солнечная система, по которой можно летать"></a><br>
@@ -224,12 +224,18 @@
 <td width="33%" valign="top">
 <a href="https://www.spawn.co/@mattshumer/voxel-engine"><img src="../assets/gifs/004.gif" width="100%" alt="Voxel Engine"></a><br>
 <b><a href="https://www.spawn.co/@mattshumer/voxel-engine">Voxel Engine</a></b><br>
-<sub><a href="https://x.com/mattshumer_">@mattshumer_</a> · ♥ 748 · <a href="https://x.com/mattshumer_/status/2119870965106483384">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/mattshumer_">@mattshumer_</a> · ♥ 746 · <a href="https://x.com/mattshumer_/status/2119870965106483384">▶ Видео</a></sub><br>
 <sub>Сделано из одного промпта. Со звуком.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ru/prompts/?w=voxel-engine&ref=gh"><b>✨ Получить промпт</b></a></sub>
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://aphelion.pplx.app"><img src="../assets/gifs/439.gif" width="100%" alt="Aphelion Station — арена-шутер в духе Quake 3"></a><br>
+<b><a href="https://aphelion.pplx.app">Aphelion Station — арена-шутер в духе Quake 3</a></b><br>
+<sub><a href="https://x.com/AravSrinivas">@AravSrinivas</a> · ♥ 701 · <a href="https://x.com/AravSrinivas/status/2127435993674641499">▶ Видео</a></sub><br>
+<sub>Браузерный арена-шутер: с четырьмя энергетическими оружиями вы пробиваетесь сквозь вооружённую охрану космической станции на её открытые палубы. Плазменные заряды, рельсовый луч, следы ракет, дуговые молнии и светящиеся следы ожогов — всё это шейдеры в реальном времени. Сделано в Perplexity в мультиагентном режиме: Fable 5.2 — оркестратор, Gemini Neon — субагенты; обошлось примерно в $1240.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://tesana.com/game/ebb"><img src="../assets/gifs/379.gif" width="100%" alt="EBB — платформер про воду, меняющую форму"></a><br>
 <b><a href="https://tesana.com/game/ebb">EBB — платформер про воду, меняющую форму</a></b><br>
@@ -237,15 +243,9 @@
 <sub>Физический платформер, где вы играете за воду: она тает, замерзает и парит, чтобы решать головоломки. Полностью процедурный, 190 КБ, сделан за час.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://aphelion.pplx.app"><img src="../assets/gifs/439.gif" width="100%" alt="Aphelion Station — арена-шутер в духе Quake 3"></a><br>
-<b><a href="https://aphelion.pplx.app">Aphelion Station — арена-шутер в духе Quake 3</a></b><br>
-<sub><a href="https://x.com/AravSrinivas">@AravSrinivas</a> · ♥ 700 · <a href="https://x.com/AravSrinivas/status/2127435993674641499">▶ Видео</a></sub><br>
-<sub>Браузерный арена-шутер: с четырьмя энергетическими оружиями вы пробиваетесь сквозь вооружённую охрану космической станции на её открытые палубы. Плазменные заряды, рельсовый луч, следы ракет, дуговые молнии и светящиеся следы ожогов — всё это шейдеры в реальном времени. Сделано в Perplexity в мультиагентном режиме: Fable 5.2 — оркестратор, Gemini Neon — субагенты; обошлось примерно в $1240.</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://patch.gg/blendi/patchwork-quilt"><img src="../assets/gifs/190.gif" width="100%" alt="Patchwork Quilt"></a><br>
 <b><a href="https://patch.gg/blendi/patchwork-quilt">Patchwork Quilt</a></b><br>
-<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 670 · <a href="https://x.com/BlendiByl/status/2120746541636047347">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 669 · <a href="https://x.com/BlendiByl/status/2120746541636047347">▶ Видео</a></sub><br>
 <sub>Фрагмент игры в стиле лоскутного одеяла и стоп-моушена. Вся карта — код. Открытый исходный код.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ru/prompts/?w=patchwork-quilt&ref=gh"><b>✨ Получить промпт</b></a></sub>
 </td>
@@ -288,7 +288,7 @@
 <td width="33%" valign="top">
 <a href="https://tesana.com/game/getting-there"><img src="../assets/gifs/442.gif" width="100%" alt="Getting There — игра-книжка о ребёнке, собаке и долгой дороге домой"></a><br>
 <b><a href="https://tesana.com/game/getting-there">Getting There — игра-книжка о ребёнке, собаке и долгой дороге домой</a></b><br>
-<sub><a href="https://x.com/Rubzem">@Rubzem</a> · ♥ 482 · <a href="https://x.com/Rubzem/status/2127489547328233732">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/Rubzem">@Rubzem</a> · ♥ 481 · <a href="https://x.com/Rubzem/status/2127489547328233732">▶ Видео</a></sub><br>
 <sub>Спокойная 2D-игра с ощущением ручной росписи, сделанная с нуля за 5 часов. Среди 11 новых глав — Мачу-Пикчу, Тадж-Махал, Великая Китайская стена, пирамиды, Рио, лес бабочек и рождественская ярмарка. Всё, что вы видите и слышите, создано ИИ.</sub>
 </td>
 </tr>
@@ -451,7 +451,7 @@
 <td width="33%" valign="top">
 <a href="https://spawn.co/@robot/frontline-warfare-deathmatch"><img src="../assets/gifs/012.gif" width="100%" alt="Frontline Warfare Deathmatch"></a><br>
 <b><a href="https://spawn.co/@robot/frontline-warfare-deathmatch">Frontline Warfare Deathmatch</a></b><br>
-<sub><a href="https://x.com/alightinastorm">@alightinastorm</a> · ♥ 161 · <a href="https://x.com/alightinastorm/status/2120020469487440210">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/alightinastorm">@alightinastorm</a> · ♥ 162 · <a href="https://x.com/alightinastorm/status/2120020469487440210">▶ Видео</a></sub><br>
 <sub>Шутер в стиле Call of Duty прямо в браузере.</sub>
 </td>
 <td width="33%" valign="top">
@@ -486,7 +486,7 @@
 <td width="33%" valign="top">
 <a href="https://www.playreelbound.com/"><img src="../assets/gifs/458.gif" width="100%" alt="Reelbound — экшен-RPG прямо в браузере"></a><br>
 <b><a href="https://www.playreelbound.com/">Reelbound — экшен-RPG прямо в браузере</a></b><br>
-<sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 145 · <a href="https://x.com/kevin_t_ngo/status/2128354817794064456">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 147 · <a href="https://x.com/kevin_t_ngo/status/2128354817794064456">▶ Видео</a></sub><br>
 <sub>Экшен-RPG, который два человека сделали за четыре дня с помощью fal, Fable 5.2 и Unreal Engine 5.9; играть можно в браузере на компьютере. Отдельная страница рассказывает, как его делали.</sub><br>
 <sub><a href="https://reelbound-game.vercel.app/">Как это сделано</a></sub>
 </td>

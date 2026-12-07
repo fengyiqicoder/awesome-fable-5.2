@@ -94,7 +94,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/deedy/chess-chatarunga"><img src="../assets/gifs/420.gif" width="100%" alt="Chatarunga — 의존성 없는 Rust 체스 엔진"></a><br>
 <b><a href="https://github.com/deedy/chess-chatarunga">Chatarunga — 의존성 없는 Rust 체스 엔진</a></b><br>
-<sub><a href="https://x.com/deedydas">@deedydas</a> · ♥ 907 · <a href="https://x.com/deedydas/status/2126140365208224057">게시물</a></sub><br>
+<sub><a href="https://x.com/deedydas">@deedydas</a> · ♥ 906 · <a href="https://x.com/deedydas/status/2126140365208224057">게시물</a></sub><br>
 <sub>Rust로 처음부터 작성한 의존성 제로 체스 엔진. ELO 3533으로 세계 50~100위권에 든다. 1위 엔진 Stockfish를 상대로 37%를 득점하고 7%의 대국에서 체크메이트를 만든다. 전부 오픈소스이며 약 50달러어치 연산을 Fable과 몇 가지 도구로 써서 만들었다.</sub>
 </td>
 </tr>
@@ -137,7 +137,7 @@
 <td width="33%" valign="top">
 <a href="https://auden-english-135.netlify.app/"><img src="../assets/gifs/281.gif" width="100%" alt="사라진 Auden의 1941년 시 수업 복원"></a><br>
 <b><a href="https://auden-english-135.netlify.app/">사라진 Auden의 1941년 시 수업 복원</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 594 · <a href="https://x.com/emollick/status/2121641417483169934">게시물</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 593 · <a href="https://x.com/emollick/status/2121641417483169934">게시물</a></sub><br>
 <sub>Fable 5.2가 Internet Archive의 잘 알려지지 않은 책과 흩어진 메모를 바탕으로 W. H. Auden의 '인문학에서 가장 어려운' 수업을 재구성했습니다.</sub>
 </td>
 </tr>
@@ -188,7 +188,7 @@
 <td width="33%" valign="top">
 <a href="https://guizang.ai"><img src="../assets/gifs/469.gif" width="100%" alt="Guizang — 개인 웹사이트"></a><br>
 <b><a href="https://guizang.ai">Guizang — 개인 웹사이트</a></b><br>
-<sub>🆕 · <a href="https://x.com/op7418">@op7418</a> · ♥ 381 · <a href="https://x.com/op7418/status/2129473465493471252">게시물</a></sub><br>
+<sub>🆕 · <a href="https://x.com/op7418">@op7418</a> · ♥ 384 · <a href="https://x.com/op7418/status/2129473465493471252">게시물</a></sub><br>
 <sub>디자이너이자 크리에이터가 주로 Fable 5.2, Google Neon, Opus 5.5로 개인 사이트를 새로 만들었어요. 에셋은 Jimeng CLI와 Tripo CLI, 데이터는 개인 Agent 메모리 프로젝트에서 가져왔습니다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -215,7 +215,7 @@
 <td width="33%" valign="top">
 <a href="https://aureliengmz.github.io/glasslight/"><img src="../assets/gifs/456.gif" width="100%" alt="Glasslight — 노을 속 물 한 잔"></a><br>
 <b><a href="https://aureliengmz.github.io/glasslight/">Glasslight — 노을 속 물 한 잔</a></b><br>
-<sub><a href="https://x.com/Aurelien_Gz">@Aurelien_Gz</a> · ♥ 257 · <a href="https://x.com/Aurelien_Gz/status/2128158126171881721">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/Aurelien_Gz">@Aurelien_Gz</a> · ♥ 258 · <a href="https://x.com/Aurelien_Gz/status/2128158126171881721">▶ 영상</a></sub><br>
 <sub>실시간 유리 굴절 실험입니다. 낮게 비치는 햇빛 아래 물 한 잔의 굴절과 커스틱을 브라우저에서 실시간으로 계산합니다. 작가가 직접 찍은 물컵을 Fable 5.2로 거의 1:1 재현한 뒤 오픈소스로 공개했습니다.</sub><br>
 <sub><a href="https://github.com/Aureliengmz/glasslight">소스 코드</a></sub>
 </td>
@@ -265,7 +265,7 @@
 <td width="33%" valign="top">
 <a href="https://motionsites.ai/?prompt=vante-ribbon-hero"><img src="../assets/gifs/048.gif" width="100%" alt="Ribbon Hero"></a><br>
 <b><a href="https://motionsites.ai/?prompt=vante-ribbon-hero">Ribbon Hero</a></b><br>
-<sub><a href="https://x.com/viktoroddy">@viktoroddy</a> · ♥ 140 · <a href="https://x.com/viktoroddy/status/2119985044542705916">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/viktoroddy">@viktoroddy</a> · ♥ 141 · <a href="https://x.com/viktoroddy/status/2119985044542705916">▶ 영상</a></sub><br>
 <sub>Fable 5.2 + GPT Image 2.6으로 만든 히어로 섹션.</sub>
 </td>
 </tr>
@@ -301,7 +301,7 @@
 <td width="33%" valign="top">
 <a href="https://crt-ident.vercel.app"><img src="../assets/gifs/444.gif" width="100%" alt="CRT Ident — 당신의 이름을 1986년 로고 애니메이션으로"></a><br>
 <b><a href="https://crt-ident.vercel.app">CRT Ident — 당신의 이름을 1986년 로고 애니메이션으로</a></b><br>
-<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 123 · <a href="https://x.com/AmirMushich/status/2127549864737399142">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 124 · <a href="https://x.com/AmirMushich/status/2127549864737399142">▶ 영상</a></sub><br>
 <sub>이름을 입력하면 1986년 CRT 스타일의 로고 아이덴트 애니메이션이 만들어진다. 제작자는 이걸로 Bethesda 로고를 만들었다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -316,13 +316,13 @@
 <td width="33%" valign="top">
 <a href="https://kevintngo.com/slow-light/"><img src="../assets/gifs/457.gif" width="100%" alt="Slow Light — 90년대 SF 애니메이션풍 무한 줌"></a><br>
 <b><a href="https://kevintngo.com/slow-light/">Slow Light — 90년대 SF 애니메이션풍 무한 줌</a></b><br>
-<sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 76 · <a href="https://x.com/kevin_t_ngo/status/2128245482740933048">게시물</a></sub><br>
+<sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 77 · <a href="https://x.com/kevin_t_ngo/status/2128245482740933048">게시물</a></sub><br>
 <sub>스무 장의 그림으로 들려주는 스페이스 오페라로, 각 그림이 앞 그림 안에 숨어 있어 계속 확대하면 이야기가 이어집니다. 90년대 SF 애니메이션 화풍입니다. 콘셉트 이미지는 fal로 만들고 Fable 5.2가 JavaScript로 다시 그렸습니다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://andreysuperiorgit.github.io/v8/"><img src="../assets/gifs/373.gif" width="100%" alt="V8 Four-Stroke"></a><br>
 <b><a href="https://andreysuperiorgit.github.io/v8/">V8 Four-Stroke</a></b><br>
-<sub><a href="https://x.com/andreysuperior">@andreysuperior</a> · ♥ 73 · <a href="https://x.com/andreysuperior/status/2123928682603430384">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/andreysuperior">@andreysuperior</a> · ♥ 74 · <a href="https://x.com/andreysuperior/status/2123928682603430384">▶ 영상</a></sub><br>
 <sub>브라우저 탭에서 공회전을 올려 볼 수 있는 7.0리터 V8. 피스톤, 크랭크, 캠축, 밸브 16개가 실제 치수대로 움직이고 회전수가 오르면 배기 매니폴드가 달아오른다. 124 KB짜리 HTML 파일 하나, 프롬프트 1번에 추가 요청 23번.</sub>
 </td>
 <td width="33%" valign="top">
@@ -358,7 +358,7 @@
 <td width="33%" valign="top">
 <a href="https://andreysuperiorgit.github.io/riemann"><img src="../assets/gifs/381.gif" width="100%" alt="Riemann Hypothesis, live"></a><br>
 <b><a href="https://andreysuperiorgit.github.io/riemann">Riemann Hypothesis, live</a></b><br>
-<sub><a href="https://x.com/andreysuperior">@andreysuperior</a> · ♥ 52 · <a href="https://x.com/andreysuperior/status/2124274426225008910">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/andreysuperior">@andreysuperior</a> · ♥ 53 · <a href="https://x.com/andreysuperior/status/2124274426225008910">▶ 영상</a></sub><br>
 <sub>돌려 볼 수 있는 제타 함수 지형. 영점 102개를 브라우저에서 실시간으로 찾아 검증하고, 모두 한 직선 위에 놓이며, 더하면 소수가 다시 만들어집니다. 라이브러리 없는 HTML 파일 하나.</sub>
 </td>
 <td width="33%" valign="top">
