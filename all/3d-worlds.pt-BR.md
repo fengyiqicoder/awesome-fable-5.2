@@ -1,4 +1,4 @@
-# 🌍 Mundos e cenas 3D · todos os 60
+# 🌍 Mundos e cenas 3D · todos os 64
 
 [← Voltar à lista](../README.pt-BR.md) · [English](3d-worlds.md) · [简体中文](3d-worlds.zh-CN.md) · [繁體中文](3d-worlds.zh-TW.md) · [日本語](3d-worlds.ja.md) · [한국어](3d-worlds.ko.md) · [Español](3d-worlds.es.md) · **Português** · [Français](3d-worlds.fr.md) · [Deutsch](3d-worlds.de.md) · [Русский](3d-worlds.ru.md)
 
@@ -6,6 +6,12 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a href="https://www.spawn.co/@j/orrow"><img src="../assets/gifs/466.gif" width="100%" alt="Orrow — um mundo aberto feito por 1.600 agentes em uma semana"></a><br>
+<b><a href="https://www.spawn.co/@j/orrow">Orrow — um mundo aberto feito por 1.600 agentes em uma semana</a></b><br>
+<sub>🆕 · <a href="https://x.com/jsnnsa">@jsnnsa</a> · ♥ 7.1k · <a href="https://x.com/jsnnsa/status/2128957518655180985">▶ Vídeo</a></sub><br>
+<sub>Um mundo enorme no navegador construído em uma semana por mais de 1.600 agentes do Fable 5.2. Todos os assets são feitos em código, há centenas de lugares com histórias próprias, leva dezenas de horas para ver tudo e mesmo assim carrega em segundos.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/QGWUAjRrzRzZWGcQzSMLfa"><img src="../assets/gifs/023.gif" width="100%" alt="Claude App em um laptop no Blender"></a><br>
 <b><a href="https://claude.ai/artifact/QGWUAjRrzRzZWGcQzSMLfa">Claude App em um laptop no Blender</a></b><br>
@@ -20,6 +26,8 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Um bonequinho de papel caminha enquanto árvores, casas e morros se erguem do chão como num livro pop-up, passando por deserto, neve, floresta, dia e noite. Feito com Fable 5.2, Opus 5.5 e three.js.</sub><br>
 <sub><a href="https://github.com/xikhar/papertrails">Código-fonte</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://patch.gg/blendi/painted-valley"><img src="../assets/gifs/134.gif" width="100%" alt="Painted Valley"></a><br>
 <b><a href="https://patch.gg/blendi/painted-valley">Painted Valley</a></b><br>
@@ -27,20 +35,11 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Um vale pintado à mão inspirado no Ghibli, onde você pode caminhar. Código aberto.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/pt/prompts/?w=painted-valley&ref=gh"><b>✨ Pegue o prompt</b></a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://april-zhu.com/pocketcity"><img src="../assets/gifs/369.gif" width="100%" alt="Pocket City"></a><br>
 <b><a href="https://april-zhu.com/pocketcity">Pocket City</a></b><br>
 <sub><a href="https://x.com/Aprilzz423">@Aprilzz423</a> · ♥ 1.3k · <a href="https://x.com/Aprilzz423/status/2123788440714260673">▶ Vídeo</a></sub><br>
 <sub>Transforma qualquer esquina em uma cidadezinha desenhada à mão que você pode girar e explorar, medida pelo OpenStreetMap, com o clima e as estações do lugar. Feito com Fable 5.2 e GPT-6.2 Astra.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://indiranagar-live.vercel.app"><img src="../assets/gifs/024.gif" width="100%" alt="1 km² de Indiranagar"></a><br>
-<b><a href="https://indiranagar-live.vercel.app">1 km² de Indiranagar</a></b><br>
-<sub><a href="https://x.com/anshu4321">@anshu4321</a> · ♥ 1.2k · <a href="https://x.com/anshu4321/status/2119938067758772403">▶ Vídeo</a></sub><br>
-<sub>Uma fatia 3D ao vivo de Bengaluru, a partir de dados de mapa e um prompt.</sub><br>
-<sub><a href="https://fablelist.000ooo.ooo/pt/prompts/?w=1-km2-of-indiranagar&ref=gh"><b>✨ Pegue o prompt</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/CTjrZXVdUgKJ6qJXrvvr28"><img src="../assets/gifs/218.gif" width="100%" alt="Ancient Babylon, 600 BC"></a><br>
@@ -52,9 +51,16 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://indiranagar-live.vercel.app"><img src="../assets/gifs/024.gif" width="100%" alt="1 km² de Indiranagar"></a><br>
+<b><a href="https://indiranagar-live.vercel.app">1 km² de Indiranagar</a></b><br>
+<sub><a href="https://x.com/anshu4321">@anshu4321</a> · ♥ 1.2k · <a href="https://x.com/anshu4321/status/2119938067758772403">▶ Vídeo</a></sub><br>
+<sub>Uma fatia 3D ao vivo de Bengaluru, a partir de dados de mapa e um prompt.</sub><br>
+<sub><a href="https://fablelist.000ooo.ooo/pt/prompts/?w=1-km2-of-indiranagar&ref=gh"><b>✨ Pegue o prompt</b></a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://fable-rome.surge.sh/"><img src="../assets/gifs/136.gif" width="100%" alt="Rome, AD 320"></a><br>
 <b><a href="https://fable-rome.surge.sh/">Rome, AD 320</a></b><br>
-<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 975 · <a href="https://x.com/petergostev/status/2120167560700383572">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 976 · <a href="https://x.com/petergostev/status/2120167560700383572">▶ Vídeo</a></sub><br>
 <sub>Um prompt, Fable 5.2 (Max) rodando a noite toda, US$ 2.618.</sub><br>
 <sub><a href="https://x.com/petergostev/status/2120167560700383572">📝 Prompt do criador (grátis)</a></sub>
 </td>
@@ -65,34 +71,34 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Um quarto fotorrealista em three.js sem modelos nem texturas prontos; tudo é código.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/pt/prompts/?w=room-at-dawn&ref=gh"><b>✨ Pegue o prompt</b></a></sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://fable-rover.vercel.app"><img src="../assets/gifs/278.gif" width="100%" alt="ER-6 Terrain Explorer — um rover marciano autônomo"></a><br>
-<b><a href="https://fable-rover.vercel.app">ER-6 Terrain Explorer — um rover marciano autônomo</a></b><br>
-<sub><a href="https://x.com/DilumSanjaya">@DilumSanjaya</a> · ♥ 846 · <a href="https://x.com/DilumSanjaya/status/2120561077385867663">▶ Vídeo</a></sub><br>
-<sub>O Fable 5.2 projetou uma suspensão rocker-bogie como a dos rovers da NASA e simulou o veículo rodando em terreno alienígena.</sub>
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://fable-rover.vercel.app"><img src="../assets/gifs/278.gif" width="100%" alt="ER-6 Terrain Explorer — um rover marciano autônomo"></a><br>
+<b><a href="https://fable-rover.vercel.app">ER-6 Terrain Explorer — um rover marciano autônomo</a></b><br>
+<sub><a href="https://x.com/DilumSanjaya">@DilumSanjaya</a> · ♥ 844 · <a href="https://x.com/DilumSanjaya/status/2120561077385867663">▶ Vídeo</a></sub><br>
+<sub>O Fable 5.2 projetou uma suspensão rocker-bogie como a dos rovers da NASA e simulou o veículo rodando em terreno alienígena.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="http://exponential.scottsun.io"><img src="../assets/gifs/422.gif" width="100%" alt="Exponential — uma nave espacial em primeira pessoa no navegador"></a><br>
 <b><a href="http://exponential.scottsun.io">Exponential — uma nave espacial em primeira pessoa no navegador</a></b><br>
-<sub><a href="https://x.com/scottstts">@scottstts</a> · ♥ 808 · <a href="https://x.com/scottstts/status/2126411782411427883">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/scottstts">@scottstts</a> · ♥ 809 · <a href="https://x.com/scottstts/status/2126411782411427883">▶ Vídeo</a></sub><br>
 <sub>Uma experiência de nave espacial em 3D e primeira pessoa cuja base foi criada pelo Fable 5.2 e que neon continuou aprimorando. Feita com WebGPU, iluminação baseada em física e acústica espacial, permite explorar uma nave fotorrealista completa de dentro para fora.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://ship-42-catch.netlify.app/"><img src="../assets/gifs/297.gif" width="100%" alt="Ship 42 Catch"></a><br>
 <b><a href="https://ship-42-catch.netlify.app/">Ship 42 Catch</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 739 · <a href="https://x.com/emollick/status/2122036763468214711">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 738 · <a href="https://x.com/emollick/status/2122036763468214711">▶ Vídeo</a></sub><br>
 <sub>Fable e Opus encontraram o vídeo da captura da Starship pela torre e recriaram os últimos 40 segundos em 3D detalhado com three.js. Dá para trocar a câmera.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://patch.gg/play/blendi/the-blue-hour"><img src="../assets/gifs/387.gif" width="100%" alt="The Blue Hour — uma cidade art déco à noite"></a><br>
-<b><a href="https://patch.gg/play/blendi/the-blue-hour">The Blue Hour — uma cidade art déco à noite</a></b><br>
-<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 663 · <a href="https://x.com/BlendiByl/status/2124439671006748853">▶ Vídeo</a></sub><br>
-<sub>Uma cena 3D no estilo art déco da série animada do Batman, toda desenhada em código. Código aberto.</sub>
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://patch.gg/play/blendi/the-blue-hour"><img src="../assets/gifs/387.gif" width="100%" alt="The Blue Hour — uma cidade art déco à noite"></a><br>
+<b><a href="https://patch.gg/play/blendi/the-blue-hour">The Blue Hour — uma cidade art déco à noite</a></b><br>
+<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 665 · <a href="https://x.com/BlendiByl/status/2124439671006748853">▶ Vídeo</a></sub><br>
+<sub>Uma cena 3D no estilo art déco da série animada do Batman, toda desenhada em código. Código aberto.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://supernatural-ft.vercel.app/fire-in-ice"><img src="../assets/gifs/221.gif" width="100%" alt="Fire in Ice"></a><br>
 <b><a href="https://supernatural-ft.vercel.app/fire-in-ice">Fire in Ice</a></b><br>
@@ -100,6 +106,15 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Fogo realista queimando dentro do gelo, escrito em WebGPU puro, sem three.js.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/pt/prompts/?w=fire-in-ice&ref=gh"><b>✨ Pegue o prompt</b></a></sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://aureliengmz.github.io/cloud-surfing/"><img src="../assets/gifs/468.gif" width="100%" alt="Cloud Surfing"></a><br>
+<b><a href="https://aureliengmz.github.io/cloud-surfing/">Cloud Surfing</a></b><br>
+<sub>🆕 · <a href="https://x.com/Aurelien_Gz">@Aurelien_Gz</a> · ♥ 549 · <a href="https://x.com/Aurelien_Gz/status/2128890930107208027">▶ Vídeo</a></sub><br>
+<sub>Um experimento open source em que você surfa sobre um mar de nuvens, feito com Fable 5.2. Roda no navegador.</sub><br>
+<sub><a href="https://github.com/Aureliengmz/cloud-surfing">Código-fonte</a></sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/walking-block"><img src="../assets/gifs/318.gif" width="100%" alt="Walking Block: um prédio soviético que anda"></a><br>
 <b><a href="https://github.com/Leonxlnx/walking-block">Walking Block: um prédio soviético que anda</a></b><br>
@@ -114,15 +129,15 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub><a href="https://nyc.theojaffee.net">New York City</a></sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/pt/prompts/?w=bay-area-through-time&ref=gh"><b>✨ Pegue o prompt</b></a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="http://procedural-arm-rig.vercel.app"><img src="../assets/gifs/140.gif" width="100%" alt="Procedural Arm Rig"></a><br>
 <b><a href="http://procedural-arm-rig.vercel.app">Procedural Arm Rig</a></b><br>
-<sub><a href="https://x.com/apekshik">@apekshik</a> · ♥ 327 · <a href="https://x.com/apekshik/status/2120224530367119758">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/apekshik">@apekshik</a> · ♥ 326 · <a href="https://x.com/apekshik/status/2120224530367119758">▶ Vídeo</a></sub><br>
 <sub>Em vez de fazer um jogo AAA numa tentativa só: um único braço com armature de ossos, malha com weight paint, IK e músculos que incham conforme o punho fecha.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/pt/prompts/?w=procedural-arm-rig&ref=gh"><b>✨ Pegue o prompt</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://samg-coder.github.io/solstice-garden/"><img src="../assets/gifs/248.gif" width="100%" alt="The Garden"></a><br>
 <b><a href="https://samg-coder.github.io/solstice-garden/">The Garden</a></b><br>
@@ -133,21 +148,21 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="http://taoistvibe.com"><img src="../assets/gifs/307.gif" width="100%" alt="Chill Taoist Vibe: uma colina com um templo taoísta"></a><br>
 <b><a href="http://taoistvibe.com">Chill Taoist Vibe: uma colina com um templo taoísta</a></b><br>
-<sub><a href="https://x.com/qiqileyuan">@qiqileyuan</a> · ♥ 252 · <a href="https://x.com/qiqileyuan/status/2122006851298693277">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/qiqileyuan">@qiqileyuan</a> · ♥ 251 · <a href="https://x.com/qiqileyuan/status/2122006851298693277">▶ Vídeo</a></sub><br>
 <sub>Um templo taoísta em estilo Ghibli numa pequena montanha. Siga o velho sacerdote morro acima, queime incenso, tire um palito da sorte, medite ou só fique na cadeira de balanço vendo as estações mudarem. As estátuas e o personagem principal vêm do Tripo3D; todo o resto é código gerado.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://opengame.io/@ball-zee/a-journey"><img src="../assets/gifs/441.gif" width="100%" alt="A Journey — um mundo surfável dentro de um cilindro de O'Neill"></a><br>
+<b><a href="https://opengame.io/@ball-zee/a-journey">A Journey — um mundo surfável dentro de um cilindro de O'Neill</a></b><br>
+<sub><a href="https://x.com/KaladinOG">@KaladinOG</a> · ♥ 239 · <a href="https://x.com/KaladinOG/status/2127480224874889592">▶ Vídeo</a></sub><br>
+<sub>Explore deserto, neve e campos no interior de um cilindro de O'Neill, de prancha ou de jetpack. three.js + WebGPU, feito com Claude Fable 5.2 em poucos dias.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://opengame.io/@ball-zee/a-journey"><img src="../assets/gifs/441.gif" width="100%" alt="A Journey — um mundo surfável dentro de um cilindro de O'Neill"></a><br>
-<b><a href="https://opengame.io/@ball-zee/a-journey">A Journey — um mundo surfável dentro de um cilindro de O'Neill</a></b><br>
-<sub><a href="https://x.com/KaladinOG">@KaladinOG</a> · ♥ 238 · <a href="https://x.com/KaladinOG/status/2127480224874889592">▶ Vídeo</a></sub><br>
-<sub>Explore deserto, neve e campos no interior de um cilindro de O'Neill, de prancha ou de jetpack. three.js + WebGPU, feito com Claude Fable 5.2 em poucos dias.</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://nkondo-ft.github.io/light-and-debris/"><img src="../assets/gifs/412.gif" width="100%" alt="Light & Debris — afaste mais de 100.000 fragmentos com a luz"></a><br>
 <b><a href="https://nkondo-ft.github.io/light-and-debris/">Light & Debris — afaste mais de 100.000 fragmentos com a luz</a></b><br>
-<sub><a href="https://x.com/Nkondo_funtech">@Nkondo_funtech</a> · ♥ 235 · <a href="https://x.com/Nkondo_funtech/status/2125811742001541535">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/Nkondo_funtech">@Nkondo_funtech</a> · ♥ 237 · <a href="https://x.com/Nkondo_funtech/status/2125811742001541535">▶ Vídeo</a></sub><br>
 <sub>Mova uma luz por mais de 100.000 fragmentos e veja como eles se espalham. A posição, a velocidade e a rotação de cada fragmento são calculadas na GPU com compute shaders do WebGPU, então a física fica leve o bastante para uma página web.</sub><br>
 <sub><a href="https://github.com/nkondo-ft/light-and-debris">Código-fonte</a></sub>
 </td>
@@ -157,8 +172,6 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub><a href="https://x.com/ky__zo">@ky__zo</a> · ♥ 230 · <a href="https://x.com/ky__zo/status/2122274109795054036">▶ Vídeo</a></sub><br>
 <sub>Role a página para voar com uma borboleta-de-vidro que não consegue sair de uma estufa por seis mundos. three.js puro, sem arquivos de modelo nem texturas; custou 1.32 bilhão de tokens e $905 de API.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/R6YBDkAm2GjAC5A65D9djx"><img src="../assets/gifs/142.gif" width="100%" alt="Uma demo do Claude em que você pode entrar"></a><br>
 <b><a href="https://claude.ai/artifact/R6YBDkAm2GjAC5A65D9djx">Uma demo do Claude em que você pode entrar</a></b><br>
@@ -166,6 +179,8 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Inspirado por @rileybrown: entre e sente-se em qualquer computador.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/pt/prompts/?w=a-claude-demo-you-can-walk-into&ref=gh"><b>✨ Pegue o prompt</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/2PBXuQAnWDS2NpiPXHNLfL"><img src="../assets/gifs/028.gif" width="100%" alt="Orca Jelly"></a><br>
 <b><a href="https://claude.ai/artifact/2PBXuQAnWDS2NpiPXHNLfL">Orca Jelly</a></b><br>
@@ -180,8 +195,6 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub><a href="https://x.com/KanaWorks_AI">@KanaWorks_AI</a> · ♥ 198 · <a href="https://x.com/KanaWorks_AI/status/2121413647213932688">▶ Vídeo</a></sub><br>
 <sub>Um planeta inteiro em menos de 320 KB de código. Voe do mar e dos prados por cerejeiras em flor até o espaço, direto no navegador.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://zalo.github.io/LanternTown/town/"><img src="../assets/gifs/404.gif" width="100%" alt="LanternTown — uma praça de vila iluminada por lanternas"></a><br>
 <b><a href="https://zalo.github.io/LanternTown/town/">LanternTown — uma praça de vila iluminada por lanternas</a></b><br>
@@ -189,19 +202,27 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Uma praça de vila experimental em three.js. Todos os assets são definidos parametricamente e a iluminação é baked nas cores dos vértices, então roda leve.</sub><br>
 <sub><a href="https://github.com/zalo/LanternTown">Código-fonte</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://starknightt.github.io/sky-islands"><img src="../assets/gifs/411.gif" width="100%" alt="Sky Islands — voe entre ilhas flutuantes sobre um mar de nuvens"></a><br>
 <b><a href="https://starknightt.github.io/sky-islands">Sky Islands — voe entre ilhas flutuantes sobre um mar de nuvens</a></b><br>
-<sub><a href="https://x.com/prasenx">@prasenx</a> · ♥ 170 · <a href="https://x.com/prasenx/status/2125637810011201981">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/prasenx">@prasenx</a> · ♥ 172 · <a href="https://x.com/prasenx/status/2125637810011201981">▶ Vídeo</a></sub><br>
 <sub>Ilhas flutuantes, cachoeiras e um mar de nuvens por onde você pode voar. Tudo é um único arquivo HTML com menos de 100 KB.</sub><br>
 <sub><a href="https://github.com/StarKnightt/sky-islands">Código-fonte</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/9EgZpErM17kH2a9Q3WXW6f"><img src="../assets/gifs/027.gif" width="100%" alt="Voxel World in a Bottle"></a><br>
 <b><a href="https://claude.ai/artifact/9EgZpErM17kH2a9Q3WXW6f">Voxel World in a Bottle</a></b><br>
-<sub><a href="https://x.com/vib3coded">@vib3coded</a> · ♥ 161 · <a href="https://x.com/vib3coded/status/2120104517282775514">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/vib3coded">@vib3coded</a> · ♥ 162 · <a href="https://x.com/vib3coded/status/2120104517282775514">▶ Vídeo</a></sub><br>
 <sub>30 minutos, US$ 12,81.</sub><br>
 <sub><a href="https://x.com/vib3coded/status/2120104517282775514">📝 Prompt do criador (grátis)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/SamG-Coder/SmartCore"><img src="../assets/gifs/470.gif" width="100%" alt="SmartCore — gramado e nuvens volumétricas a partir de fotos"></a><br>
+<b><a href="https://github.com/SamG-Coder/SmartCore">SmartCore — gramado e nuvens volumétricas a partir de fotos</a></b><br>
+<sub>🆕 · <a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 155 · <a href="https://x.com/SamGCoder/status/2129507103144652938">Post</a></sub><br>
+<sub>O autor fotografou o céu e a grama e pediu ao Fable 5.2 para renderizá-los de forma procedural em C# e Vulkan: um gramado que cresce folha por folha sob nuvens volumétricas. Código completo incluído.</sub>
 </td>
 </tr>
 <tr>
@@ -214,7 +235,7 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="https://patch.gg/blendi/impossible-spaces"><img src="../assets/gifs/135.gif" width="100%" alt="Impossible Spaces"></a><br>
 <b><a href="https://patch.gg/blendi/impossible-spaces">Impossible Spaces</a></b><br>
-<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 139 · <a href="https://x.com/BlendiByl/status/2120314459793355262">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 140 · <a href="https://x.com/BlendiByl/status/2120314459793355262">▶ Vídeo</a></sub><br>
 <sub>Uma experiência psicodélica de "espaços impossíveis". Código aberto.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/pt/prompts/?w=impossible-spaces&ref=gh"><b>✨ Pegue o prompt</b></a></sub>
 </td>
@@ -252,7 +273,7 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="https://coralback-ray.wasmer.app/"><img src="../assets/gifs/357.gif" width="100%" alt="Coralback Ray"></a><br>
 <b><a href="https://coralback-ray.wasmer.app/">Coralback Ray</a></b><br>
-<sub><a href="https://x.com/thebuggeddev">@thebuggeddev</a> · ♥ 87 · <a href="https://x.com/thebuggeddev/status/2123021723188744248">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/thebuggeddev">@thebuggeddev</a> · ♥ 86 · <a href="https://x.com/thebuggeddev/status/2123021723188744248">▶ Vídeo</a></sub><br>
 <sub>Uma arraia 3D nadando no seu navegador, feita a partir de um único modelo GLB. Sem ossos: o rig roda no vertex shader e o nado é calculado com empuxo, arrasto e gravidade.</sub>
 </td>
 <td width="33%" valign="top">
@@ -339,6 +360,12 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://madebysourasith-sudo.github.io/lantern-night-v2/"><img src="../assets/gifs/464.gif" width="100%" alt="Hongdeng — uma landing page em three.js para andar por dentro"></a><br>
+<b><a href="https://madebysourasith-sudo.github.io/lantern-night-v2/">Hongdeng — uma landing page em three.js para andar por dentro</a></b><br>
+<sub><a href="https://x.com/titepommee">@titepommee</a> · ♥ 30 · <a href="https://x.com/titepommee/status/2128544640332865581">▶ Vídeo</a></sub><br>
+<sub>Uma landing page em three.js onde dá para caminhar, com lanternas vermelhas, um sino de templo e lanternas no céu acima das nuvens. Primeiro um conceito em aquarela, Fable 5.2 na primeira versão e Opus 5.5 para refinar.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://claude.ai/artifact/HGk1WNqTgrGEE8ndBkEipB"><img src="../assets/gifs/229.gif" width="100%" alt="Pixel art para mundo 3D"></a><br>
 <b><a href="https://claude.ai/artifact/HGk1WNqTgrGEE8ndBkEipB">Pixel art para mundo 3D</a></b><br>
 <sub><a href="https://x.com/dfeinition">@dfeinition</a> · ♥ 29 · <a href="https://x.com/dfeinition/status/2120933859999059970">▶ Vídeo</a></sub><br>
@@ -352,6 +379,8 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>"Deus levou 6 dias, o Fable 5.2 levou 20 min." Voe para dentro de uma galáxia.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/pt/prompts/?w=galaxy-dive&ref=gh"><b>✨ Pegue o prompt</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://calibre-watch-snowy.vercel.app/"><img src="../assets/gifs/192.gif" width="100%" alt="Relógio Calibre 5.2"></a><br>
 <b><a href="https://calibre-watch-snowy.vercel.app/">Relógio Calibre 5.2</a></b><br>
@@ -359,8 +388,6 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Sem imagem de referência: um prompt de texto, uma tentativa. three.js e WebGPU.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/pt/prompts/?w=calibre-5-2-watch&ref=gh"><b>✨ Pegue o prompt</b></a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://sf-js.webly.site"><img src="../assets/gifs/264.gif" width="100%" alt="San Francisco na hora dourada"></a><br>
 <b><a href="https://sf-js.webly.site">San Francisco na hora dourada</a></b><br>
@@ -375,6 +402,8 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub><a href="https://claude.ai/artifact/B7ZmVS7Yr3BUc99ZyGk2bX">Opus 5.5 version</a></sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/pt/prompts/?w=voxel-colosseum&ref=gh"><b>✨ Pegue o prompt</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://gordensun.github.io/dafeiyu-live3d/"><img src="../assets/gifs/431.gif" width="100%" alt="Dafeiyu Live3D — um personagem submarino interativo"></a><br>
 <b><a href="https://gordensun.github.io/dafeiyu-live3d/">Dafeiyu Live3D — um personagem submarino interativo</a></b><br>
@@ -382,20 +411,12 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Um personagem 3D interativo cujos olhos seguem o cursor, com física de ossos com mola, carinho na cabeça, alimentação e troca de roupas. O modelo veio do Tripo 3D via MCP e o Fable fez o resto.</sub><br>
 <sub><a href="https://github.com/GordenSun/dafeiyu-live3d">Código-fonte</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://glittery-stardust-885b97.netlify.app"><img src="../assets/gifs/233.gif" width="100%" alt="HX-6 Hexapod, Three Worlds"></a><br>
 <b><a href="https://glittery-stardust-885b97.netlify.app">HX-6 Hexapod, Three Worlds</a></b><br>
 <sub><a href="https://x.com/Acoramaa">@Acoramaa</a> · ♥ 11 · <a href="https://x.com/Acoramaa/status/2120839083895538093">▶ Vídeo</a></sub><br>
 <sub>O mesmo hexápode de 14 kg em Marte, na Lua e em Europa; cada pé encontra seu próprio apoio. Dirija você mesmo.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/pt/prompts/?w=hx-6-hexapod-three-worlds&ref=gh"><b>✨ Pegue o prompt</b></a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://madebysourasith-sudo.github.io/lantern-night-v2/"><img src="../assets/gifs/464.gif" width="100%" alt="Hongdeng — uma landing page em three.js para andar por dentro"></a><br>
-<b><a href="https://madebysourasith-sudo.github.io/lantern-night-v2/">Hongdeng — uma landing page em three.js para andar por dentro</a></b><br>
-<sub>🆕 · <a href="https://x.com/titepommee">@titepommee</a> · ♥ 11 · <a href="https://x.com/titepommee/status/2128544640332865581">▶ Vídeo</a></sub><br>
-<sub>Uma landing page em three.js onde dá para caminhar, com lanternas vermelhas, um sino de templo e lanternas no céu acima das nuvens. Primeiro um conceito em aquarela, Fable 5.2 na primeira versão e Opus 5.5 para refinar.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://zondark.com"><img src="../assets/gifs/033.gif" width="100%" alt="One-way Trip to a Black Hole"></a><br>
@@ -413,12 +434,20 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Ande pelo jato, clique na porta, a escada desce e você entra: sala de estar, quarto, até o banheiro.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://thunder.3ditions.com"><img src="../assets/gifs/475.gif" width="100%" alt="Thunder Passage — um barco em um oceano tempestuoso"></a><br>
+<b><a href="https://thunder.3ditions.com">Thunder Passage — um barco em um oceano tempestuoso</a></b><br>
+<sub>🆕 · <a href="https://x.com/chetanankola">@chetanankola</a> · ♥ 7 · <a href="https://x.com/chetanankola/status/2129381175655530823">▶ Vídeo</a></sub><br>
+<sub>Um barco atravessando um oceano em tempestade, renderizado em tempo real com three.js WebGPU (também há uma versão Unreal WASM). Feito com Fable 5.2 e GPT 6.2 Astra.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://davinci-mechanics.vercel.app/"><img src="../assets/gifs/289.gif" width="100%" alt="O códice vivo de Da Vinci"></a><br>
 <b><a href="https://davinci-mechanics.vercel.app/">O códice vivo de Da Vinci</a></b><br>
 <sub><a href="https://x.com/CoderRw11326">@CoderRw11326</a> · ♥ 6 · <a href="https://x.com/CoderRw11326/status/2121286814103421012">▶ Vídeo</a></sub><br>
 <sub>Abra o caderno e uma pena desenha as máquinas de Leonardo, que viram mecanismos de madeira que você pode girar e desmontar. Sem modelos 3D, texturas ou arquivos de áudio: tudo é código.</sub><br>
 <sub><a href="https://github.com/coding-nanami/davinci-mechanics">Código-fonte</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/FETrKoitcqxPQjbQvZd79C"><img src="../assets/gifs/034.gif" width="100%" alt="Belt Stress Test"></a><br>
 <b><a href="https://claude.ai/artifact/FETrKoitcqxPQjbQvZd79C">Belt Stress Test</a></b><br>
@@ -426,8 +455,6 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>~20.000 asteroides em órbita; ele continua adicionando pedras até seu dispositivo cair abaixo de 30 fps.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/pt/prompts/?w=belt-stress-test&ref=gh"><b>✨ Pegue o prompt</b></a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/BCDCNHRTq3y9W4Px3xc4DN"><img src="../assets/gifs/030.gif" width="100%" alt="A Hamlet on a Giant Snail"></a><br>
 <b><a href="https://claude.ai/artifact/BCDCNHRTq3y9W4Px3xc4DN">A Hamlet on a Giant Snail</a></b><br>
@@ -442,6 +469,8 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>3.357 peças montam um pagode de cinco andares que se transforma em uma espadachim. Música calculada em código.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/pt/prompts/?w=wooden-pagoda-transformation&ref=gh"><b>✨ Pegue o prompt</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://cyrilremacle-byte.github.io/francis-turbine-explorer/"><img src="../assets/gifs/355.gif" width="100%" alt="Francis Turbine Explorer"></a><br>
 <b><a href="https://cyrilremacle-byte.github.io/francis-turbine-explorer/">Francis Turbine Explorer</a></b><br>

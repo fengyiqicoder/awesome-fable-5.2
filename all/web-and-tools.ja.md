@@ -1,4 +1,4 @@
-# 🧰 Web ページとツール · 全 67 件
+# 🧰 Web ページとツール · 全 70 件
 
 [← メインリストに戻る](../README.ja.md) · [English](web-and-tools.md) · [简体中文](web-and-tools.zh-CN.md) · [繁體中文](web-and-tools.zh-TW.md) · **日本語** · [한국어](web-and-tools.ko.md) · [Español](web-and-tools.es.md) · [Português](web-and-tools.pt-BR.md) · [Français](web-and-tools.fr.md) · [Deutsch](web-and-tools.de.md) · [Русский](web-and-tools.ru.md)
 
@@ -48,7 +48,7 @@
 <td width="33%" valign="top">
 <a href="https://sakuga-vfx.vercel.app"><img src="../assets/gifs/299.gif" width="100%" alt="Sakuga Set"></a><br>
 <b><a href="https://sakuga-vfx.vercel.app">Sakuga Set</a></b><br>
-<sub><a href="https://x.com/crtvTeknologist">@crtvTeknologist</a> · ♥ 1.4k · <a href="https://x.com/crtvTeknologist/status/2122088829565698218">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/crtvTeknologist">@crtvTeknologist</a> · ♥ 1.5k · <a href="https://x.com/crtvTeknologist/status/2122088829565698218">▶ 動画</a></sub><br>
 <sub>アニメのように反応する 12 個の UI コントロール。ボタンはつぶれて「ドン!」と着地し、トグルはスミアで弾け、スライダーは雲を巻き上げる。エフェクトはすべてコード描画、1 ファイル完結で依存なし。</sub><br>
 <sub><a href="https://github.com/finktheartist/sakuga-vfx">ソースコード</a></sub>
 </td>
@@ -87,14 +87,14 @@
 <td width="33%" valign="top">
 <a href="https://github.com/AlexAtFF/pulp-daw-public"><img src="../assets/gifs/204.gif" width="100%" alt="PULP — AI ネイティブ DAW"></a><br>
 <b><a href="https://github.com/AlexAtFF/pulp-daw-public">PULP — AI ネイティブ DAW</a></b><br>
-<sub><a href="https://x.com/The_Alex">@The_Alex</a> · ♥ 948 · <a href="https://x.com/The_Alex/status/2119917226769985785">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/The_Alex">@The_Alex</a> · ♥ 949 · <a href="https://x.com/The_Alex/status/2119917226769985785">▶ 動画</a></sub><br>
 <sub>ネイティブ Windows 用のデジタルオーディオワークステーション。Claude に音楽を頼むと DAW を開いて曲を作る。</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ja/prompts/?w=pulp-an-ai-native-daw&ref=gh"><b>✨ プロンプトを入手</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/deedy/chess-chatarunga"><img src="../assets/gifs/420.gif" width="100%" alt="Chatarunga — 依存ゼロのRust製チェスエンジン"></a><br>
 <b><a href="https://github.com/deedy/chess-chatarunga">Chatarunga — 依存ゼロのRust製チェスエンジン</a></b><br>
-<sub><a href="https://x.com/deedydas">@deedydas</a> · ♥ 901 · <a href="https://x.com/deedydas/status/2126140365208224057">投稿</a></sub><br>
+<sub><a href="https://x.com/deedydas">@deedydas</a> · ♥ 907 · <a href="https://x.com/deedydas/status/2126140365208224057">投稿</a></sub><br>
 <sub>Rustでゼロから書いた依存関係なしのチェスエンジン。ELO 3533で世界トップ50〜100に入る実力。首位エンジンStockfish相手に37%のスコアを挙げ、7%の対局で詰ませる。すべてオープンソースで、約50ドルの計算資源をFableと他のいくつかのツールで使って作られた。</sub>
 </td>
 </tr>
@@ -115,7 +115,7 @@
 <td width="33%" valign="top">
 <a href="https://itspsneha.com/supplements"><img src="../assets/gifs/037.gif" width="100%" alt="インドで買うべきビタミン剤"></a><br>
 <b><a href="https://itspsneha.com/supplements">インドで買うべきビタミン剤</a></b><br>
-<sub><a href="https://x.com/itspsneha">@itspsneha</a> · ♥ 738 · <a href="https://x.com/itspsneha/status/2120048494761451974">投稿</a></sub><br>
+<sub><a href="https://x.com/itspsneha">@itspsneha</a> · ♥ 739 · <a href="https://x.com/itspsneha/status/2120048494761451974">投稿</a></sub><br>
 <sub>109 のテスト済みロットの検査報告書を読んだうえで作成。</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ja/prompts/?w=which-vitamins-to-buy-in-india&ref=gh"><b>✨ プロンプトを入手</b></a></sub>
 </td>
@@ -124,20 +124,20 @@
 <td width="33%" valign="top">
 <a href="https://v2.video/riley/the-history-of-writing/v1"><img src="../assets/gifs/039.gif" width="100%" alt="文字の歴史"></a><br>
 <b><a href="https://v2.video/riley/the-history-of-writing/v1">文字の歴史</a></b><br>
-<sub><a href="https://x.com/rileybrown">@rileybrown</a> · ♥ 664 · <a href="https://x.com/rileybrown/status/2119946022767980985">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/rileybrown">@rileybrown</a> · ♥ 665 · <a href="https://x.com/rileybrown/status/2119946022767980985">▶ 動画</a></sub><br>
 <sub>1 つのプロンプトから生まれたインタラクティブ映像。プロンプトとファイルを公開。</sub><br>
 <sub><a href="https://x.com/rileybrown/status/2119946022767980985">📝 作者公開のプロンプト（無料）</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp"><img src="../assets/gifs/446.gif" width="100%" alt="Pachinko Noise Synth — パチンコ風ビジュアルのハーシュノイズ・モジュラーシンセ"></a><br>
 <b><a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp">Pachinko Noise Synth — パチンコ風ビジュアルのハーシュノイズ・モジュラーシンセ</a></b><br>
-<sub><a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 628 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 630 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ 動画</a></sub><br>
 <sub>ハイパーバロックな美学に触発された、揚げすぎたようなハーシュノイズのモジュラーシンセ。やりすぎなパチンコ風ビジュアル付き。自由にパッチでき、プリセットのランダム化やパンチインエフェクトも。Fable 5.2、Opus 5.5、Astra 6.2 で制作。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://auden-english-135.netlify.app/"><img src="../assets/gifs/281.gif" width="100%" alt="失われた Auden の 1941 年の詩の授業を復元"></a><br>
 <b><a href="https://auden-english-135.netlify.app/">失われた Auden の 1941 年の詩の授業を復元</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 593 · <a href="https://x.com/emollick/status/2121641417483169934">投稿</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 594 · <a href="https://x.com/emollick/status/2121641417483169934">投稿</a></sub><br>
 <sub>Fable 5.2 が Internet Archive のマイナーな本と散らばったメモから、W. H. Auden の「人文学で最も難しい」授業を再構成した。</sub>
 </td>
 </tr>
@@ -157,7 +157,7 @@
 <td width="33%" valign="top">
 <a href="https://www.bubbbly.com/christmas-cards"><img src="../assets/gifs/315.gif" width="100%" alt="Christmas Cards：インタラクティブなクリスマスカード"></a><br>
 <b><a href="https://www.bubbbly.com/christmas-cards">Christmas Cards：インタラクティブなクリスマスカード</a></b><br>
-<sub><a href="https://x.com/ann_nnng">@ann_nnng</a> · ♥ 486 · <a href="https://x.com/ann_nnng/status/2122283549000712249">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/ann_nnng">@ann_nnng</a> · ♥ 488 · <a href="https://x.com/ann_nnng/status/2122283549000712249">▶ 動画</a></sub><br>
 <sub>インタラクティブなクリスマスカードのセット。赤いマフラーの猫が窓辺で降る雪を眺めるカードなど。</sub>
 </td>
 </tr>
@@ -165,7 +165,7 @@
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/8yKUbL5KQgvfqcWH6UgZrq"><img src="../assets/gifs/359.gif" width="100%" alt="Kastle Sim"></a><br>
 <b><a href="https://claude.ai/artifact/8yKUbL5KQgvfqcWH6UgZrq">Kastle Sim</a></b><br>
-<sub><a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 469 · <a href="https://x.com/parhelion318/status/2123344270732202421">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 470 · <a href="https://x.com/parhelion318/status/2123344270732202421">▶ 動画</a></sub><br>
 <sub>ミニモジュラーシンセ Bastl Kastle のブラウザ版シミュレーター。ケーブルをつないでノブを回せば音が鳴る。</sub>
 </td>
 <td width="33%" valign="top">
@@ -186,9 +186,15 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://guizang.ai"><img src="../assets/gifs/469.gif" width="100%" alt="Guizang — 個人サイト"></a><br>
+<b><a href="https://guizang.ai">Guizang — 個人サイト</a></b><br>
+<sub>🆕 · <a href="https://x.com/op7418">@op7418</a> · ♥ 381 · <a href="https://x.com/op7418/status/2129473465493471252">投稿</a></sub><br>
+<sub>デザイナー兼クリエイターが、主に Fable 5.2、Google Neon、Opus 5.5 で個人サイトを作り直しました。素材は Jimeng CLI と Tripo CLI、データは自身の個人 Agent メモリプロジェクトから。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://rubber-hose-ui.vercel.app"><img src="../assets/gifs/332.gif" width="100%" alt="Rubber Hose UI：1930 年代カートゥーン風の UI 部品"></a><br>
 <b><a href="https://rubber-hose-ui.vercel.app">Rubber Hose UI：1930 年代カートゥーン風の UI 部品</a></b><br>
-<sub><a href="https://x.com/crtvTeknologist">@crtvTeknologist</a> · ♥ 361 · <a href="https://x.com/crtvTeknologist/status/2122433522166124616">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/crtvTeknologist">@crtvTeknologist</a> · ♥ 360 · <a href="https://x.com/crtvTeknologist/status/2122433522166124616">▶ 動画</a></sub><br>
 <sub>11 個の Web コントロールをラバーホース調のキャラクターに。スライダーはトロンボーン、トーストはトースター、ボタンは押すたびに目にあざができる。素の JS と canvas、依存なし、オープンソース。</sub><br>
 <sub><a href="https://github.com/finktheartist/rubber-hose-ui">ソースコード</a></sub>
 </td>
@@ -198,27 +204,29 @@
 <sub><a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 349 · <a href="https://x.com/parhelion318/status/2126537926393880831">▶ 動画</a></sub><br>
 <sub>ブラウザで動くテープアンビエントのセットアップ。サーキットベンドしたトイピアノ、壊れた CD やテープ、コンタクトマイクなどが新たに加わった。Fable 5.2、Opus、その他いくつかのエージェントで制作。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://bigfatfish.cc"><img src="../assets/gifs/362.gif" width="100%" alt="Big Fat Fish's Tank（大肥魚の水槽）"></a><br>
 <b><a href="https://bigfatfish.cc">Big Fat Fish's Tank（大肥魚の水槽）</a></b><br>
 <sub><a href="https://x.com/dafeifish">@dafeifish</a> · ♥ 264 · <a href="https://x.com/dafeifish/status/2123395143873019950">投稿</a></sub><br>
 <sub>スクラップブック風に作り直した個人サイト。深い青の夜空に、紙切れ、テープ、付箋、ポラロイドが貼られている。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://aureliengmz.github.io/glasslight/"><img src="../assets/gifs/456.gif" width="100%" alt="Glasslight — 夕日の中の一杯の水"></a><br>
 <b><a href="https://aureliengmz.github.io/glasslight/">Glasslight — 夕日の中の一杯の水</a></b><br>
-<sub>🆕 · <a href="https://x.com/Aurelien_Gz">@Aurelien_Gz</a> · ♥ 248 · <a href="https://x.com/Aurelien_Gz/status/2128158126171881721">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/Aurelien_Gz">@Aurelien_Gz</a> · ♥ 257 · <a href="https://x.com/Aurelien_Gz/status/2128158126171881721">▶ 動画</a></sub><br>
 <sub>リアルタイムのガラス屈折実験。低い日差しに照らされたコップの水で、屈折とコースティクスをブラウザ上でリアルタイムに計算します。作者が自分のコップを撮影し、Fable 5.2 にほぼ 1:1 で再現させ、オープンソース化しました。</sub><br>
 <sub><a href="https://github.com/Aureliengmz/glasslight">ソースコード</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://assetora.vercel.app"><img src="../assets/gifs/423.gif" width="100%" alt="Assetora — 2 日で作った資産ダッシュボード"></a><br>
 <b><a href="https://assetora.vercel.app">Assetora — 2 日で作った資産ダッシュボード</a></b><br>
-<sub><a href="https://x.com/marcelkargul">@marcelkargul</a> · ♥ 227 · <a href="https://x.com/marcelkargul/status/2126119817849815490">投稿</a></sub><br>
+<sub><a href="https://x.com/marcelkargul">@marcelkargul</a> · ♥ 228 · <a href="https://x.com/marcelkargul/status/2126119817849815490">投稿</a></sub><br>
 <sub>Claude Fable 5.2 と 2 つのデザイン系スキルを使い、約 2 日で Next.js で作り上げた本格的な資産管理ダッシュボード。ブラウザで開くとそのまま使えるダッシュボードが表示される。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://origamihelper.com"><img src="../assets/gifs/220.gif" width="100%" alt="Origami Helper"></a><br>
 <b><a href="https://origamihelper.com">Origami Helper</a></b><br>
@@ -226,8 +234,6 @@
 <sub>AR で、どの角度からでも 3D で折り紙の折り方を学べる。無料、登録不要、1 日で制作。</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ja/prompts/?w=origami-helper&ref=gh"><b>✨ プロンプトを入手</b></a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/5ki5nJzDaayYMNhxymZBNT"><img src="../assets/gifs/378.gif" width="100%" alt="Slow Plant Synth"></a><br>
 <b><a href="https://claude.ai/artifact/5ki5nJzDaayYMNhxymZBNT">Slow Plant Synth</a></b><br>
@@ -241,14 +247,14 @@
 <sub>完全に動くタイプライター：タイプでもクリックでも入力でき、執筆タイマー、修正液、オートコレクト付き。</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ja/prompts/?w=typed&ref=gh"><b>✨ プロンプトを入手</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://stormy.ai/hands"><img src="../assets/gifs/316.gif" width="100%" alt="Hands：ロボットの手の仕組み"></a><br>
 <b><a href="https://stormy.ai/hands">Hands：ロボットの手の仕組み</a></b><br>
 <sub><a href="https://x.com/Karmedge">@Karmedge</a> · ♥ 154 · <a href="https://x.com/Karmedge/status/2122394153497842080">▶ 動画</a></sub><br>
 <sub>ヒューマノイドロボットの手がどう動くか、なぜ作るのが難しいか、いくらかかるかを解説するインタラクティブなページ。10 億トークン以上を使って制作。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://clockendbader.github.io/fable-builds/heartbeat/"><img src="../assets/gifs/259.gif" width="100%" alt="One Heartbeat"></a><br>
 <b><a href="https://clockendbader.github.io/fable-builds/heartbeat/">One Heartbeat</a></b><br>
@@ -259,9 +265,11 @@
 <td width="33%" valign="top">
 <a href="https://motionsites.ai/?prompt=vante-ribbon-hero"><img src="../assets/gifs/048.gif" width="100%" alt="Ribbon Hero"></a><br>
 <b><a href="https://motionsites.ai/?prompt=vante-ribbon-hero">Ribbon Hero</a></b><br>
-<sub><a href="https://x.com/viktoroddy">@viktoroddy</a> · ♥ 141 · <a href="https://x.com/viktoroddy/status/2119985044542705916">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/viktoroddy">@viktoroddy</a> · ♥ 140 · <a href="https://x.com/viktoroddy/status/2119985044542705916">▶ 動画</a></sub><br>
 <sub>Fable 5.2 + GPT Image 2.6 で作ったヒーローセクション。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://patch.gg/patch/anymove"><img src="../assets/gifs/149.gif" width="100%" alt="anymove"></a><br>
 <b><a href="https://patch.gg/patch/anymove">anymove</a></b><br>
@@ -269,8 +277,6 @@
 <sub>AI 動画クリップの動きを、モーションキャプチャスーツもキーフレームもなしに実際の 3D リグへ解く。オープンソース。</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ja/prompts/?w=anymove&ref=gh"><b>✨ プロンプトを入手</b></a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://seats.movie"><img src="../assets/gifs/370.gif" width="100%" alt="seats.movie"></a><br>
 <b><a href="https://seats.movie">seats.movie</a></b><br>
@@ -283,6 +289,8 @@
 <sub><a href="https://x.com/dejvdesign">@dejvdesign</a> · ♥ 130 · <a href="https://x.com/dejvdesign/status/2122335319634874710">▶ 動画</a></sub><br>
 <sub>ライブインタラクション付きの CRM ダッシュボード UI。@madebymicrodose と共同制作。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://nikechan.com/"><img src="../assets/gifs/049.gif" width="100%" alt="nikechan.com リデザイン"></a><br>
 <b><a href="https://nikechan.com/">nikechan.com リデザイン</a></b><br>
@@ -290,12 +298,10 @@
 <sub>個人サイトを端から端まで再設計。</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ja/prompts/?w=nikechan-com-redesign&ref=gh"><b>✨ プロンプトを入手</b></a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://crt-ident.vercel.app"><img src="../assets/gifs/444.gif" width="100%" alt="CRT Ident — あなたの名前を 1986 年のロゴアニメーションに"></a><br>
 <b><a href="https://crt-ident.vercel.app">CRT Ident — あなたの名前を 1986 年のロゴアニメーションに</a></b><br>
-<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 124 · <a href="https://x.com/AmirMushich/status/2127549864737399142">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 123 · <a href="https://x.com/AmirMushich/status/2127549864737399142">▶ 動画</a></sub><br>
 <sub>名前を入力すると、1986 年のブラウン管風ロゴアイデント・アニメーションができる。作者はこれで Bethesda のロゴを作った。</sub>
 </td>
 <td width="33%" valign="top">
@@ -305,35 +311,35 @@
 <sub>何もない丘をワンクリックでアニメ調の草原に変える無料の Blender アドオン。草・花・雲・木・季節・スタイル付き。</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ja/prompts/?w=harappa-blender-add-on&ref=gh"><b>✨ プロンプトを入手</b></a></sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://andreysuperiorgit.github.io/v8/"><img src="../assets/gifs/373.gif" width="100%" alt="V8 Four-Stroke"></a><br>
-<b><a href="https://andreysuperiorgit.github.io/v8/">V8 Four-Stroke</a></b><br>
-<sub><a href="https://x.com/andreysuperior">@andreysuperior</a> · ♥ 75 · <a href="https://x.com/andreysuperior/status/2123928682603430384">▶ 動画</a></sub><br>
-<sub>ブラウザのタブで空ぶかしできる 7.0 リッター V8。ピストン、クランク、カムシャフト、16 本のバルブが実寸どおりに動き、回転が上がるとエキマニが赤く光る。124 KB の HTML ファイル 1 つ、プロンプト 1 回と追加指示 23 回。</sub>
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://kevintngo.com/slow-light/"><img src="../assets/gifs/457.gif" width="100%" alt="Slow Light — 90年代SFアニメ風の無限ズーム"></a><br>
+<b><a href="https://kevintngo.com/slow-light/">Slow Light — 90年代SFアニメ風の無限ズーム</a></b><br>
+<sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 76 · <a href="https://x.com/kevin_t_ngo/status/2128245482740933048">投稿</a></sub><br>
+<sub>20枚の絵で語るスペースオペラ。各絵は前の絵の中に隠れていて、ズームし続けると物語が進みます。90年代SFアニメ風。コンセプト画像は fal で作り、Fable 5.2 が JavaScript で描き直しました。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://andreysuperiorgit.github.io/v8/"><img src="../assets/gifs/373.gif" width="100%" alt="V8 Four-Stroke"></a><br>
+<b><a href="https://andreysuperiorgit.github.io/v8/">V8 Four-Stroke</a></b><br>
+<sub><a href="https://x.com/andreysuperior">@andreysuperior</a> · ♥ 73 · <a href="https://x.com/andreysuperior/status/2123928682603430384">▶ 動画</a></sub><br>
+<sub>ブラウザのタブで空ぶかしできる 7.0 リッター V8。ピストン、クランク、カムシャフト、16 本のバルブが実寸どおりに動き、回転が上がるとエキマニが赤く光る。124 KB の HTML ファイル 1 つ、プロンプト 1 回と追加指示 23 回。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://hashem-al-ghaili.github.io/music-maker/"><img src="../assets/gifs/383.gif" width="100%" alt="Music Maker — 空中で弾く楽器"></a><br>
 <b><a href="https://hashem-al-ghaili.github.io/music-maker/">Music Maker — 空中で弾く楽器</a></b><br>
-<sub><a href="https://x.com/HashemGhaili">@HashemGhaili</a> · ♥ 69 · <a href="https://x.com/HashemGhaili/status/2124135871293329809">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/HashemGhaili">@HashemGhaili</a> · ♥ 70 · <a href="https://x.com/HashemGhaili/status/2124135871293329809">▶ 動画</a></sub><br>
 <sub>ウェブカメラをオンにして、両手でつまんで引き離すと空中に弦が張られます。24 種類の楽器から 1 つ選び、指先でなぞって演奏。ビートを足し、ループを重ね、録音もできます。</sub><br>
 <sub><a href="https://github.com/Hashem-Al-Ghaili/music-maker">ソースコード</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="http://samuelfitoussi.com/detecteur"><img src="../assets/gifs/429.gif" width="100%" alt="AI Text Detector — ニューラルネットの学習なし"></a><br>
 <b><a href="http://samuelfitoussi.com/detecteur">AI Text Detector — ニューラルネットの学習なし</a></b><br>
 <sub><a href="https://x.com/SamuelFitouss10">@SamuelFitouss10</a> · ♥ 69 · <a href="https://x.com/SamuelFitouss10/status/2127114106000101415">投稿</a></sub><br>
 <sub>ニューラルネットワークを学習させずに作った AI 文章検出器。Claude が各文を別の言語のメモに圧縮し、2 つ目の Claude が文章を 3 通りに書き直して、原文と比較する。作者によると誤検出率は 1% 未満。</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://kevintngo.com/slow-light/"><img src="../assets/gifs/457.gif" width="100%" alt="Slow Light — 90年代SFアニメ風の無限ズーム"></a><br>
-<b><a href="https://kevintngo.com/slow-light/">Slow Light — 90年代SFアニメ風の無限ズーム</a></b><br>
-<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 64 · <a href="https://x.com/kevin_t_ngo/status/2128245482740933048">投稿</a></sub><br>
-<sub>20枚の絵で語るスペースオペラ。各絵は前の絵の中に隠れていて、ズームし続けると物語が進みます。90年代SFアニメ風。コンセプト画像は fal で作り、Fable 5.2 が JavaScript で描き直しました。</sub>
-</td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://sael.net/seat-arena"><img src="../assets/gifs/182.gif" width="100%" alt="Best Seat in the House"></a><br>
 <b><a href="https://sael.net/seat-arena">Best Seat in the House</a></b><br>
@@ -347,14 +353,14 @@
 <sub><a href="https://x.com/fabianstelzer">@fabianstelzer</a> · ♥ 55 · <a href="https://x.com/fabianstelzer/status/2123121678670520627">▶ 動画</a></sub><br>
 <sub>Web 上のエージェント型モジュラーシンセ。MCP で Claude などの Agent をつなぎ、パッチや新しいモジュールまで言葉で作らせ、URL で共有できる。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://andreysuperiorgit.github.io/riemann"><img src="../assets/gifs/381.gif" width="100%" alt="Riemann Hypothesis, live"></a><br>
 <b><a href="https://andreysuperiorgit.github.io/riemann">Riemann Hypothesis, live</a></b><br>
-<sub><a href="https://x.com/andreysuperior">@andreysuperior</a> · ♥ 54 · <a href="https://x.com/andreysuperior/status/2124274426225008910">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/andreysuperior">@andreysuperior</a> · ♥ 52 · <a href="https://x.com/andreysuperior/status/2124274426225008910">▶ 動画</a></sub><br>
 <sub>回して眺められるゼータ関数の地形。102 個の零点をブラウザ上でその場で求めて検証し、すべてが 1 本の線上に並び、足し合わせると素数が再現されます。ライブラリなしの HTML ファイル 1 つ。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://tetriss22.github.io/pc-build-lab/"><img src="../assets/gifs/147.gif" width="100%" alt="PC Build Lab"></a><br>
 <b><a href="https://tetriss22.github.io/pc-build-lab/">PC Build Lab</a></b><br>
@@ -368,14 +374,14 @@
 <sub><a href="https://x.com/zkevinbai">@zkevinbai</a> · ♥ 33 · <a href="https://x.com/zkevinbai/status/2124626274367005100">▶ 動画</a></sub><br>
 <sub>Tesla FSD をまるごと再現したシミュレーション。7 台のカメラがそれぞれ何を見ているかを確かめて、自分でハンドルを握ることもできる。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/NVWaNUrJK5woiKXQsAQaPG"><img src="../assets/gifs/368.gif" width="100%" alt="Audio-Reactive Dot Surface"></a><br>
 <b><a href="https://claude.ai/artifact/NVWaNUrJK5woiKXQsAQaPG">Audio-Reactive Dot Surface</a></b><br>
 <sub><a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 31 · <a href="https://x.com/parhelion318/status/2123463622252994878">▶ 動画</a></sub><br>
 <sub>音に合わせて動く、点でできた曲面。Fable 5.2 と Opus 5.5 で作り、GPT-6.2 Astra がレビュー。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://shiraeisenberg.com/composed-of-nows"><img src="../assets/gifs/365.gif" width="100%" alt="Composed of Nows"></a><br>
 <b><a href="https://shiraeisenberg.com/composed-of-nows">Composed of Nows</a></b><br>
@@ -389,19 +395,34 @@
 <sub>ブラウザ上でリアルタイムに音を計算して鳴らすピアノ。パソコンのキーボードで弾けて、サステインペダルもある。</sub><br>
 <sub><a href="https://github.com/moutend/physical-modeling-piano-f1">ソースコード</a></sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="http://tinynorthpole.com"><img src="../assets/gifs/472.gif" width="100%" alt="Tiny North Pole — 小さなサンタの工房"></a><br>
+<b><a href="http://tinynorthpole.com">Tiny North Pole — 小さなサンタの工房</a></b><br>
+<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 21 · <a href="https://x.com/anmoltukrel/status/2128972522066481247">▶ 動画</a></sub><br>
+<sub>21 の Fable 5.2 Agent のチームが、ちゃんと動く小さなサンタの工房を作りました。1,600 人以上のエルフ、48 個の隠し要素、探せるソリが 68 台。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://noclipepe.com/city"><img src="../assets/gifs/445.gif" width="100%" alt="DRIVE ANYWHERE — 地球上のどこでも、運転できる 3D 都市に"></a><br>
+<b><a href="https://noclipepe.com/city">DRIVE ANYWHERE — 地球上のどこでも、運転できる 3D 都市に</a></b><br>
+<sub><a href="https://x.com/noclipepe">@noclipepe</a> · ♥ 19 · <a href="https://x.com/noclipepe/status/2127411215534043630">▶ 動画</a></sub><br>
+<sub>地図で場所を選んで Build を押すと、街が地面から生えてくる。WASD で運転でき、.glb として Blender 用に書き出すことも可能。実際の道路と建物の高さを再現。ブラウザで動き、登録も API key も不要。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://noclipepe.com/matrix"><img src="../assets/gifs/473.gif" width="100%" alt="Enter the Matrix — Web カメラが緑のコードの雨に"></a><br>
+<b><a href="https://noclipepe.com/matrix">Enter the Matrix — Web カメラが緑のコードの雨に</a></b><br>
+<sub>🆕 · <a href="https://x.com/noclipepe">@noclipepe</a> · ♥ 19 · <a href="https://x.com/noclipepe/status/2129191471504834626">▶ 動画</a></sub><br>
+<sub>Web カメラや任意の動画を 3D のマトリックス風コードの雨に変換。顔やジャケット、手もちゃんと判別できます。Fable 5.2 が 25 分で作り、すべてブラウザ内で動きます。</sub><br>
+<sub><a href="https://github.com/noclipepe/enter-the-matrix">ソースコード</a></sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://riemann.zondark.com/course"><img src="../assets/gifs/407.gif" width="100%" alt="リーマン予想 — 10分の体験型コース"></a><br>
 <b><a href="https://riemann.zondark.com/course">リーマン予想 — 10分の体験型コース</a></b><br>
 <sub><a href="https://x.com/ZondarkAI">@ZondarkAI</a> · ♥ 18 · <a href="https://x.com/ZondarkAI/status/2125506885487034601">▶ 動画</a></sub><br>
 <sub>インタラクティブな学習サイト。2つのレッスンで、どのステップでも手を動かす。14.13にある最初の非自明な零点を自分で見つけ、1,000個の零点が重なって素数の分布になる様子を見る。中国語と英語に対応、ショートフィルム付き。</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://noclipepe.com/city"><img src="../assets/gifs/445.gif" width="100%" alt="DRIVE ANYWHERE — 地球上のどこでも、運転できる 3D 都市に"></a><br>
-<b><a href="https://noclipepe.com/city">DRIVE ANYWHERE — 地球上のどこでも、運転できる 3D 都市に</a></b><br>
-<sub><a href="https://x.com/noclipepe">@noclipepe</a> · ♥ 18 · <a href="https://x.com/noclipepe/status/2127411215534043630">▶ 動画</a></sub><br>
-<sub>地図で場所を選んで Build を押すと、街が地面から生えてくる。WASD で運転でき、.glb として Blender 用に書き出すことも可能。実際の道路と建物の高さを再現。ブラウザで動き、登録も API key も不要。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://ember-vesper.aura.build/"><img src="../assets/gifs/366.gif" width="100%" alt="Ember Vesper"></a><br>

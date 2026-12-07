@@ -5,9 +5,9 @@
 <h3>用 Claude Fable 5.2 做出来、能直接打开玩的东西</h3>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Works](https://img.shields.io/badge/可打开作品-286-6b4eff)](#-游戏)
-[![Demos](https://img.shields.io/badge/视频演示-165-ff7a59)](#-只有视频)
-[![Links checked](https://img.shields.io/badge/链接实测-2026--12--04-2ea44f)](#-投稿)
+[![Works](https://img.shields.io/badge/可打开作品-296-6b4eff)](#-游戏)
+[![Demos](https://img.shields.io/badge/视频演示-169-ff7a59)](#-只有视频)
+[![Links checked](https://img.shields.io/badge/链接实测-2026--12--07-2ea44f)](#-投稿)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 
 [English](README.md) · **简体中文** · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Русский](README.ru.md)
@@ -18,11 +18,11 @@
 
 </div>
 
-286 个能直接打开的作品 + 165 个视频演示，都是用 Claude Fable 5.2 做的，链接 2026-12-04 实测过。每天更新，觉得有用就点个 ⭐。
+296 个能直接打开的作品 + 169 个视频演示，都是用 Claude Fable 5.2 做的，链接 2026-12-07 实测过。每天更新，觉得有用就点个 ⭐。
 
 ## 📑 目录
 
-[⭐ 最受欢迎](#-最受欢迎) · [🆕 最新](#-最新) · [🎮 游戏](#-游戏) 138 · [🌍 3D 世界与场景](#-3d-世界与场景) 60 · [🧰 网页与工具](#-网页与工具) 67 · [🎬 动画与短片（附源码）](#-动画与短片附源码) 21 · [📺 只有视频](#-只有视频) 165 · [🤝 投稿](#-投稿)
+[⭐ 最受欢迎](#-最受欢迎) · [🆕 最新](#-最新) · [🎮 游戏](#-游戏) 141 · [🌍 3D 世界与场景](#-3d-世界与场景) 64 · [🧰 网页与工具](#-网页与工具) 70 · [🎬 动画与短片（附源码）](#-动画与短片附源码) 21 · [📺 只有视频](#-只有视频) 169 · [🤝 投稿](#-投稿)
 
 ## ⭐ 最受欢迎
 
@@ -31,7 +31,7 @@
 <td width="33%" valign="top">
 <a href="https://starrynightrider.com"><img src="assets/gifs/173.gif" width="100%" alt="Starry Nightrider 星夜骑行"></a><br>
 <b><a href="https://starrynightrider.com">Starry Nightrider 星夜骑行</a></b><br>
-<sub><a href="https://x.com/ebbyamir">@ebbyamir</a> · ♥ 18.0k · <a href="https://x.com/ebbyamir/status/2120284261089673376">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/ebbyamir">@ebbyamir</a> · ♥ 17.9k · <a href="https://x.com/ebbyamir/status/2120284261089673376">▶ 视频</a></sub><br>
 <sub>梵高骑车穿过他的《星夜》</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/zh/prompts/?w=starry-nightrider&ref=gh"><b>✨ 获取提示词</b></a></sub>
 </td>
@@ -66,11 +66,10 @@
 <sub><a href="https://fablelist.000ooo.ooo/zh/prompts/?w=crosstown-open-world-new-york-early-preview&ref=gh"><b>✨ 获取提示词</b></a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://claude.ai/artifact/QGWUAjRrzRzZWGcQzSMLfa"><img src="assets/gifs/023.gif" width="100%" alt="Blender 房间里的「Claude App」网页"></a><br>
-<b><a href="https://claude.ai/artifact/QGWUAjRrzRzZWGcQzSMLfa">Blender 房间里的「Claude App」网页</a></b><br>
-<sub><a href="https://x.com/rileybrown">@rileybrown</a> · ♥ 7.1k · <a href="https://x.com/rileybrown/status/2119902109709537708">▶ 视频</a></sub><br>
-<sub>一条提示词建整个房间并渲 4K；链接是笔记本屏幕上那个仿 Claude App 的网页</sub><br>
-<sub><a href="https://x.com/rileybrown/status/2119902109709537708">📝 作者公开的提示词（免费）</a></sub>
+<a href="https://www.spawn.co/@j/orrow"><img src="assets/gifs/466.gif" width="100%" alt="Orrow 1600 个 Agent 一周建成的浏览器开放世界"></a><br>
+<b><a href="https://www.spawn.co/@j/orrow">Orrow 1600 个 Agent 一周建成的浏览器开放世界</a></b><br>
+<sub>🆕 · <a href="https://x.com/jsnnsa">@jsnnsa</a> · ♥ 7.1k · <a href="https://x.com/jsnnsa/status/2128957518655180985">▶ 视频</a></sub><br>
+<sub>一周里 1600 多个 Fable 5.2 Agent 一起建的超大开放世界：所有素材都用代码生成，几百个各有故事的地点，全看完要几十个小时，浏览器里几秒就加载好；作者规划每个地点、亲自逛完再口述修改意见</sub>
 </td>
 </tr>
 </table>
@@ -82,23 +81,24 @@
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://www.spawn.co/@izkimar/serpent-s-sun"><img src="assets/gifs/451.gif" width="100%" alt="Serpent's Sun 青铜时代大型网游世界"></a><br>
-<b><a href="https://www.spawn.co/@izkimar/serpent-s-sun">Serpent's Sun 青铜时代大型网游世界</a></b><br>
-<sub>🆕 · <a href="https://x.com/Izkimar">@Izkimar</a> · ♥ 3.3k · <a href="https://x.com/Izkimar/status/2127835103841681724">▶ 视频</a></sub><br>
-<sub>大到作者自己逛了 10 多个小时还没走完的 MMORPG：像晨风遇上野蛮人柯南，建在坠落星际文明废墟上的青铜时代世界，没有主线、没有引导，组队挑个方向就出发；Fable 5.2 + Spawn 做的，浏览器里能玩</sub>
+<a href="https://www.spawn.co/@j/orrow"><img src="assets/gifs/466.gif" width="100%" alt="Orrow 1600 个 Agent 一周建成的浏览器开放世界"></a><br>
+<b><a href="https://www.spawn.co/@j/orrow">Orrow 1600 个 Agent 一周建成的浏览器开放世界</a></b><br>
+<sub>🆕 · <a href="https://x.com/jsnnsa">@jsnnsa</a> · ♥ 7.1k · <a href="https://x.com/jsnnsa/status/2128957518655180985">▶ 视频</a></sub><br>
+<sub>一周里 1600 多个 Fable 5.2 Agent 一起建的超大开放世界：所有素材都用代码生成，几百个各有故事的地点，全看完要几十个小时，浏览器里几秒就加载好；作者规划每个地点、亲自逛完再口述修改意见</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp"><img src="assets/gifs/446.gif" width="100%" alt="Pachinko Noise Synth 柏青哥风噪音模块合成器"></a><br>
-<b><a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp">Pachinko Noise Synth 柏青哥风噪音模块合成器</a></b><br>
-<sub><a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 628 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ 视频</a></sub><br>
-<sub>受「超巴洛克」审美启发的刺耳噪音模块合成器，配夸张的柏青哥式视觉；可以自由跳线、随机预设、做插入效果；Fable 5.2 + Opus 5.5 + Astra 6.2 做的</sub>
+<a href="https://kevintngo.github.io/hollowcore/"><img src="assets/gifs/467.gif" width="100%" alt="HOLLOWCORE 程序化关卡的动漫弹幕射击"></a><br>
+<b><a href="https://kevintngo.github.io/hollowcore/">HOLLOWCORE 程序化关卡的动漫弹幕射击</a></b><br>
+<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 832 · <a href="https://x.com/kevin_t_ngo/status/2129620714445844975">▶ 视频</a></sub><br>
+<sub>用 fal 和 Fable 5.2 做的动漫风弹幕射击，关卡程序化生成，每局都不一样，浏览器直接玩</sub><br>
+<sub><a href="https://github.com/kevintngo/hollowcore">源码</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://kevintngo.github.io/last-lantern/"><img src="assets/gifs/459.gif" width="100%" alt="The Last Lantern 90 年代卡通风塔防"></a><br>
-<b><a href="https://kevintngo.github.io/last-lantern/">The Last Lantern 90 年代卡通风塔防</a></b><br>
-<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 520 · <a href="https://x.com/kevin_t_ngo/status/2128480691809890782">▶ 视频</a></sub><br>
-<sub>画风像 90 年代动画片的塔防游戏，浏览器里能玩；fal + Fable 5.2 做的，仓库里公开了提示词</sub><br>
-<sub><a href="https://github.com/kevintngo/last-lantern">源码</a></sub>
+<a href="https://aureliengmz.github.io/cloud-surfing/"><img src="assets/gifs/468.gif" width="100%" alt="Cloud Surfing 在云海上冲浪"></a><br>
+<b><a href="https://aureliengmz.github.io/cloud-surfing/">Cloud Surfing 在云海上冲浪</a></b><br>
+<sub>🆕 · <a href="https://x.com/Aurelien_Gz">@Aurelien_Gz</a> · ♥ 549 · <a href="https://x.com/Aurelien_Gz/status/2128890930107208027">▶ 视频</a></sub><br>
+<sub>用 Fable 5.2 做的云上冲浪实验，浏览器里能玩，已开源</sub><br>
+<sub><a href="https://github.com/Aureliengmz/cloud-surfing">源码</a></sub>
 </td>
 </tr>
 </table>
@@ -110,7 +110,7 @@
 <td width="33%" valign="top">
 <a href="https://starrynightrider.com"><img src="assets/gifs/173.gif" width="100%" alt="Starry Nightrider 星夜骑行"></a><br>
 <b><a href="https://starrynightrider.com">Starry Nightrider 星夜骑行</a></b><br>
-<sub><a href="https://x.com/ebbyamir">@ebbyamir</a> · ♥ 18.0k · <a href="https://x.com/ebbyamir/status/2120284261089673376">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/ebbyamir">@ebbyamir</a> · ♥ 17.9k · <a href="https://x.com/ebbyamir/status/2120284261089673376">▶ 视频</a></sub><br>
 <sub>梵高骑车穿过他的《星夜》</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/zh/prompts/?w=starry-nightrider&ref=gh"><b>✨ 获取提示词</b></a></sub>
 </td>
@@ -147,7 +147,7 @@
 <td width="33%" valign="top">
 <a href="https://xikhar.github.io/emberwick-demo/"><img src="assets/gifs/440.gif" width="100%" alt="Emberwick 像素银河恶魔城"></a><br>
 <b><a href="https://xikhar.github.io/emberwick-demo/">Emberwick 像素银河恶魔城</a></b><br>
-<sub><a href="https://x.com/xikhar">@xikhar</a> · ♥ 5.8k · <a href="https://x.com/xikhar/status/2127443467651747840">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/xikhar">@xikhar</a> · ♥ 6.3k · <a href="https://x.com/xikhar/status/2127443467651747840">▶ 视频</a></sub><br>
 <sub>一天做出的像素风银河恶魔城试玩版：浏览器里跑，没有游戏引擎、没有库、没有精灵图，全部程序化生成，用 WebGL2 实时逐像素渲染；Fable 5.2 + fal MCP</sub>
 </td>
 </tr>
@@ -155,7 +155,7 @@
 <td width="33%" valign="top">
 <a href="https://patch.gg/play/blendi/small-magic"><img src="assets/gifs/274.gif" width="100%" alt="Small Magic 巫师沙盒"></a><br>
 <b><a href="https://patch.gg/play/blendi/small-magic">Small Magic 巫师沙盒</a></b><br>
-<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 4.7k · <a href="https://x.com/BlendiByl/status/2121594536153718972">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 4.8k · <a href="https://x.com/BlendiByl/status/2121594536153718972">▶ 视频</a></sub><br>
 <sub>一天做出的巫师沙盒：7 种法术、约 1800 块可破坏的物理碎片，零模型零贴图，开源</sub>
 </td>
 <td width="33%" valign="top">
@@ -168,7 +168,7 @@
 <td width="33%" valign="top">
 <a href="https://www.spawn.co/@izkimar/serpent-s-sun"><img src="assets/gifs/451.gif" width="100%" alt="Serpent's Sun 青铜时代大型网游世界"></a><br>
 <b><a href="https://www.spawn.co/@izkimar/serpent-s-sun">Serpent's Sun 青铜时代大型网游世界</a></b><br>
-<sub>🆕 · <a href="https://x.com/Izkimar">@Izkimar</a> · ♥ 3.3k · <a href="https://x.com/Izkimar/status/2127835103841681724">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/Izkimar">@Izkimar</a> · ♥ 3.3k · <a href="https://x.com/Izkimar/status/2127835103841681724">▶ 视频</a></sub><br>
 <sub>大到作者自己逛了 10 多个小时还没走完的 MMORPG：像晨风遇上野蛮人柯南，建在坠落星际文明废墟上的青铜时代世界，没有主线、没有引导，组队挑个方向就出发；Fable 5.2 + Spawn 做的，浏览器里能玩</sub>
 </td>
 </tr>
@@ -222,7 +222,7 @@
 <td width="33%" valign="top">
 <a href="https://loktar00.github.io/lanternfall/"><img src="assets/gifs/128.gif" width="100%" alt="LANTERNFALL"></a><br>
 <b><a href="https://loktar00.github.io/lanternfall/">LANTERNFALL</a></b><br>
-<sub><a href="https://x.com/loktar00">@loktar00</a> · ♥ 1.4k · <a href="https://x.com/loktar00/status/2120192761542615271">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/loktar00">@loktar00</a> · ♥ 1.5k · <a href="https://x.com/loktar00/status/2120192761542615271">▶ 视频</a></sub><br>
 <sub>整个游戏连动画、模型都由它生成，敌人死亡的特效很细</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/zh/prompts/?w=lanternfall&ref=gh"><b>✨ 获取提示词</b></a></sub>
 </td>
@@ -286,7 +286,7 @@
 </tr>
 </table>
 
-<p align="center"><b><a href="all/games.zh-CN.md">查看全部 138 个 →</a></b></p>
+<p align="center"><b><a href="all/games.zh-CN.md">查看全部 141 个 →</a></b></p>
 
 <div align="right"><a href="#-目录">↑ 回到目录</a></div>
 
@@ -294,6 +294,12 @@
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a href="https://www.spawn.co/@j/orrow"><img src="assets/gifs/466.gif" width="100%" alt="Orrow 1600 个 Agent 一周建成的浏览器开放世界"></a><br>
+<b><a href="https://www.spawn.co/@j/orrow">Orrow 1600 个 Agent 一周建成的浏览器开放世界</a></b><br>
+<sub>🆕 · <a href="https://x.com/jsnnsa">@jsnnsa</a> · ♥ 7.1k · <a href="https://x.com/jsnnsa/status/2128957518655180985">▶ 视频</a></sub><br>
+<sub>一周里 1600 多个 Fable 5.2 Agent 一起建的超大开放世界：所有素材都用代码生成，几百个各有故事的地点，全看完要几十个小时，浏览器里几秒就加载好；作者规划每个地点、亲自逛完再口述修改意见</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/QGWUAjRrzRzZWGcQzSMLfa"><img src="assets/gifs/023.gif" width="100%" alt="Blender 房间里的「Claude App」网页"></a><br>
 <b><a href="https://claude.ai/artifact/QGWUAjRrzRzZWGcQzSMLfa">Blender 房间里的「Claude App」网页</a></b><br>
@@ -308,6 +314,8 @@
 <sub>小纸人往前走，树、房子、山丘像翻立体书一样从地面立起来，沙漠、雪地、森林和昼夜无限延伸；Fable 5.2 和 Opus 5.5 配 three.js 做的</sub><br>
 <sub><a href="https://github.com/xikhar/papertrails">源码</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://patch.gg/blendi/painted-valley"><img src="assets/gifs/134.gif" width="100%" alt="Painted Valley 吉卜力风山谷"></a><br>
 <b><a href="https://patch.gg/blendi/painted-valley">Painted Valley 吉卜力风山谷</a></b><br>
@@ -315,20 +323,11 @@
 <sub>可以走进去的手绘风场景；开源</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/zh/prompts/?w=painted-valley&ref=gh"><b>✨ 获取提示词</b></a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://april-zhu.com/pocketcity"><img src="assets/gifs/369.gif" width="100%" alt="Pocket City 能转着看的手绘街角小城"></a><br>
 <b><a href="https://april-zhu.com/pocketcity">Pocket City 能转着看的手绘街角小城</a></b><br>
 <sub><a href="https://x.com/Aprilzz423">@Aprilzz423</a> · ♥ 1.3k · <a href="https://x.com/Aprilzz423/status/2123788440714260673">▶ 视频</a></sub><br>
 <sub>把任意一个街角变成能转着看的手绘小城：按 OpenStreetMap 实测，带当地的天气和四季，有阿姆斯特丹、上海、京都、新加坡等；Fable 5.2 和 GPT-6.2 Astra 一起做</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://indiranagar-live.vercel.app"><img src="assets/gifs/024.gif" width="100%" alt="印度班加罗尔 Indiranagar 1 平方公里"></a><br>
-<b><a href="https://indiranagar-live.vercel.app">印度班加罗尔 Indiranagar 1 平方公里</a></b><br>
-<sub><a href="https://x.com/anshu4321">@anshu4321</a> · ♥ 1.2k · <a href="https://x.com/anshu4321/status/2119938067758772403">▶ 视频</a></sub><br>
-<sub>用他们的地图数据 + 一条提示词</sub><br>
-<sub><a href="https://fablelist.000ooo.ooo/zh/prompts/?w=1-km2-of-indiranagar&ref=gh"><b>✨ 获取提示词</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/CTjrZXVdUgKJ6qJXrvvr28"><img src="assets/gifs/218.gif" width="100%" alt="Ancient Babylon 古巴比伦城"></a><br>
@@ -340,9 +339,16 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://indiranagar-live.vercel.app"><img src="assets/gifs/024.gif" width="100%" alt="印度班加罗尔 Indiranagar 1 平方公里"></a><br>
+<b><a href="https://indiranagar-live.vercel.app">印度班加罗尔 Indiranagar 1 平方公里</a></b><br>
+<sub><a href="https://x.com/anshu4321">@anshu4321</a> · ♥ 1.2k · <a href="https://x.com/anshu4321/status/2119938067758772403">▶ 视频</a></sub><br>
+<sub>用他们的地图数据 + 一条提示词</sub><br>
+<sub><a href="https://fablelist.000ooo.ooo/zh/prompts/?w=1-km2-of-indiranagar&ref=gh"><b>✨ 获取提示词</b></a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://fable-rome.surge.sh/"><img src="assets/gifs/136.gif" width="100%" alt="Rome, AD 320 古罗马"></a><br>
 <b><a href="https://fable-rome.surge.sh/">Rome, AD 320 古罗马</a></b><br>
-<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 975 · <a href="https://x.com/petergostev/status/2120167560700383572">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 976 · <a href="https://x.com/petergostev/status/2120167560700383572">▶ 视频</a></sub><br>
 <sub>一条提示词，Fable 5.2 Max 跑了一夜，花费 $2,618</sub><br>
 <sub><a href="https://x.com/petergostev/status/2120167560700383572">📝 作者公开的提示词（免费）</a></sub>
 </td>
@@ -353,34 +359,34 @@
 <sub>three.js 写的写实卧室，没用任何现成模型和贴图，全是代码生成</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/zh/prompts/?w=room-at-dawn&ref=gh"><b>✨ 获取提示词</b></a></sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://fable-rover.vercel.app"><img src="assets/gifs/278.gif" width="100%" alt="ER-6 火星车地形探索"></a><br>
-<b><a href="https://fable-rover.vercel.app">ER-6 火星车地形探索</a></b><br>
-<sub><a href="https://x.com/DilumSanjaya">@DilumSanjaya</a> · ♥ 846 · <a href="https://x.com/DilumSanjaya/status/2120561077385867663">▶ 视频</a></sub><br>
-<sub>让它设计 NASA 火星车那种摇臂-转向架悬挂，再模拟它在外星地形上自动行驶</sub>
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://fable-rover.vercel.app"><img src="assets/gifs/278.gif" width="100%" alt="ER-6 火星车地形探索"></a><br>
+<b><a href="https://fable-rover.vercel.app">ER-6 火星车地形探索</a></b><br>
+<sub><a href="https://x.com/DilumSanjaya">@DilumSanjaya</a> · ♥ 844 · <a href="https://x.com/DilumSanjaya/status/2120561077385867663">▶ 视频</a></sub><br>
+<sub>让它设计 NASA 火星车那种摇臂-转向架悬挂，再模拟它在外星地形上自动行驶</sub>
+</td>
+<td width="33%" valign="top">
 <a href="http://exponential.scottsun.io"><img src="assets/gifs/422.gif" width="100%" alt="Exponential 第一人称飞船"></a><br>
 <b><a href="http://exponential.scottsun.io">Exponential 第一人称飞船</a></b><br>
-<sub><a href="https://x.com/scottstts">@scottstts</a> · ♥ 808 · <a href="https://x.com/scottstts/status/2126411782411427883">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/scottstts">@scottstts</a> · ♥ 809 · <a href="https://x.com/scottstts/status/2126411782411427883">▶ 视频</a></sub><br>
 <sub>Fable 5.2 打底、再用 neon 持续打磨的第一人称 3D 飞船体验，基于 WebGPU、物理光照和空间音效；在浏览器里从内到外探索一艘完整的飞船</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://ship-42-catch.netlify.app/"><img src="assets/gifs/297.gif" width="100%" alt="Ship 42 Catch 星舰筷子夹回收"></a><br>
 <b><a href="https://ship-42-catch.netlify.app/">Ship 42 Catch 星舰筷子夹回收</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 739 · <a href="https://x.com/emollick/status/2122036763468214711">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 738 · <a href="https://x.com/emollick/status/2122036763468214711">▶ 视频</a></sub><br>
 <sub>让 Fable 和 Opus 找来星舰被发射塔「筷子」夹住的视频，把最后 40 秒用 three.js 高细节重现，能切换视角</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://patch.gg/play/blendi/the-blue-hour"><img src="assets/gifs/387.gif" width="100%" alt="The Blue Hour 装饰艺术风的夜色城市"></a><br>
-<b><a href="https://patch.gg/play/blendi/the-blue-hour">The Blue Hour 装饰艺术风的夜色城市</a></b><br>
-<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 663 · <a href="https://x.com/BlendiByl/status/2124439671006748853">▶ 视频</a></sub><br>
-<sub>照着《蝙蝠侠》动画版的装饰艺术风格做的 3D 场景，全部由代码画出；开源</sub>
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://patch.gg/play/blendi/the-blue-hour"><img src="assets/gifs/387.gif" width="100%" alt="The Blue Hour 装饰艺术风的夜色城市"></a><br>
+<b><a href="https://patch.gg/play/blendi/the-blue-hour">The Blue Hour 装饰艺术风的夜色城市</a></b><br>
+<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 665 · <a href="https://x.com/BlendiByl/status/2124439671006748853">▶ 视频</a></sub><br>
+<sub>照着《蝙蝠侠》动画版的装饰艺术风格做的 3D 场景，全部由代码画出；开源</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://supernatural-ft.vercel.app/fire-in-ice"><img src="assets/gifs/221.gif" width="100%" alt="Fire in Ice 冰中之火"></a><br>
 <b><a href="https://supernatural-ft.vercel.app/fire-in-ice">Fire in Ice 冰中之火</a></b><br>
@@ -388,6 +394,15 @@
 <sub>冰块里燃烧的火焰，不用 three.js，纯 WebGPU 写的写实效果</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/zh/prompts/?w=fire-in-ice&ref=gh"><b>✨ 获取提示词</b></a></sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://aureliengmz.github.io/cloud-surfing/"><img src="assets/gifs/468.gif" width="100%" alt="Cloud Surfing 在云海上冲浪"></a><br>
+<b><a href="https://aureliengmz.github.io/cloud-surfing/">Cloud Surfing 在云海上冲浪</a></b><br>
+<sub>🆕 · <a href="https://x.com/Aurelien_Gz">@Aurelien_Gz</a> · ♥ 549 · <a href="https://x.com/Aurelien_Gz/status/2128890930107208027">▶ 视频</a></sub><br>
+<sub>用 Fable 5.2 做的云上冲浪实验，浏览器里能玩，已开源</sub><br>
+<sub><a href="https://github.com/Aureliengmz/cloud-surfing">源码</a></sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/walking-block"><img src="assets/gifs/318.gif" width="100%" alt="Walking Block 会走路的苏联公寓楼"></a><br>
 <b><a href="https://github.com/Leonxlnx/walking-block">Walking Block 会走路的苏联公寓楼</a></b><br>
@@ -402,15 +417,15 @@
 <sub><a href="https://nyc.theojaffee.net">纽约版</a></sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/zh/prompts/?w=bay-area-through-time&ref=gh"><b>✨ 获取提示词</b></a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="http://procedural-arm-rig.vercel.app"><img src="assets/gifs/140.gif" width="100%" alt="程序化手臂绑定"></a><br>
 <b><a href="http://procedural-arm-rig.vercel.app">程序化手臂绑定</a></b><br>
-<sub><a href="https://x.com/apekshik">@apekshik</a> · ♥ 327 · <a href="https://x.com/apekshik/status/2120224530367119758">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/apekshik">@apekshik</a> · ♥ 326 · <a href="https://x.com/apekshik/status/2120224530367119758">▶ 视频</a></sub><br>
 <sub>不做 3A 大作，只把一条手臂做到极致：骨架、权重、IK，握拳时肌肉会鼓起</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/zh/prompts/?w=procedural-arm-rig&ref=gh"><b>✨ 获取提示词</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://samg-coder.github.io/solstice-garden/"><img src="assets/gifs/248.gif" width="100%" alt="The Garden 夏至花园"></a><br>
 <b><a href="https://samg-coder.github.io/solstice-garden/">The Garden 夏至花园</a></b><br>
@@ -421,21 +436,21 @@
 <td width="33%" valign="top">
 <a href="http://taoistvibe.com"><img src="assets/gifs/307.gif" width="100%" alt="紫曜宫 Chill Taoist Vibe 道教小山"></a><br>
 <b><a href="http://taoistvibe.com">紫曜宫 Chill Taoist Vibe 道教小山</a></b><br>
-<sub><a href="https://x.com/qiqileyuan">@qiqileyuan</a> · ♥ 252 · <a href="https://x.com/qiqileyuan/status/2122006851298693277">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/qiqileyuan">@qiqileyuan</a> · ♥ 251 · <a href="https://x.com/qiqileyuan/status/2122006851298693277">▶ 视频</a></sub><br>
 <sub>吉卜力画风的道观小山：跟着老道人上山，烧香、求签、打坐、站桩，或者坐在摇椅上看四季变化；神像和主角模型用 Tripo3D，其余全是代码生成</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://opengame.io/@ball-zee/a-journey"><img src="assets/gifs/441.gif" width="100%" alt="A Journey 奥尼尔圆筒里的冲浪世界"></a><br>
+<b><a href="https://opengame.io/@ball-zee/a-journey">A Journey 奥尼尔圆筒里的冲浪世界</a></b><br>
+<sub><a href="https://x.com/KaladinOG">@KaladinOG</a> · ♥ 239 · <a href="https://x.com/KaladinOG/status/2127480224874889592">▶ 视频</a></sub><br>
+<sub>在奥尼尔圆筒太空殖民地内壁上滑行探索：沙漠、雪地和草甸，可以踩滑板也可以背喷气背包；three.js + WebGPU，几天里用 Fable 5.2 做的</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://opengame.io/@ball-zee/a-journey"><img src="assets/gifs/441.gif" width="100%" alt="A Journey 奥尼尔圆筒里的冲浪世界"></a><br>
-<b><a href="https://opengame.io/@ball-zee/a-journey">A Journey 奥尼尔圆筒里的冲浪世界</a></b><br>
-<sub><a href="https://x.com/KaladinOG">@KaladinOG</a> · ♥ 238 · <a href="https://x.com/KaladinOG/status/2127480224874889592">▶ 视频</a></sub><br>
-<sub>在奥尼尔圆筒太空殖民地内壁上滑行探索：沙漠、雪地和草甸，可以踩滑板也可以背喷气背包；three.js + WebGPU，几天里用 Fable 5.2 做的</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://nkondo-ft.github.io/light-and-debris/"><img src="assets/gifs/412.gif" width="100%" alt="Light & Debris 光与碎片"></a><br>
 <b><a href="https://nkondo-ft.github.io/light-and-debris/">Light & Debris 光与碎片</a></b><br>
-<sub><a href="https://x.com/Nkondo_funtech">@Nkondo_funtech</a> · ♥ 235 · <a href="https://x.com/Nkondo_funtech/status/2125811742001541535">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/Nkondo_funtech">@Nkondo_funtech</a> · ♥ 237 · <a href="https://x.com/Nkondo_funtech/status/2125811742001541535">▶ 视频</a></sub><br>
 <sub>用光标的光推开十几万块碎片；每块碎片的位置、速度和旋转都交给 WebGPU 计算着色器在显卡上算，不占 CPU，网页里也跑得动</sub><br>
 <sub><a href="https://github.com/nkondo-ft/light-and-debris">源码</a></sub>
 </td>
@@ -445,8 +460,6 @@
 <sub><a href="https://x.com/ky__zo">@ky__zo</a> · ♥ 230 · <a href="https://x.com/ky__zo/status/2122274109795054036">▶ 视频</a></sub><br>
 <sub>滚动页面跟着一只飞不出玻璃温室的透翅蝶穿过六个世界，纯 three.js，没有模型文件和贴图；花了 13.2 亿 token、905 美元 API 费用</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/R6YBDkAm2GjAC5A65D9djx"><img src="assets/gifs/142.gif" width="100%" alt="能走进去的 Claude 演示间"></a><br>
 <b><a href="https://claude.ai/artifact/R6YBDkAm2GjAC5A65D9djx">能走进去的 Claude 演示间</a></b><br>
@@ -454,24 +467,10 @@
 <sub>受 @rileybrown 启发；走进房间，坐到任意一台电脑前</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/zh/prompts/?w=a-claude-demo-you-can-walk-into&ref=gh"><b>✨ 获取提示词</b></a></sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://claude.ai/artifact/2PBXuQAnWDS2NpiPXHNLfL"><img src="assets/gifs/028.gif" width="100%" alt="果冻虎鲸材质研究"></a><br>
-<b><a href="https://claude.ai/artifact/2PBXuQAnWDS2NpiPXHNLfL">果冻虎鲸材质研究</a></b><br>
-<sub><a href="https://x.com/vib3coded">@vib3coded</a> · ♥ 204 · <a href="https://x.com/vib3coded/status/2119951060752375827">▶ 视频</a></sub><br>
-<sub>软体果冻虎鲸，Fable 对 Opus</sub><br>
-<sub><a href="https://claude.ai/artifact/75KLotWzZQ5RR23BGLePb8">Opus 5.5 版</a></sub><br>
-<sub><a href="https://x.com/vib3coded/status/2119951060752375827">📝 作者公开的提示词（免费）</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://planet.tokyoaivisuals.club/"><img src="assets/gifs/266.gif" width="100%" alt="Code Planet 代码星球"></a><br>
-<b><a href="https://planet.tokyoaivisuals.club/">Code Planet 代码星球</a></b><br>
-<sub><a href="https://x.com/KanaWorks_AI">@KanaWorks_AI</a> · ♥ 198 · <a href="https://x.com/KanaWorks_AI/status/2121413647213932688">▶ 视频</a></sub><br>
-<sub>不到 320KB 纯代码的星球，大海、草原、樱花一直飞到太空，打开即玩</sub>
-</td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/3d-worlds.zh-CN.md">查看全部 60 个 →</a></b></p>
+<p align="center"><b><a href="all/3d-worlds.zh-CN.md">查看全部 64 个 →</a></b></p>
 
 <div align="right"><a href="#-目录">↑ 回到目录</a></div>
 
@@ -521,7 +520,7 @@
 <td width="33%" valign="top">
 <a href="https://sakuga-vfx.vercel.app"><img src="assets/gifs/299.gif" width="100%" alt="Sakuga Set 动画感 UI 控件"></a><br>
 <b><a href="https://sakuga-vfx.vercel.app">Sakuga Set 动画感 UI 控件</a></b><br>
-<sub><a href="https://x.com/crtvTeknologist">@crtvTeknologist</a> · ♥ 1.4k · <a href="https://x.com/crtvTeknologist/status/2122088829565698218">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/crtvTeknologist">@crtvTeknologist</a> · ♥ 1.5k · <a href="https://x.com/crtvTeknologist/status/2122088829565698218">▶ 视频</a></sub><br>
 <sub>12 个像日本动画一样有反应的 UI 控件：按钮压扁落地带「ドン!」，开关拖影溅开，滑块后面卷起云团；特效全是代码画的，单文件无依赖</sub><br>
 <sub><a href="https://github.com/finktheartist/sakuga-vfx">源码</a></sub>
 </td>
@@ -560,14 +559,14 @@
 <td width="33%" valign="top">
 <a href="https://github.com/AlexAtFF/pulp-daw-public"><img src="assets/gifs/204.gif" width="100%" alt="PULP AI 原生音频工作站"></a><br>
 <b><a href="https://github.com/AlexAtFF/pulp-daw-public">PULP AI 原生音频工作站</a></b><br>
-<sub><a href="https://x.com/The_Alex">@The_Alex</a> · ♥ 948 · <a href="https://x.com/The_Alex/status/2119917226769985785">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/The_Alex">@The_Alex</a> · ♥ 949 · <a href="https://x.com/The_Alex/status/2119917226769985785">▶ 视频</a></sub><br>
 <sub>Windows 原生 DAW；让 Claude 做音乐时它会自己打开这个工作站编曲</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/zh/prompts/?w=pulp-an-ai-native-daw&ref=gh"><b>✨ 获取提示词</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/deedy/chess-chatarunga"><img src="assets/gifs/420.gif" width="100%" alt="Chatarunga 零依赖 Rust 象棋引擎"></a><br>
 <b><a href="https://github.com/deedy/chess-chatarunga">Chatarunga 零依赖 Rust 象棋引擎</a></b><br>
-<sub><a href="https://x.com/deedydas">@deedydas</a> · ♥ 901 · <a href="https://x.com/deedydas/status/2126140365208224057">原帖</a></sub><br>
+<sub><a href="https://x.com/deedydas">@deedydas</a> · ♥ 907 · <a href="https://x.com/deedydas/status/2126140365208224057">原帖</a></sub><br>
 <sub>从零用 Rust 写的国际象棋引擎，零依赖，ELO 3533，能排进全球前 50–100；对阵头号引擎 Stockfish 胜率 37%、7% 的对局能将死它；全部开源，约 50 美元算力由 Fable 搭配其他工具写成</sub>
 </td>
 </tr>
@@ -588,7 +587,7 @@
 <td width="33%" valign="top">
 <a href="https://itspsneha.com/supplements"><img src="assets/gifs/037.gif" width="100%" alt="印度维生素该买哪些"></a><br>
 <b><a href="https://itspsneha.com/supplements">印度维生素该买哪些</a></b><br>
-<sub><a href="https://x.com/itspsneha">@itspsneha</a> · ♥ 738 · <a href="https://x.com/itspsneha/status/2120048494761451974">原帖</a></sub><br>
+<sub><a href="https://x.com/itspsneha">@itspsneha</a> · ♥ 739 · <a href="https://x.com/itspsneha/status/2120048494761451974">原帖</a></sub><br>
 <sub>读了 109 批检测报告做成的指南页</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/zh/prompts/?w=which-vitamins-to-buy-in-india&ref=gh"><b>✨ 获取提示词</b></a></sub>
 </td>
@@ -597,20 +596,20 @@
 <td width="33%" valign="top">
 <a href="https://v2.video/riley/the-history-of-writing/v1"><img src="assets/gifs/039.gif" width="100%" alt="写作史（交互片）"></a><br>
 <b><a href="https://v2.video/riley/the-history-of-writing/v1">写作史（交互片）</a></b><br>
-<sub><a href="https://x.com/rileybrown">@rileybrown</a> · ♥ 664 · <a href="https://x.com/rileybrown/status/2119946022767980985">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/rileybrown">@rileybrown</a> · ♥ 665 · <a href="https://x.com/rileybrown/status/2119946022767980985">▶ 视频</a></sub><br>
 <sub>一条提示词</sub><br>
 <sub><a href="https://x.com/rileybrown/status/2119946022767980985">📝 作者公开的提示词（免费）</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp"><img src="assets/gifs/446.gif" width="100%" alt="Pachinko Noise Synth 柏青哥风噪音模块合成器"></a><br>
 <b><a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp">Pachinko Noise Synth 柏青哥风噪音模块合成器</a></b><br>
-<sub><a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 628 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 630 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ 视频</a></sub><br>
 <sub>受「超巴洛克」审美启发的刺耳噪音模块合成器，配夸张的柏青哥式视觉；可以自由跳线、随机预设、做插入效果；Fable 5.2 + Opus 5.5 + Astra 6.2 做的</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://auden-english-135.netlify.app/"><img src="assets/gifs/281.gif" width="100%" alt="Auden 1941 年失传诗歌课复原"></a><br>
 <b><a href="https://auden-english-135.netlify.app/">Auden 1941 年失传诗歌课复原</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 593 · <a href="https://x.com/emollick/status/2121641417483169934">原帖</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 594 · <a href="https://x.com/emollick/status/2121641417483169934">原帖</a></sub><br>
 <sub>让它复原诗人奥登 1941 年那门「人文学科最难」的课：从互联网档案馆的旧书和零散笔记里拼出可读的课程</sub>
 </td>
 </tr>
@@ -630,7 +629,7 @@
 <td width="33%" valign="top">
 <a href="https://www.bubbbly.com/christmas-cards"><img src="assets/gifs/315.gif" width="100%" alt="Christmas Cards 互动圣诞贺卡"></a><br>
 <b><a href="https://www.bubbbly.com/christmas-cards">Christmas Cards 互动圣诞贺卡</a></b><br>
-<sub><a href="https://x.com/ann_nnng">@ann_nnng</a> · ♥ 486 · <a href="https://x.com/ann_nnng/status/2122283549000712249">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/ann_nnng">@ann_nnng</a> · ♥ 488 · <a href="https://x.com/ann_nnng/status/2122283549000712249">▶ 视频</a></sub><br>
 <sub>一组可以互动的圣诞贺卡，比如围红围巾的猫在窗台上看雪</sub>
 </td>
 </tr>
@@ -638,7 +637,7 @@
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/8yKUbL5KQgvfqcWH6UgZrq"><img src="assets/gifs/359.gif" width="100%" alt="Kastle Sim 口袋模块合成器模拟"></a><br>
 <b><a href="https://claude.ai/artifact/8yKUbL5KQgvfqcWH6UgZrq">Kastle Sim 口袋模块合成器模拟</a></b><br>
-<sub><a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 469 · <a href="https://x.com/parhelion318/status/2123344270732202421">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 470 · <a href="https://x.com/parhelion318/status/2123344270732202421">▶ 视频</a></sub><br>
 <sub>在浏览器里模拟 Bastl Kastle 迷你模块合成器，能接线、拧旋钮出声</sub>
 </td>
 <td width="33%" valign="top">
@@ -659,7 +658,7 @@
 </tr>
 </table>
 
-<p align="center"><b><a href="all/web-and-tools.zh-CN.md">查看全部 67 个 →</a></b></p>
+<p align="center"><b><a href="all/web-and-tools.zh-CN.md">查看全部 70 个 →</a></b></p>
 
 <div align="right"><a href="#-目录">↑ 回到目录</a></div>
 
@@ -695,18 +694,18 @@
 <sub>Fable 5.2 + Blender 做的 8 秒碎纸短片，做成了免费模板</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/ChetasLua/pelican-riding-a-bicycle"><img src="assets/gifs/150.gif" width="100%" alt="骑车的鹈鹕：60 秒手绘风短片"></a><br>
+<b><a href="https://github.com/ChetasLua/pelican-riding-a-bicycle">骑车的鹈鹕：60 秒手绘风短片</a></b><br>
+<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 361 · <a href="https://x.com/chetaslua/status/2120438091647218025">▶ 视频</a></sub><br>
+<sub>一个 HTML 文件，画面和声音全是代码，没有图片、音频和库</sub><br>
+<sub><a href="https://github.com/ChetasLua/mona-lisa-js">蒙娜丽莎</a></sub><br>
+<sub><a href="https://fablelist.000ooo.ooo/zh/prompts/?w=the-pelican-tired-of-the-road&ref=gh"><b>✨ 获取提示词</b></a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/mechanical-moon"><img src="assets/gifs/336.gif" width="100%" alt="Mechanical Moon 机械月亮"></a><br>
 <b><a href="https://github.com/Leonxlnx/mechanical-moon">Mechanical Moon 机械月亮</a></b><br>
 <sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 361 · <a href="https://x.com/LexnLin/status/2122823164635881853">▶ 视频</a></sub><br>
 <sub>45 秒 Blender 程序化短片：裂开的月亮里藏着一座金色发条巨构，全用 Python 脚本搭建，EEVEE 渲染</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/ChetasLua/pelican-riding-a-bicycle"><img src="assets/gifs/150.gif" width="100%" alt="骑车的鹈鹕：60 秒手绘风短片"></a><br>
-<b><a href="https://github.com/ChetasLua/pelican-riding-a-bicycle">骑车的鹈鹕：60 秒手绘风短片</a></b><br>
-<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 360 · <a href="https://x.com/chetaslua/status/2120438091647218025">▶ 视频</a></sub><br>
-<sub>一个 HTML 文件，画面和声音全是代码，没有图片、音频和库</sub><br>
-<sub><a href="https://github.com/ChetasLua/mona-lisa-js">蒙娜丽莎</a></sub><br>
-<sub><a href="https://fablelist.000ooo.ooo/zh/prompts/?w=the-pelican-tired-of-the-road&ref=gh"><b>✨ 获取提示词</b></a></sub>
 </td>
 </tr>
 <tr>
@@ -719,7 +718,7 @@
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/Ri6CzrAWoVdyGTTrpwMW44"><img src="assets/gifs/434.gif" width="100%" alt="桃太郎：不用视频生成 AI 的动画短片"></a><br>
 <b><a href="https://claude.ai/artifact/Ri6CzrAWoVdyGTTrpwMW44">桃太郎：不用视频生成 AI 的动画短片</a></b><br>
-<sub><a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 325 · <a href="https://x.com/nakazakifam/status/2126487354131275887">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 327 · <a href="https://x.com/nakazakifam/status/2126487354131275887">▶ 视频</a></sub><br>
 <sub>不用视频生成 AI 做的动画风短片，多个场景连成桃太郎的故事：背景用 3D 搭，赛璐璐图层叠在空间里做出立体感，火焰、蒸汽、光也用代码画；Claude Code（Opus 5.5 / Fable 5.2）+ three.js</sub>
 </td>
 <td width="33%" valign="top">
@@ -776,7 +775,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/anstapnever/blackout"><img src="assets/gifs/052.gif" width="100%" alt="Blackout 79 秒动漫"></a><br>
 <b><a href="https://github.com/anstapnever/blackout">Blackout 79 秒动漫</a></b><br>
-<sub><a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 117 · <a href="https://x.com/anstapnever/status/2119915123070644263">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 116 · <a href="https://x.com/anstapnever/status/2119915123070644263">▶ 视频</a></sub><br>
 <br>
 <sub><a href="https://x.com/anstapnever/status/2119915123070644263">📝 作者公开的提示词（免费）</a></sub>
 </td>
@@ -876,7 +875,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/JungleSilicon/status/2121782359901212987"><img src="assets/gifs/291.gif" width="100%" alt="像素风的高斯泼溅场景，用 Fable 5.2 做的"></a><br>
 <b><a href="https://x.com/JungleSilicon/status/2121782359901212987">像素风的高斯泼溅场景，用 Fable 5.2 做的</a></b><br>
-<sub><a href="https://x.com/JungleSilicon">@JungleSilicon</a> · ♥ 4.9k · <a href="https://x.com/JungleSilicon/status/2121782359901212987">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/JungleSilicon">@JungleSilicon</a> · ♥ 5.0k · <a href="https://x.com/JungleSilicon/status/2121782359901212987">▶ 视频</a></sub><br>
 
 </td>
 </tr>
@@ -906,7 +905,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/imjustnewatai/status/2126818230882763124"><img src="assets/gifs/452.gif" width="100%" alt="问 Fable 5.2「如果 P=NP 会意味着什么」，它直接做成了一支讲解视频"></a><br>
 <b><a href="https://x.com/imjustnewatai/status/2126818230882763124">问 Fable 5.2「如果 P=NP 会意味着什么」，它直接做成了一支讲解视频</a></b><br>
-<sub>🆕 · <a href="https://x.com/imjustnewatai">@imjustnewatai</a> · ♥ 4.3k · <a href="https://x.com/imjustnewatai/status/2126818230882763124">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/imjustnewatai">@imjustnewatai</a> · ♥ 4.3k · <a href="https://x.com/imjustnewatai/status/2126818230882763124">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -918,7 +917,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/shiromamono/status/2122473903100731694"><img src="assets/gifs/339.gif" width="100%" alt="只说一句「用上你现在全部的本事，做一段让人笑出来的视频」，它做出一段 64 秒的彩色小团子动画"></a><br>
 <b><a href="https://x.com/shiromamono/status/2122473903100731694">只说一句「用上你现在全部的本事，做一段让人笑出来的视频」，它做出一段 64 秒的彩色小团子动画</a></b><br>
-<sub><a href="https://x.com/shiromamono">@shiromamono</a> · ♥ 3.9k · <a href="https://x.com/shiromamono/status/2122473903100731694">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/shiromamono">@shiromamono</a> · ♥ 3.8k · <a href="https://x.com/shiromamono/status/2122473903100731694">▶ 视频</a></sub><br>
 
 </td>
 </tr>
@@ -967,7 +966,7 @@
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-demos.zh-CN.md">查看全部 165 个 →</a></b></p>
+<p align="center"><b><a href="all/video-demos.zh-CN.md">查看全部 169 个 →</a></b></p>
 
 ## 🤝 投稿
 
@@ -987,9 +986,9 @@
 
 ## 📰 更新
 
+- **2026-12-07**：新增 10 个可打开作品和 4 个视频演示。
 - **2026-12-04**：新增 4 个可打开作品和 1 个视频演示。
 - **2026-12-03**：新增 5 个可打开作品和 0 个视频演示。
 - **2026-12-02**：新增 4 个可打开作品和 3 个视频演示。
-- **2026-12-01**：新增 9 个可打开作品和 1 个视频演示。
 - **2026-11-10**：每个作品都加上了动图预览。
 - **2026-11-10**：首版，57 个可打开作品 + 61 个视频演示。
