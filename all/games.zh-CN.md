@@ -1,4 +1,4 @@
-# 🎮 游戏 · 全部 141 个
+# 🎮 游戏 · 全部 143 个
 
 [← 回到首页](../README.zh-CN.md) · [English](games.md) · **简体中文** · [繁體中文](games.zh-TW.md) · [日本語](games.ja.md) · [한국어](games.ko.md) · [Español](games.es.md) · [Português](games.pt-BR.md) · [Français](games.fr.md) · [Deutsch](games.de.md) · [Русский](games.ru.md)
 
@@ -121,7 +121,7 @@
 <td width="33%" valign="top">
 <a href="https://loktar00.github.io/lanternfall/"><img src="../assets/gifs/128.gif" width="100%" alt="LANTERNFALL"></a><br>
 <b><a href="https://loktar00.github.io/lanternfall/">LANTERNFALL</a></b><br>
-<sub><a href="https://x.com/loktar00">@loktar00</a> · ♥ 1.5k · <a href="https://x.com/loktar00/status/2120192761542615271">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/loktar00">@loktar00</a> · ♥ 1.4k · <a href="https://x.com/loktar00/status/2120192761542615271">▶ 视频</a></sub><br>
 <sub>整个游戏连动画、模型都由它生成，敌人死亡的特效很细</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/zh/prompts/?w=lanternfall&ref=gh"><b>✨ 获取提示词</b></a></sub>
 </td>
@@ -177,19 +177,19 @@
 <sub>按 OSM 实景数据建出的深圳全城：8.3 万栋楼、6.2 万条路，能在天上飞、落地开车、搜地点导航，晚上还能开全城灯光秀；Fable 5.2 加 Tripo 做了三天</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://thaxnay.com/ramayana/"><img src="../assets/gifs/389.gif" width="100%" alt="Ramayana: The Sacred Fires 罗摩衍那动作冒险"></a><br>
-<b><a href="https://thaxnay.com/ramayana/">Ramayana: The Sacred Fires 罗摩衍那动作冒险</a></b><br>
-<sub><a href="https://x.com/Thaxnay">@Thaxnay</a> · ♥ 982 · <a href="https://x.com/Thaxnay/status/2124574054296219939">▶ 视频</a></sub><br>
-<sub>扮演罗摩在开阔山谷里守护修行的仙人、找隐藏彩蛋的第三人称动作游戏，电脑和手机浏览器都能玩</sub>
+<a href="https://kevintngo.github.io/hollowcore/"><img src="../assets/gifs/467.gif" width="100%" alt="HOLLOWCORE 程序化关卡的动漫弹幕射击"></a><br>
+<b><a href="https://kevintngo.github.io/hollowcore/">HOLLOWCORE 程序化关卡的动漫弹幕射击</a></b><br>
+<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 1.0k · <a href="https://x.com/kevin_t_ngo/status/2129620714445844975">▶ 视频</a></sub><br>
+<sub>用 fal 和 Fable 5.2 做的动漫风弹幕射击，关卡程序化生成，每局都不一样，浏览器直接玩</sub><br>
+<sub><a href="https://github.com/kevintngo/hollowcore">源码</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://kevintngo.github.io/hollowcore/"><img src="../assets/gifs/467.gif" width="100%" alt="HOLLOWCORE 程序化关卡的动漫弹幕射击"></a><br>
-<b><a href="https://kevintngo.github.io/hollowcore/">HOLLOWCORE 程序化关卡的动漫弹幕射击</a></b><br>
-<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 904 · <a href="https://x.com/kevin_t_ngo/status/2129620714445844975">▶ 视频</a></sub><br>
-<sub>用 fal 和 Fable 5.2 做的动漫风弹幕射击，关卡程序化生成，每局都不一样，浏览器直接玩</sub><br>
-<sub><a href="https://github.com/kevintngo/hollowcore">源码</a></sub>
+<a href="https://thaxnay.com/ramayana/"><img src="../assets/gifs/389.gif" width="100%" alt="Ramayana: The Sacred Fires 罗摩衍那动作冒险"></a><br>
+<b><a href="https://thaxnay.com/ramayana/">Ramayana: The Sacred Fires 罗摩衍那动作冒险</a></b><br>
+<sub><a href="https://x.com/Thaxnay">@Thaxnay</a> · ♥ 981 · <a href="https://x.com/Thaxnay/status/2124574054296219939">▶ 视频</a></sub><br>
+<sub>扮演罗摩在开阔山谷里守护修行的仙人、找隐藏彩蛋的第三人称动作游戏，电脑和手机浏览器都能玩</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://noclipepe.pages.dev/chase"><img src="../assets/gifs/406.gif" width="100%" alt="Red Clay Chase 红土路上的警匪追车"></a><br>
@@ -209,7 +209,7 @@
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/MXxb36zKgN261ckbGhmNin"><img src="../assets/gifs/002.gif" width="100%" alt="Three Games 合集页（Saltline / 钟表匠之心 / Tidewright）"></a><br>
 <b><a href="https://claude.ai/artifact/MXxb36zKgN261ckbGhmNin">Three Games 合集页（Saltline / 钟表匠之心 / Tidewright）</a></b><br>
-<sub><a href="https://x.com/felixrieseberg">@felixrieseberg</a> · ♥ 801 · <a href="https://x.com/vineerpasam/status/2119955306096857145">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/felixrieseberg">@felixrieseberg</a> · ♥ 800 · <a href="https://x.com/vineerpasam/status/2119955306096857145">▶ 视频</a></sub><br>
 <sub>页面署名 Felix Rieseberg，写明三款都是 Fable 5.2 无人工反馈的初稿；被转发最多的链接（视频来自转发者 @vineerpasam）</sub><br>
 <sub><a href="https://claude.ai/artifact/6MjtQjf4ee1ZZjEpafaEpa">钟表匠之心</a> · <a href="https://claude.ai/artifact/JTgyEMn7sn1q2riWrMb7D4">Tidewright</a></sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/zh/prompts/?w=three-games-saltline-the-clockmaker-s-heart-tidewright&ref=gh"><b>✨ 获取提示词</b></a></sub>
@@ -231,16 +231,16 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://aphelion.pplx.app"><img src="../assets/gifs/439.gif" width="100%" alt="Aphelion Station 空间站竞技场射击"></a><br>
-<b><a href="https://aphelion.pplx.app">Aphelion Station 空间站竞技场射击</a></b><br>
-<sub><a href="https://x.com/AravSrinivas">@AravSrinivas</a> · ♥ 701 · <a href="https://x.com/AravSrinivas/status/2127435993674641499">▶ 视频</a></sub><br>
-<sub>受 Quake 3 启发的浏览器竞技场射击：在空间站里一路打到露天甲板，四种能量武器；等离子弹、轨道炮光束、火箭尾焰、闪电和弹痕都是实时着色器。Perplexity 多 Agent 模式做的，Fable 5.2 当总指挥、Gemini Neon 当子 Agent，总花费约 1240 美元</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://tesana.com/game/ebb"><img src="../assets/gifs/379.gif" width="100%" alt="EBB 变形水滴物理平台解谜"></a><br>
 <b><a href="https://tesana.com/game/ebb">EBB 变形水滴物理平台解谜</a></b><br>
 <sub><a href="https://x.com/Rubzem">@Rubzem</a> · ♥ 700 · <a href="https://x.com/Rubzem/status/2124142554371502140">▶ 视频</a></sub><br>
 <sub>扮演一团能融化、结冰、飘起来的水去解谜的物理平台游戏；全程序化生成，只有 190 KB，一小时做完</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://aphelion.pplx.app"><img src="../assets/gifs/439.gif" width="100%" alt="Aphelion Station 空间站竞技场射击"></a><br>
+<b><a href="https://aphelion.pplx.app">Aphelion Station 空间站竞技场射击</a></b><br>
+<sub><a href="https://x.com/AravSrinivas">@AravSrinivas</a> · ♥ 700 · <a href="https://x.com/AravSrinivas/status/2127435993674641499">▶ 视频</a></sub><br>
+<sub>受 Quake 3 启发的浏览器竞技场射击：在空间站里一路打到露天甲板，四种能量武器；等离子弹、轨道炮光束、火箭尾焰、闪电和弹痕都是实时着色器。Perplexity 多 Agent 模式做的，Fable 5.2 当总指挥、Gemini Neon 当子 Agent，总花费约 1240 美元</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://patch.gg/blendi/patchwork-quilt"><img src="../assets/gifs/190.gif" width="100%" alt="Patchwork Quilt 拼布定格风"></a><br>
@@ -267,7 +267,7 @@
 <td width="33%" valign="top">
 <a href="https://benchmarks.zzz.link/drifting-game/2026-11-30/"><img src="../assets/gifs/449.gif" width="100%" alt="Snowdrift 高速漂移赛车"></a><br>
 <b><a href="https://benchmarks.zzz.link/drifting-game/2026-11-30/">Snowdrift 高速漂移赛车</a></b><br>
-<sub><a href="https://x.com/ExponentLabs_">@ExponentLabs_</a> · ♥ 558 · <a href="https://x.com/ExponentLabs_/status/2127326828301894088">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/ExponentLabs_">@ExponentLabs_</a> · ♥ 559 · <a href="https://x.com/ExponentLabs_/status/2127326828301894088">▶ 视频</a></sub><br>
 <sub>雪地赛道上的高速赛车漂移游戏，电脑和手机浏览器都能玩；Claude Code + Fable 5.2 做的</sub>
 </td>
 </tr>
@@ -288,7 +288,7 @@
 <td width="33%" valign="top">
 <a href="https://tesana.com/game/getting-there"><img src="../assets/gifs/442.gif" width="100%" alt="Getting There 小孩和狗的回家路"></a><br>
 <b><a href="https://tesana.com/game/getting-there">Getting There 小孩和狗的回家路</a></b><br>
-<sub><a href="https://x.com/Rubzem">@Rubzem</a> · ♥ 481 · <a href="https://x.com/Rubzem/status/2127489547328233732">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/Rubzem">@Rubzem</a> · ♥ 483 · <a href="https://x.com/Rubzem/status/2127489547328233732">▶ 视频</a></sub><br>
 <sub>手绘绘本感的 2D 治愈小游戏，讲一个小孩和一条狗走很远的路回家；5 小时从零做出，新加 11 章：马丘比丘、泰姬陵、长城、金字塔、里约、蝴蝶森林、圣诞集市等，画面和声音全由 AI 生成</sub>
 </td>
 </tr>
@@ -317,7 +317,7 @@
 <td width="33%" valign="top">
 <a href="https://mariana.pplx.app"><img src="../assets/gifs/331.gif" width="100%" alt="HADAL 下潜马里亚纳海沟"></a><br>
 <b><a href="https://mariana.pplx.app">HADAL 下潜马里亚纳海沟</a></b><br>
-<sub><a href="https://x.com/AravSrinivas">@AravSrinivas</a> · ♥ 362 · <a href="https://x.com/AravSrinivas/status/2122713692324384793">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/AravSrinivas">@AravSrinivas</a> · ♥ 361 · <a href="https://x.com/AravSrinivas/status/2122713692324384793">▶ 视频</a></sub><br>
 <sub>从珊瑚礁出发，坐潜艇经过沉船和鲸落一路潜到挑战者深渊，沿途扫描 18 处发现；自己写的 WebGPU 渲染器，没有引擎和素材，整个游戏是一个 373 KB 的 HTML</sub>
 </td>
 <td width="33%" valign="top">
@@ -331,7 +331,7 @@
 <td width="33%" valign="top">
 <a href="https://valle-morta.vercel.app/"><img src="../assets/gifs/298.gif" width="100%" alt="Valle Morta 丧尸生存射击"></a><br>
 <b><a href="https://valle-morta.vercel.app/">Valle Morta 丧尸生存射击</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 325 · <a href="https://x.com/LexnLin/status/2121934071429468543">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 324 · <a href="https://x.com/LexnLin/status/2121934071429468543">▶ 视频</a></sub><br>
 <sub>两天做出的第一人称丧尸生存射击，战火中的阿尔卑斯山谷，没用任何现成 3D 素材，画面全是代码生成</sub><br>
 <sub><a href="https://github.com/Leonxlnx/valle-morta">源码</a></sub>
 </td>
@@ -435,7 +435,7 @@
 <td width="33%" valign="top">
 <a href="https://cozylisbon.vercel.app"><img src="../assets/gifs/200.gif" width="100%" alt="Cozy Lisbon 飞越里斯本"></a><br>
 <b><a href="https://cozylisbon.vercel.app">Cozy Lisbon 飞越里斯本</a></b><br>
-<sub><a href="https://x.com/goncalo_canhoto">@goncalo_canhoto</a> · ♥ 172 · <a href="https://x.com/goncalo_canhoto/status/2119932946346094690">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/goncalo_canhoto">@goncalo_canhoto</a> · ♥ 173 · <a href="https://x.com/goncalo_canhoto/status/2119932946346094690">▶ 视频</a></sub><br>
 <sub>一条提示词做的小飞机游戏，在里斯本上空慢慢飞</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/zh/prompts/?w=cozy-lisbon&ref=gh"><b>✨ 获取提示词</b></a></sub>
 </td>
@@ -509,7 +509,7 @@
 <td width="33%" valign="top">
 <a href="https://starknightt.github.io/firefly-jar"><img src="../assets/gifs/414.gif" width="100%" alt="Firefly Jar 天黑前捉萤火虫"></a><br>
 <b><a href="https://starknightt.github.io/firefly-jar">Firefly Jar 天黑前捉萤火虫</a></b><br>
-<sub><a href="https://x.com/prasenx">@prasenx</a> · ♥ 127 · <a href="https://x.com/prasenx/status/2125980702336549056">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/prasenx">@prasenx</a> · ♥ 126 · <a href="https://x.com/prasenx/status/2125980702336549056">▶ 视频</a></sub><br>
 <sub>八岁那年的夏夜：在草地上散步，天黑前把二十只萤火虫捉进玻璃罐，再把它们放走；浏览器里直接玩</sub><br>
 <sub><a href="https://github.com/StarKnightt/firefly-jar">源码</a></sub>
 </td>
@@ -640,7 +640,7 @@
 <td width="33%" valign="top">
 <a href="https://samg-coder.github.io/solstice-racing/"><img src="../assets/gifs/257.gif" width="100%" alt="Kestrel Head 赛车（Solstice 引擎）"></a><br>
 <b><a href="https://samg-coder.github.io/solstice-racing/">Kestrel Head 赛车（Solstice 引擎）</a></b><br>
-<sub><a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 57 · <a href="https://x.com/SamGCoder/status/2120044542087070066">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 56 · <a href="https://x.com/SamGCoder/status/2120044542087070066">▶ 视频</a></sub><br>
 <sub>用作者自己的 Rust + WebGPU 引擎；在 Blender 里建了保时捷 992 GT3 R 和 3 公里海岛赛道，支持手柄</sub><br>
 <sub><a href="https://github.com/SamG-Coder/solstice-racing">源码</a></sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/zh/prompts/?w=kestrel-head-solstice-racing&ref=gh"><b>✨ 获取提示词</b></a></sub>
@@ -703,7 +703,7 @@
 <td width="33%" valign="top">
 <a href="https://zhiying-60r.pages.dev"><img src="../assets/gifs/454.gif" width="100%" alt="Zhiying · Red Dragon 纸影·赤龙 皮影风动作游戏"></a><br>
 <b><a href="https://zhiying-60r.pages.dev">Zhiying · Red Dragon 纸影·赤龙 皮影风动作游戏</a></b><br>
-<sub><a href="https://x.com/gkxspace">@gkxspace</a> · ♥ 47 · <a href="https://x.com/gkxspace/status/2128090197900611635">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/gkxspace">@gkxspace</a> · ♥ 46 · <a href="https://x.com/gkxspace/status/2128090197900611635">▶ 视频</a></sub><br>
 <sub>东方剪纸皮影画风的 3D 动作游戏：水墨漆面实时倒影、冲击波涟漪、皮影幕布投影，能弹反弓箭、重斩破盾；Fable 5.2 编排、Opus 5.5 执行，模型用 Tripo 生成，浏览器里能玩</sub>
 </td>
 <td width="33%" valign="top">
@@ -848,6 +848,12 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://www.spawn.co/@babushkaenjoyer/babushka"><img src="../assets/gifs/485.gif" width="100%" alt="Babushka 冰封城市里的 MMO 射击游戏"></a><br>
+<b><a href="https://www.spawn.co/@babushkaenjoyer/babushka">Babushka 冰封城市里的 MMO 射击游戏</a></b><br>
+<sub>🆕 · <a href="https://x.com/BabushkaEnjoyer">@BabushkaEnjoyer</a> · ♥ 21 · <a href="https://x.com/BabushkaEnjoyer/status/2129846068888179027">原帖</a></sub><br>
+<sub>作者为这个世界写过几部小说，现在用 Claude Fable 5.2 在 Spawn 上把它做成 MMO 射击游戏：坐地铁、偷自行车、接任务，黑狼来了就跑</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://qiaomu.t5t6.com/irondusk-yard-7/"><img src="../assets/gifs/187.gif" width="100%" alt="IRONDUSK — Yard 7 射击关卡"></a><br>
 <b><a href="https://qiaomu.t5t6.com/irondusk-yard-7/">IRONDUSK — Yard 7 射击关卡</a></b><br>
 <sub><a href="https://x.com/vista8">@vista8</a> · ♥ 20 · <a href="https://x.com/vista8/status/2120383046239285264">原帖</a></sub><br>
@@ -862,6 +868,8 @@
 <sub>类似 Overcooked 的多人做饭游戏，做蛋挞和 francesinha，1–4 人，手机也能玩</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/zh/prompts/?w=cozy-bakery&ref=gh"><b>✨ 获取提示词</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://www.nightclub-driftspeed.xyz/"><img src="../assets/gifs/251.gif" width="100%" alt="NightClub: Drift & Speed 夜店漂移"></a><br>
 <b><a href="https://www.nightclub-driftspeed.xyz/">NightClub: Drift & Speed 夜店漂移</a></b><br>
@@ -869,8 +877,6 @@
 <sub>浏览器里的漂移赛车，带全球排行榜，72 小时从空文件夹做出来</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/zh/prompts/?w=nightclub-drift-speed&ref=gh"><b>✨ 获取提示词</b></a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://noclipepe.pages.dev/pattinson-verse/"><img src="../assets/gifs/382.gif" width="100%" alt="Pattinson-Verse 罗伯特·帕丁森全角色闯关"></a><br>
 <b><a href="https://noclipepe.pages.dev/pattinson-verse/">Pattinson-Verse 罗伯特·帕丁森全角色闯关</a></b><br>
@@ -883,14 +889,14 @@
 <sub><a href="https://x.com/crtvTeknologist">@crtvTeknologist</a> · ♥ 16 · <a href="https://x.com/crtvTeknologist/status/2121319366830809285">▶ 视频</a></sub><br>
 <sub>2v2 宝可梦 × 躲避球，带 NBA Jam 味道；有道馆天梯、属性克制和携带道具</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://demos.trev.in/games/paperwing"><img src="../assets/gifs/432.gif" width="100%" alt="Paperwing 纸飞机飞行游戏"></a><br>
 <b><a href="https://demos.trev.in/games/paperwing">Paperwing 纸飞机飞行游戏</a></b><br>
 <sub><a href="https://x.com/trevin">@trevin</a> · ♥ 15 · <a href="https://x.com/trevin/status/2126817332450427105">▶ 视频</a></sub><br>
 <sub>纸艺风格的纸飞机飞行街机游戏，three.js 加 Papercraft Skill，用 Neon 和 Fable 5.2 一步步迭代；可以添加到主屏幕离线玩</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://tetriss22.github.io/dead-summer/"><img src="../assets/gifs/433.gif" width="100%" alt="DEAD SUMMER 开放世界丧尸游戏"></a><br>
 <b><a href="https://tetriss22.github.io/dead-summer/">DEAD SUMMER 开放世界丧尸游戏</a></b><br>
@@ -905,6 +911,8 @@
 <sub>一部小小的像素风动漫视觉小说，照着 Pinterest 找的参考图，15 分钟用 Fable 5.2 从零写代码做出来，浏览器里能玩</sub><br>
 <sub><a href="https://github.com/cryptowluha/summer-rewritten">源码</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://maple-run-fable.vercel.app"><img src="../assets/gifs/395.gif" width="100%" alt="Maple Run 枫叶跑酷"></a><br>
 <b><a href="https://maple-run-fable.vercel.app">Maple Run 枫叶跑酷</a></b><br>
@@ -912,8 +920,6 @@
 <sub>地铁跑酷式的跑酷游戏，用 Fable 5.2 重做并开源；上传任意角色图片就能用它来跑，角色是 Viggle PINOC 从单张图生成的带骨骼高斯泼溅</sub><br>
 <sub><a href="https://github.com/nanha0130/maple-run-fable">源码</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://fighting-game-ignition.saito-931.workers.dev"><img src="../assets/gifs/234.gif" width="100%" alt="IGNITION 零界 格斗游戏"></a><br>
 <b><a href="https://fighting-game-ignition.saito-931.workers.dev">IGNITION 零界 格斗游戏</a></b><br>
@@ -927,6 +933,8 @@
 <sub><a href="https://x.com/davidpwalter">@davidpwalter</a> · ♥ 13 · <a href="https://x.com/davidpwalter/status/2127466185021411421">▶ 视频</a></sub><br>
 <sub>Godot 游戏塞进一个 HTML 文件：WebGPU 渲染、WebGL 兜底，约 10MB 下载，gdscript 直接写在页面里；约 1300 行的 HTML 由 Fable 5.2 写成</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://silicon-seduction.vercel.app/"><img src="../assets/gifs/019.gif" width="100%" alt="Silicon Seduction"></a><br>
 <b><a href="https://silicon-seduction.vercel.app/">Silicon Seduction</a></b><br>
@@ -934,8 +942,6 @@
 <sub>逃出去别被诱惑</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/zh/prompts/?w=silicon-seduction&ref=gh"><b>✨ 获取提示词</b></a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://www.aigameshare.com/games/island-god-game?play=1&mode=fullscreen"><img src="../assets/gifs/232.gif" width="100%" alt="Handful 岛屿之神"></a><br>
 <b><a href="https://www.aigameshare.com/games/island-god-game?play=1&mode=fullscreen">Handful 岛屿之神</a></b><br>
@@ -950,14 +956,14 @@
 <sub>作者把十月做的 three.js 潜水游戏交给 Fable 5.2 改了一天，画面大升级</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/zh/prompts/?w=reef-dive&ref=gh"><b>✨ 获取提示词</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://aashishgtbit.github.io/PaletteRider/"><img src="../assets/gifs/275.gif" width="100%" alt="PaletteRider 骑车进名画"></a><br>
 <b><a href="https://aashishgtbit.github.io/PaletteRider/">PaletteRider 骑车进名画</a></b><br>
 <sub><a href="https://x.com/Aashish_Tiwari_">@Aashish_Tiwari_</a> · ♥ 10 · <a href="https://x.com/Aashish_Tiwari_/status/2120963463610880150">▶ 视频</a></sub><br>
 <sub>骑自行车穿过名画里的城市：克利《城堡与太阳》、梵高《夜晚露天咖啡座》，音乐也是它做的</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://napolehim.com"><img src="../assets/gifs/360.gif" width="100%" alt="Napoleon x Locke 骑飞马走完拿破仑的一生"></a><br>
 <b><a href="https://napolehim.com">Napoleon x Locke 骑飞马走完拿破仑的一生</a></b><br>
@@ -970,14 +976,20 @@
 <sub><a href="https://x.com/MartinaBuilds">@MartinaBuilds</a> · ♥ 9 · <a href="https://x.com/MartinaBuilds/status/2123424275462053893">▶ 视频</a></sub><br>
 <sub>用悬疑对话小说学英语的互动游戏：不认识的词双击就查，句子能翻译，读完做阅读理解闯关</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://playgeopin.netlify.app/"><img src="../assets/gifs/474.gif" width="100%" alt="GeoPin 每日地理钉图小游戏"></a><br>
 <b><a href="https://playgeopin.netlify.app/">GeoPin 每日地理钉图小游戏</a></b><br>
-<sub>🆕 · <a href="https://x.com/devteamdrew">@devteamdrew</a> · ♥ 8 · <a href="https://x.com/devteamdrew/status/2128545012103418067">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/devteamdrew">@devteamdrew</a> · ♥ 9 · <a href="https://x.com/devteamdrew/status/2128545012103418067">▶ 视频</a></sub><br>
 <sub>每天 10 个城市和国家，在地图上钉出位置，满分 1 万；用 Fable 5.2 做、部署在 Netlify</sub>
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a href="https://snowrealm.yivano.com"><img src="../assets/gifs/486.gif" width="100%" alt="雪境 Snow Realm 3D 圣诞小镇"></a><br>
+<b><a href="https://snowrealm.yivano.com">雪境 Snow Realm 3D 圣诞小镇</a></b><br>
+<sub>🆕 · <a href="https://x.com/yanchuanlab">@yanchuanlab</a> · ♥ 8 · <a href="https://x.com/yanchuanlab/status/2129932310640574687">▶ 视频</a></sub><br>
+<sub>坐麋鹿雪橇飞过极光下的雪谷和冰灯园，看烟花秀，再写一句话放成烟花发给朋友；用 Fable 5.2 和 Gemini Neon 做了 12 天</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://www.aigameshare.com/games/great-wave-off-kanagawa?play=1&mode=fullscreen"><img src="../assets/gifs/235.gif" width="100%" alt="Great Wave 神奈川冲浪"></a><br>
 <b><a href="https://www.aigameshare.com/games/great-wave-off-kanagawa?play=1&mode=fullscreen">Great Wave 神奈川冲浪</a></b><br>
@@ -985,6 +997,8 @@
 <sub>走进北斋《神奈川冲浪里》，划船躲过风神雷神，去富士山</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/zh/prompts/?w=great-wave&ref=gh"><b>✨ 获取提示词</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://bistroschool.app/"><img src="../assets/gifs/375.gif" width="100%" alt="Bistro School 经营法式小馆"></a><br>
 <b><a href="https://bistroschool.app/">Bistro School 经营法式小馆</a></b><br>
@@ -997,8 +1011,6 @@
 <sub><a href="https://x.com/Raynos">@Raynos</a> · ♥ 7 · <a href="https://x.com/Raynos/status/2126017168613466409">▶ 视频</a></sub><br>
 <sub>Fable 5.2 一次成型的全新 MMO，约 18 小时、70 个子 Agent、约 60 小时 Fable 加 40 小时 Opus 的 Agent 工时做出来；浏览器里直接玩</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/DLnFodkTwvawCNwurDmSZK?sk=5N6PtC07f1niB7h3I6clZQ"><img src="../assets/gifs/016.gif" width="100%" alt="Roost 3D 越野摩托"></a><br>
 <b><a href="https://claude.ai/artifact/DLnFodkTwvawCNwurDmSZK?sk=5N6PtC07f1niB7h3I6clZQ">Roost 3D 越野摩托</a></b><br>
@@ -1006,6 +1018,8 @@
 <sub>5 条提示词 15 分钟；3 条赛道、AI 对手、氮气</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/zh/prompts/?w=roost&ref=gh"><b>✨ 获取提示词</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://jello.sixfingerpunch.com/"><img src="../assets/gifs/345.gif" width="100%" alt="Hello Jello 可以拖着玩的果冻"></a><br>
 <b><a href="https://jello.sixfingerpunch.com/">Hello Jello 可以拖着玩的果冻</a></b><br>
@@ -1019,8 +1033,6 @@
 <sub>一条提示词，1 小时 18 分、约 $30；三档难度、实时仪表，无线电里有任务控制中心，声音全是代码生成</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/zh/prompts/?w=go-for-launch&ref=gh"><b>✨ 获取提示词</b></a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/1QGGhB68jMCjjjeeKtKNUo"><img src="../assets/gifs/021.gif" width="100%" alt="格斗游戏（ElevenLabs 配音）"></a><br>
 <b><a href="https://claude.ai/artifact/1QGGhB68jMCjjjeeKtKNUo">格斗游戏（ElevenLabs 配音）</a></b><br>
@@ -1028,6 +1040,8 @@
 <sub>Fable 5.2 + ElevenLabs MCP，桌面键盘玩</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/zh/prompts/?w=four-character-fighting-game&ref=gh"><b>✨ 获取提示词</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://infall-game.vercel.app"><img src="../assets/gifs/268.gif" width="100%" alt="INFALL 你就是黑洞"></a><br>
 <b><a href="https://infall-game.vercel.app">INFALL 你就是黑洞</a></b><br>

@@ -1,4 +1,4 @@
-# 🎮 게임 · 전체 141개
+# 🎮 게임 · 전체 143개
 
 [← 메인 목록으로](../README.ko.md) · [English](games.md) · [简体中文](games.zh-CN.md) · [繁體中文](games.zh-TW.md) · [日本語](games.ja.md) · **한국어** · [Español](games.es.md) · [Português](games.pt-BR.md) · [Français](games.fr.md) · [Deutsch](games.de.md) · [Русский](games.ru.md)
 
@@ -121,7 +121,7 @@
 <td width="33%" valign="top">
 <a href="https://loktar00.github.io/lanternfall/"><img src="../assets/gifs/128.gif" width="100%" alt="LANTERNFALL"></a><br>
 <b><a href="https://loktar00.github.io/lanternfall/">LANTERNFALL</a></b><br>
-<sub><a href="https://x.com/loktar00">@loktar00</a> · ♥ 1.5k · <a href="https://x.com/loktar00/status/2120192761542615271">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/loktar00">@loktar00</a> · ♥ 1.4k · <a href="https://x.com/loktar00/status/2120192761542615271">▶ 영상</a></sub><br>
 <sub>애니메이션, 모델 등 게임 전체를 Fable이 생성. 적이 죽을 때의 이펙트를 확인해 보세요.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ko/prompts/?w=lanternfall&ref=gh"><b>✨ 프롬프트 받기</b></a></sub>
 </td>
@@ -177,19 +177,19 @@
 <sub>OpenStreetMap 데이터로 만든 선전 도시 전체. 건물 83,182채, 도로 62,088개. 하늘을 날고, 착지해서 차를 몰고, 원하는 장소를 검색하고, 밤에는 도시 전체 라이트 쇼도 켤 수 있습니다. Fable 5.2와 Tripo로 3일 만에 제작.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://thaxnay.com/ramayana/"><img src="../assets/gifs/389.gif" width="100%" alt="Ramayana: The Sacred Fires"></a><br>
-<b><a href="https://thaxnay.com/ramayana/">Ramayana: The Sacred Fires</a></b><br>
-<sub><a href="https://x.com/Thaxnay">@Thaxnay</a> · ♥ 982 · <a href="https://x.com/Thaxnay/status/2124574054296219939">▶ 영상</a></sub><br>
-<sub>라마가 되어 탁 트인 계곡을 누비며 현자들을 지키고 숨겨진 비밀을 찾는 3인칭 액션 어드벤처. PC와 모바일 브라우저에서 바로 플레이할 수 있습니다.</sub>
+<a href="https://kevintngo.github.io/hollowcore/"><img src="../assets/gifs/467.gif" width="100%" alt="HOLLOWCORE — 애니풍 탄막 슈팅"></a><br>
+<b><a href="https://kevintngo.github.io/hollowcore/">HOLLOWCORE — 애니풍 탄막 슈팅</a></b><br>
+<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 1.0k · <a href="https://x.com/kevin_t_ngo/status/2129620714445844975">▶ 영상</a></sub><br>
+<sub>fal과 Fable 5.2로 만든 애니풍 탄막 슈팅. 스테이지가 절차적으로 생성돼 매번 다르고, 브라우저에서 바로 플레이할 수 있어요.</sub><br>
+<sub><a href="https://github.com/kevintngo/hollowcore">소스 코드</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://kevintngo.github.io/hollowcore/"><img src="../assets/gifs/467.gif" width="100%" alt="HOLLOWCORE — 애니풍 탄막 슈팅"></a><br>
-<b><a href="https://kevintngo.github.io/hollowcore/">HOLLOWCORE — 애니풍 탄막 슈팅</a></b><br>
-<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 904 · <a href="https://x.com/kevin_t_ngo/status/2129620714445844975">▶ 영상</a></sub><br>
-<sub>fal과 Fable 5.2로 만든 애니풍 탄막 슈팅. 스테이지가 절차적으로 생성돼 매번 다르고, 브라우저에서 바로 플레이할 수 있어요.</sub><br>
-<sub><a href="https://github.com/kevintngo/hollowcore">소스 코드</a></sub>
+<a href="https://thaxnay.com/ramayana/"><img src="../assets/gifs/389.gif" width="100%" alt="Ramayana: The Sacred Fires"></a><br>
+<b><a href="https://thaxnay.com/ramayana/">Ramayana: The Sacred Fires</a></b><br>
+<sub><a href="https://x.com/Thaxnay">@Thaxnay</a> · ♥ 981 · <a href="https://x.com/Thaxnay/status/2124574054296219939">▶ 영상</a></sub><br>
+<sub>라마가 되어 탁 트인 계곡을 누비며 현자들을 지키고 숨겨진 비밀을 찾는 3인칭 액션 어드벤처. PC와 모바일 브라우저에서 바로 플레이할 수 있습니다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://noclipepe.pages.dev/chase"><img src="../assets/gifs/406.gif" width="100%" alt="Red Clay Chase — 붉은 흙길 위의 경찰 추격전"></a><br>
@@ -209,7 +209,7 @@
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/MXxb36zKgN261ckbGhmNin"><img src="../assets/gifs/002.gif" width="100%" alt="Three Games (Saltline · The Clockmaker's Heart · Tidewright)"></a><br>
 <b><a href="https://claude.ai/artifact/MXxb36zKgN261ckbGhmNin">Three Games (Saltline · The Clockmaker's Heart · Tidewright)</a></b><br>
-<sub><a href="https://x.com/felixrieseberg">@felixrieseberg</a> · ♥ 801 · <a href="https://x.com/vineerpasam/status/2119955306096857145">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/felixrieseberg">@felixrieseberg</a> · ♥ 800 · <a href="https://x.com/vineerpasam/status/2119955306096857145">▶ 영상</a></sub><br>
 <sub>Felix Rieseberg 서명: "모든 게임은 Claude Fable 5.2로 만들었습니다. 초안 그대로, 사람의 피드백 없음." 출시 당일 가장 많이 공유된 링크.</sub><br>
 <sub><a href="https://claude.ai/artifact/6MjtQjf4ee1ZZjEpafaEpa">The Clockmaker's Heart</a> · <a href="https://claude.ai/artifact/JTgyEMn7sn1q2riWrMb7D4">Tidewright</a></sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ko/prompts/?w=three-games-saltline-the-clockmaker-s-heart-tidewright&ref=gh"><b>✨ 프롬프트 받기</b></a></sub>
@@ -231,16 +231,16 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://aphelion.pplx.app"><img src="../assets/gifs/439.gif" width="100%" alt="Aphelion Station — Quake 3에서 영감을 받은 아레나 슈터"></a><br>
-<b><a href="https://aphelion.pplx.app">Aphelion Station — Quake 3에서 영감을 받은 아레나 슈터</a></b><br>
-<sub><a href="https://x.com/AravSrinivas">@AravSrinivas</a> · ♥ 701 · <a href="https://x.com/AravSrinivas/status/2127435993674641499">▶ 영상</a></sub><br>
-<sub>브라우저 아레나 슈터. 우주 정거장 안에서 무장 경비병과 싸우며 탁 트인 갑판까지 나아간다. 에너지 무기는 네 가지. 플라즈마 탄, 레일 빔, 로켓 궤적, 아크 번개, 빛나는 그을음 자국까지 모두 실시간 셰이더다. Perplexity의 멀티 에이전트 모드에서 Fable 5.2가 오케스트레이터, Gemini Neon이 서브에이전트를 맡아 제작했고 비용은 약 $1240.</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://tesana.com/game/ebb"><img src="../assets/gifs/379.gif" width="100%" alt="EBB — 모습을 바꾸는 물 플랫포머"></a><br>
 <b><a href="https://tesana.com/game/ebb">EBB — 모습을 바꾸는 물 플랫포머</a></b><br>
 <sub><a href="https://x.com/Rubzem">@Rubzem</a> · ♥ 700 · <a href="https://x.com/Rubzem/status/2124142554371502140">▶ 영상</a></sub><br>
 <sub>녹고, 얼고, 떠오르는 물이 되어 퍼즐을 푸는 물리 플랫포머. 전부 절차적으로 생성되며 190 KB, 한 시간 만에 완성.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://aphelion.pplx.app"><img src="../assets/gifs/439.gif" width="100%" alt="Aphelion Station — Quake 3에서 영감을 받은 아레나 슈터"></a><br>
+<b><a href="https://aphelion.pplx.app">Aphelion Station — Quake 3에서 영감을 받은 아레나 슈터</a></b><br>
+<sub><a href="https://x.com/AravSrinivas">@AravSrinivas</a> · ♥ 700 · <a href="https://x.com/AravSrinivas/status/2127435993674641499">▶ 영상</a></sub><br>
+<sub>브라우저 아레나 슈터. 우주 정거장 안에서 무장 경비병과 싸우며 탁 트인 갑판까지 나아간다. 에너지 무기는 네 가지. 플라즈마 탄, 레일 빔, 로켓 궤적, 아크 번개, 빛나는 그을음 자국까지 모두 실시간 셰이더다. Perplexity의 멀티 에이전트 모드에서 Fable 5.2가 오케스트레이터, Gemini Neon이 서브에이전트를 맡아 제작했고 비용은 약 $1240.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://patch.gg/blendi/patchwork-quilt"><img src="../assets/gifs/190.gif" width="100%" alt="Patchwork Quilt"></a><br>
@@ -267,7 +267,7 @@
 <td width="33%" valign="top">
 <a href="https://benchmarks.zzz.link/drifting-game/2026-11-30/"><img src="../assets/gifs/449.gif" width="100%" alt="Snowdrift — 고속 드리프트 레이싱 게임"></a><br>
 <b><a href="https://benchmarks.zzz.link/drifting-game/2026-11-30/">Snowdrift — 고속 드리프트 레이싱 게임</a></b><br>
-<sub><a href="https://x.com/ExponentLabs_">@ExponentLabs_</a> · ♥ 558 · <a href="https://x.com/ExponentLabs_/status/2127326828301894088">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/ExponentLabs_">@ExponentLabs_</a> · ♥ 559 · <a href="https://x.com/ExponentLabs_/status/2127326828301894088">▶ 영상</a></sub><br>
 <sub>눈 덮인 트랙을 고속으로 달리며 드리프트하는 레이싱 게임으로, PC와 모바일 브라우저에서 모두 플레이할 수 있습니다. Claude Code와 Fable 5.2로 만들었습니다.</sub>
 </td>
 </tr>
@@ -288,7 +288,7 @@
 <td width="33%" valign="top">
 <a href="https://tesana.com/game/getting-there"><img src="../assets/gifs/442.gif" width="100%" alt="Getting There — 아이와 개, 그리고 먼 귀갓길을 그린 그림책 게임"></a><br>
 <b><a href="https://tesana.com/game/getting-there">Getting There — 아이와 개, 그리고 먼 귀갓길을 그린 그림책 게임</a></b><br>
-<sub><a href="https://x.com/Rubzem">@Rubzem</a> · ♥ 481 · <a href="https://x.com/Rubzem/status/2127489547328233732">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/Rubzem">@Rubzem</a> · ♥ 483 · <a href="https://x.com/Rubzem/status/2127489547328233732">▶ 영상</a></sub><br>
 <sub>손으로 그린 듯한 느낌의 잔잔한 2D 게임. 처음부터 5시간 만에 만들었다. 새로 추가된 11개 챕터에는 마추픽추, 타지마할, 만리장성, 피라미드, 리우, 나비 숲, 크리스마스 마켓 등이 있다. 보이고 들리는 모든 것이 AI로 만들어졌다.</sub>
 </td>
 </tr>
@@ -317,7 +317,7 @@
 <td width="33%" valign="top">
 <a href="https://mariana.pplx.app"><img src="../assets/gifs/331.gif" width="100%" alt="HADAL: 마리아나 해구로의 잠수"></a><br>
 <b><a href="https://mariana.pplx.app">HADAL: 마리아나 해구로의 잠수</a></b><br>
-<sub><a href="https://x.com/AravSrinivas">@AravSrinivas</a> · ♥ 362 · <a href="https://x.com/AravSrinivas/status/2122713692324384793">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/AravSrinivas">@AravSrinivas</a> · ♥ 361 · <a href="https://x.com/AravSrinivas/status/2122713692324384793">▶ 영상</a></sub><br>
 <sub>햇살 비치는 산호초에서 출발해 잠수함을 타고 난파선과 고래 사체를 지나 챌린저 해연까지 내려가며 18가지 발견을 스캔한다. 직접 짠 WebGPU 렌더러로, 엔진도 에셋도 없이 373 KB HTML 파일 하나에 담겼다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -331,7 +331,7 @@
 <td width="33%" valign="top">
 <a href="https://valle-morta.vercel.app/"><img src="../assets/gifs/298.gif" width="100%" alt="Valle Morta"></a><br>
 <b><a href="https://valle-morta.vercel.app/">Valle Morta</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 325 · <a href="https://x.com/LexnLin/status/2121934071429468543">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 324 · <a href="https://x.com/LexnLin/status/2121934071429468543">▶ 영상</a></sub><br>
 <sub>이틀 만에 만든 1인칭 좀비 생존 슈터. 전쟁으로 폐허가 된 알프스 계곡이 무대다. 기성 3D 에셋 없이 모든 그래픽을 코드로 생성했다.</sub><br>
 <sub><a href="https://github.com/Leonxlnx/valle-morta">소스 코드</a></sub>
 </td>
@@ -435,7 +435,7 @@
 <td width="33%" valign="top">
 <a href="https://cozylisbon.vercel.app"><img src="../assets/gifs/200.gif" width="100%" alt="Cozy Lisbon"></a><br>
 <b><a href="https://cozylisbon.vercel.app">Cozy Lisbon</a></b><br>
-<sub><a href="https://x.com/goncalo_canhoto">@goncalo_canhoto</a> · ♥ 172 · <a href="https://x.com/goncalo_canhoto/status/2119932946346094690">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/goncalo_canhoto">@goncalo_canhoto</a> · ♥ 173 · <a href="https://x.com/goncalo_canhoto/status/2119932946346094690">▶ 영상</a></sub><br>
 <sub>리스본 위를 나는 작은 비행기를 다룬 프롬프트 하나짜리 포근한 게임.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ko/prompts/?w=cozy-lisbon&ref=gh"><b>✨ 프롬프트 받기</b></a></sub>
 </td>
@@ -509,7 +509,7 @@
 <td width="33%" valign="top">
 <a href="https://starknightt.github.io/firefly-jar"><img src="../assets/gifs/414.gif" width="100%" alt="Firefly Jar — 밤이 오기 전에 반딧불이 잡기"></a><br>
 <b><a href="https://starknightt.github.io/firefly-jar">Firefly Jar — 밤이 오기 전에 반딧불이 잡기</a></b><br>
-<sub><a href="https://x.com/prasenx">@prasenx</a> · ♥ 127 · <a href="https://x.com/prasenx/status/2125980702336549056">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/prasenx">@prasenx</a> · ♥ 126 · <a href="https://x.com/prasenx/status/2125980702336549056">▶ 영상</a></sub><br>
 <sub>여덟 살 때의 어느 여름 저녁. 풀밭을 거닐며 어두워지기 전에 반딧불이 스무 마리를 유리병에 담았다가 다시 놓아준다. 브라우저에서 바로 플레이.</sub><br>
 <sub><a href="https://github.com/StarKnightt/firefly-jar">소스 코드</a></sub>
 </td>
@@ -640,7 +640,7 @@
 <td width="33%" valign="top">
 <a href="https://samg-coder.github.io/solstice-racing/"><img src="../assets/gifs/257.gif" width="100%" alt="Kestrel Head — Solstice racing"></a><br>
 <b><a href="https://samg-coder.github.io/solstice-racing/">Kestrel Head — Solstice racing</a></b><br>
-<sub><a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 57 · <a href="https://x.com/SamGCoder/status/2120044542087070066">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 56 · <a href="https://x.com/SamGCoder/status/2120044542087070066">▶ 영상</a></sub><br>
 <sub>작성자의 자체 Rust + WebGPU 엔진 기반: Blender로 모델링한 Porsche 992 GT3 R과 3 km 섬 서킷. 컨트롤러 지원.</sub><br>
 <sub><a href="https://github.com/SamG-Coder/solstice-racing">소스 코드</a></sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ko/prompts/?w=kestrel-head-solstice-racing&ref=gh"><b>✨ 프롬프트 받기</b></a></sub>
@@ -703,7 +703,7 @@
 <td width="33%" valign="top">
 <a href="https://zhiying-60r.pages.dev"><img src="../assets/gifs/454.gif" width="100%" alt="Zhiying · Red Dragon — 그림자극 스타일 액션 게임"></a><br>
 <b><a href="https://zhiying-60r.pages.dev">Zhiying · Red Dragon — 그림자극 스타일 액션 게임</a></b><br>
-<sub><a href="https://x.com/gkxspace">@gkxspace</a> · ♥ 47 · <a href="https://x.com/gkxspace/status/2128090197900611635">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/gkxspace">@gkxspace</a> · ♥ 46 · <a href="https://x.com/gkxspace/status/2128090197900611635">▶ 영상</a></sub><br>
 <sub>중국 전지·그림자극 스타일의 3D 액션 게임으로, 수묵 칠기 반사, 충격파 물결, 화살 패링, 방패를 깨는 강베기가 있습니다. Fable 5.2가 총괄하고 Opus 5.5가 실행했으며 모델은 Tripo로 만들었습니다. 브라우저에서 플레이할 수 있습니다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -848,6 +848,12 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://www.spawn.co/@babushkaenjoyer/babushka"><img src="../assets/gifs/485.gif" width="100%" alt="Babushka — 얼어붙은 도시의 MMO 슈터"></a><br>
+<b><a href="https://www.spawn.co/@babushkaenjoyer/babushka">Babushka — 얼어붙은 도시의 MMO 슈터</a></b><br>
+<sub>🆕 · <a href="https://x.com/BabushkaEnjoyer">@BabushkaEnjoyer</a> · ♥ 21 · <a href="https://x.com/BabushkaEnjoyer/status/2129846068888179027">게시물</a></sub><br>
+<sub>작가는 이 세계를 배경으로 장편 소설을 여러 편 썼고, 지금은 Claude Fable 5.2로 Spawn에서 게임으로 만들고 있다. 지하철을 타고, 자전거를 훔치고, 퀘스트를 받고, Black Wolves가 오면 도망쳐라.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://qiaomu.t5t6.com/irondusk-yard-7/"><img src="../assets/gifs/187.gif" width="100%" alt="IRONDUSK — Yard 7"></a><br>
 <b><a href="https://qiaomu.t5t6.com/irondusk-yard-7/">IRONDUSK — Yard 7</a></b><br>
 <sub><a href="https://x.com/vista8">@vista8</a> · ♥ 20 · <a href="https://x.com/vista8/status/2120383046239285264">게시물</a></sub><br>
@@ -862,6 +868,8 @@
 <sub>포르투갈을 배경으로 한 오버쿡드 스타일 협동 요리 게임, 1~4명, 모바일에서도 작동.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ko/prompts/?w=cozy-bakery&ref=gh"><b>✨ 프롬프트 받기</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://www.nightclub-driftspeed.xyz/"><img src="../assets/gifs/251.gif" width="100%" alt="NightClub: Drift & Speed"></a><br>
 <b><a href="https://www.nightclub-driftspeed.xyz/">NightClub: Drift & Speed</a></b><br>
@@ -869,8 +877,6 @@
 <sub>전 세계 리더보드가 있는 브라우저 드리프트 레이싱 게임, 빈 폴더에서 72시간 만에 제작.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ko/prompts/?w=nightclub-drift-speed&ref=gh"><b>✨ 프롬프트 받기</b></a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://noclipepe.pages.dev/pattinson-verse/"><img src="../assets/gifs/382.gif" width="100%" alt="Pattinson-Verse"></a><br>
 <b><a href="https://noclipepe.pages.dev/pattinson-verse/">Pattinson-Verse</a></b><br>
@@ -883,14 +889,14 @@
 <sub><a href="https://x.com/crtvTeknologist">@crtvTeknologist</a> · ♥ 16 · <a href="https://x.com/crtvTeknologist/status/2121319366830809285">▶ 영상</a></sub><br>
 <sub>NBA Jam 감성의 2v2 포켓몬 x 피구 매시업: 체육관 사다리, 타입 상성, 지닌 도구를 Three.js 스테이지에서.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://demos.trev.in/games/paperwing"><img src="../assets/gifs/432.gif" width="100%" alt="Paperwing — 종이비행기 아케이드 게임"></a><br>
 <b><a href="https://demos.trev.in/games/paperwing">Paperwing — 종이비행기 아케이드 게임</a></b><br>
 <sub><a href="https://x.com/trevin">@trevin</a> · ♥ 15 · <a href="https://x.com/trevin/status/2126817332450427105">▶ 영상</a></sub><br>
 <sub>three.js와 Papercraft 스킬로 만든 페이퍼크래프트풍 종이비행기 비행 게임. Neon과 Fable 5.2로 반복해 다듬었다. PWA로 설치할 수 있고 오프라인에서도 동작한다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://tetriss22.github.io/dead-summer/"><img src="../assets/gifs/433.gif" width="100%" alt="DEAD SUMMER — 오픈 월드 좀비 게임"></a><br>
 <b><a href="https://tetriss22.github.io/dead-summer/">DEAD SUMMER — 오픈 월드 좀비 게임</a></b><br>
@@ -905,6 +911,8 @@
 <sub>Pinterest 레퍼런스를 바탕으로 Fable 5.2 로 약 15분 만에 처음부터 코드로 만든 작은 픽셀 아트 애니 비주얼 노벨. 브라우저에서 플레이할 수 있습니다.</sub><br>
 <sub><a href="https://github.com/cryptowluha/summer-rewritten">소스 코드</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://maple-run-fable.vercel.app"><img src="../assets/gifs/395.gif" width="100%" alt="Maple Run"></a><br>
 <b><a href="https://maple-run-fable.vercel.app">Maple Run</a></b><br>
@@ -912,8 +920,6 @@
 <sub>Subway Surfers 스타일의 러너 게임을 Fable 5.2로 다시 만들어 오픈소스로 공개했다. 아무 캐릭터 이미지나 올리면 그 캐릭터로 플레이할 수 있다. 캐릭터는 Viggle PINOC으로 이미지 한 장에서 만든 리깅된 가우시안 스플랫이다.</sub><br>
 <sub><a href="https://github.com/nanha0130/maple-run-fable">소스 코드</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://fighting-game-ignition.saito-931.workers.dev"><img src="../assets/gifs/234.gif" width="100%" alt="IGNITION fighting game"></a><br>
 <b><a href="https://fighting-game-ignition.saito-931.workers.dev">IGNITION fighting game</a></b><br>
@@ -927,6 +933,8 @@
 <sub><a href="https://x.com/davidpwalter">@davidpwalter</a> · ♥ 13 · <a href="https://x.com/davidpwalter/status/2127466185021411421">▶ 영상</a></sub><br>
 <sub>Godot 게임을 HTML 파일 하나에 담았습니다. WebGPU 렌더링에 WebGL 폴백, 다운로드는 약 10MB이고 gdscript가 페이지에 바로 작성되어 있습니다. 약 1,300줄짜리 파일을 Fable 5.2가 작성했습니다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://silicon-seduction.vercel.app/"><img src="../assets/gifs/019.gif" width="100%" alt="Silicon Seduction"></a><br>
 <b><a href="https://silicon-seduction.vercel.app/">Silicon Seduction</a></b><br>
@@ -934,8 +942,6 @@
 <sub>유혹당하지 않고 빠져나갈 수 있을까요?</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ko/prompts/?w=silicon-seduction&ref=gh"><b>✨ 프롬프트 받기</b></a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://www.aigameshare.com/games/island-god-game?play=1&mode=fullscreen"><img src="../assets/gifs/232.gif" width="100%" alt="Handful: Island God"></a><br>
 <b><a href="https://www.aigameshare.com/games/island-god-game?play=1&mode=fullscreen">Handful: Island God</a></b><br>
@@ -950,14 +956,14 @@
 <sub>작성자가 Fable 5.2에게 하루 동안 맡겨 훨씬 큰 게임처럼 느껴지게 만든 three.js 다이빙 게임.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ko/prompts/?w=reef-dive&ref=gh"><b>✨ 프롬프트 받기</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://aashishgtbit.github.io/PaletteRider/"><img src="../assets/gifs/275.gif" width="100%" alt="PaletteRider — 명화 속을 자전거로 달리기"></a><br>
 <b><a href="https://aashishgtbit.github.io/PaletteRider/">PaletteRider — 명화 속을 자전거로 달리기</a></b><br>
 <sub><a href="https://x.com/Aashish_Tiwari_">@Aashish_Tiwari_</a> · ♥ 10 · <a href="https://x.com/Aashish_Tiwari_/status/2120963463610880150">▶ 영상</a></sub><br>
 <sub>클레의 「성과 태양」, 반 고흐의 「밤의 카페 테라스」 속 도시를 자전거로 달립니다. 음악도 Fable 5.2가 만들었어요.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://napolehim.com"><img src="../assets/gifs/360.gif" width="100%" alt="Napoleon x Locke"></a><br>
 <b><a href="https://napolehim.com">Napoleon x Locke</a></b><br>
@@ -970,14 +976,20 @@
 <sub><a href="https://x.com/MartinaBuilds">@MartinaBuilds</a> · ♥ 9 · <a href="https://x.com/MartinaBuilds/status/2123424275462053893">▶ 영상</a></sub><br>
 <sub>미스터리 이야기로 영어를 배우는 인터랙티브 게임. 단어를 더블클릭하면 뜻이 나오고, 문장을 번역할 수 있으며, 다 읽으면 독해 퀴즈를 푼다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://playgeopin.netlify.app/"><img src="../assets/gifs/474.gif" width="100%" alt="GeoPin — 매일 하는 지리 게임"></a><br>
 <b><a href="https://playgeopin.netlify.app/">GeoPin — 매일 하는 지리 게임</a></b><br>
-<sub>🆕 · <a href="https://x.com/devteamdrew">@devteamdrew</a> · ♥ 8 · <a href="https://x.com/devteamdrew/status/2128545012103418067">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/devteamdrew">@devteamdrew</a> · ♥ 9 · <a href="https://x.com/devteamdrew/status/2128545012103418067">▶ 영상</a></sub><br>
 <sub>매일 도시와 나라 10곳을 지도에 핀으로 꽂아 최대 10,000점. Fable 5.2로 만들어 Netlify에 올렸어요.</sub>
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a href="https://snowrealm.yivano.com"><img src="../assets/gifs/486.gif" width="100%" alt="Snow Realm — 3D 크리스마스 마을"></a><br>
+<b><a href="https://snowrealm.yivano.com">Snow Realm — 3D 크리스마스 마을</a></b><br>
+<sub>🆕 · <a href="https://x.com/yanchuanlab">@yanchuanlab</a> · ♥ 8 · <a href="https://x.com/yanchuanlab/status/2129932310640574687">▶ 영상</a></sub><br>
+<sub>오로라 아래 순록 썰매를 타고 눈 덮인 계곡을 날고, 불꽃놀이를 보고, 소원을 불꽃으로 만들어 친구에게 보낼 수 있다. Fable 5.2와 Gemini Neon으로 12일 만에 제작.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://www.aigameshare.com/games/great-wave-off-kanagawa?play=1&mode=fullscreen"><img src="../assets/gifs/235.gif" width="100%" alt="Great Wave"></a><br>
 <b><a href="https://www.aigameshare.com/games/great-wave-off-kanagawa?play=1&mode=fullscreen">Great Wave</a></b><br>
@@ -985,6 +997,8 @@
 <sub>호쿠사이의 거대한 파도 속으로 서핑하며, 바람의 신과 천둥의 신을 지나 후지산을 향해 노를 저으세요.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ko/prompts/?w=great-wave&ref=gh"><b>✨ 프롬프트 받기</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://bistroschool.app/"><img src="../assets/gifs/375.gif" width="100%" alt="Bistro School"></a><br>
 <b><a href="https://bistroschool.app/">Bistro School</a></b><br>
@@ -997,8 +1011,6 @@
 <sub><a href="https://x.com/Raynos">@Raynos</a> · ♥ 7 · <a href="https://x.com/Raynos/status/2126017168613466409">▶ 영상</a></sub><br>
 <sub>Fable 5.2가 원샷으로 완성한 신작 MMO. 약 18시간, 서브에이전트 70개, Fable 약 60시간과 Opus 약 40시간의 에이전트 가동으로 만들었다. 브라우저에서 바로 플레이할 수 있다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/DLnFodkTwvawCNwurDmSZK?sk=5N6PtC07f1niB7h3I6clZQ"><img src="../assets/gifs/016.gif" width="100%" alt="Roost"></a><br>
 <b><a href="https://claude.ai/artifact/DLnFodkTwvawCNwurDmSZK?sk=5N6PtC07f1niB7h3I6clZQ">Roost</a></b><br>
@@ -1006,6 +1018,8 @@
 <sub>채팅 한 번으로 만든 3D 더트바이크 레이싱: 프롬프트 5번, 15분, 트랙 3개, AI 라이벌, 니트로, 핸들바 시점.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ko/prompts/?w=roost&ref=gh"><b>✨ 프롬프트 받기</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://jello.sixfingerpunch.com/"><img src="../assets/gifs/345.gif" width="100%" alt="Hello Jello — 드래그하며 노는 젤리 물리"></a><br>
 <b><a href="https://jello.sixfingerpunch.com/">Hello Jello — 드래그하며 노는 젤리 물리</a></b><br>
@@ -1019,8 +1033,6 @@
 <sub>프롬프트 하나로 만든 지구에서 달까지의 완전한 조종석 게임: 1시간 18분, 약 $30. 난이도 3단계, 실시간 계기판, 무전으로 들리는 관제 센터, 모든 소리는 코드로 제작.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ko/prompts/?w=go-for-launch&ref=gh"><b>✨ 프롬프트 받기</b></a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/1QGGhB68jMCjjjeeKtKNUo"><img src="../assets/gifs/021.gif" width="100%" alt="캐릭터 4명의 격투 게임"></a><br>
 <b><a href="https://claude.ai/artifact/1QGGhB68jMCjjjeeKtKNUo">캐릭터 4명의 격투 게임</a></b><br>
@@ -1028,6 +1040,8 @@
 <sub>Fable 5.2 + ElevenLabs MCP로 음성·효과음 39개 제작, Fable이 직접 설계한 아나운서 포함. 데스크톱 + 키보드.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ko/prompts/?w=four-character-fighting-game&ref=gh"><b>✨ 프롬프트 받기</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://infall-game.vercel.app"><img src="../assets/gifs/268.gif" width="100%" alt="INFALL — 당신이 블랙홀"></a><br>
 <b><a href="https://infall-game.vercel.app">INFALL — 당신이 블랙홀</a></b><br>

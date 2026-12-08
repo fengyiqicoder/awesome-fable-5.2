@@ -1,4 +1,4 @@
-# 🧰 Páginas e ferramentas · todos os 70
+# 🧰 Páginas e ferramentas · todos os 71
 
 [← Voltar à lista](../README.pt-BR.md) · [English](web-and-tools.md) · [简体中文](web-and-tools.zh-CN.md) · [繁體中文](web-and-tools.zh-TW.md) · [日本語](web-and-tools.ja.md) · [한국어](web-and-tools.ko.md) · [Español](web-and-tools.es.md) · **Português** · [Français](web-and-tools.fr.md) · [Deutsch](web-and-tools.de.md) · [Русский](web-and-tools.ru.md)
 
@@ -94,7 +94,7 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="https://github.com/deedy/chess-chatarunga"><img src="../assets/gifs/420.gif" width="100%" alt="Chatarunga — um motor de xadrez em Rust sem dependências"></a><br>
 <b><a href="https://github.com/deedy/chess-chatarunga">Chatarunga — um motor de xadrez em Rust sem dependências</a></b><br>
-<sub><a href="https://x.com/deedydas">@deedydas</a> · ♥ 906 · <a href="https://x.com/deedydas/status/2126140365208224057">Post</a></sub><br>
+<sub><a href="https://x.com/deedydas">@deedydas</a> · ♥ 907 · <a href="https://x.com/deedydas/status/2126140365208224057">Post</a></sub><br>
 <sub>Um motor de xadrez escrito do zero em Rust sem dependências, com ELO 3533, entre os 50 e 100 melhores do mundo. Marca 37% contra o Stockfish, o motor número um, e dá xeque-mate em 7% das partidas. Totalmente de código aberto, feito com cerca de US$ 50 de computação usando o Fable e algumas outras ferramentas.</sub>
 </td>
 </tr>
@@ -165,7 +165,7 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/8yKUbL5KQgvfqcWH6UgZrq"><img src="../assets/gifs/359.gif" width="100%" alt="Kastle Sim"></a><br>
 <b><a href="https://claude.ai/artifact/8yKUbL5KQgvfqcWH6UgZrq">Kastle Sim</a></b><br>
-<sub><a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 470 · <a href="https://x.com/parhelion318/status/2123344270732202421">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 468 · <a href="https://x.com/parhelion318/status/2123344270732202421">▶ Vídeo</a></sub><br>
 <sub>Uma simulação no navegador do mini sintetizador modular Bastl Kastle: conecte os cabos, gire os botões e ele faz som.</sub>
 </td>
 <td width="33%" valign="top">
@@ -179,7 +179,7 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="https://gsplan.org"><img src="../assets/gifs/206.gif" width="100%" alt="Vista dos assentos do Galatasaray"></a><br>
 <b><a href="https://gsplan.org">Vista dos assentos do Galatasaray</a></b><br>
-<sub><a href="https://x.com/molenbeek84">@molenbeek84</a> · ♥ 429 · <a href="https://x.com/molenbeek84/status/2120847639411331097">Post</a></sub><br>
+<sub><a href="https://x.com/molenbeek84">@molenbeek84</a> · ♥ 428 · <a href="https://x.com/molenbeek84/status/2120847639411331097">Post</a></sub><br>
 <sub>Veja a vista do campo de cada setor do RAMS Park antes de comprar o ingresso.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/pt/prompts/?w=galatasaray-seat-view&ref=gh"><b>✨ Pegue o prompt</b></a></sub>
 </td>
@@ -188,7 +188,7 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="https://guizang.ai"><img src="../assets/gifs/469.gif" width="100%" alt="Guizang — um site pessoal"></a><br>
 <b><a href="https://guizang.ai">Guizang — um site pessoal</a></b><br>
-<sub>🆕 · <a href="https://x.com/op7418">@op7418</a> · ♥ 384 · <a href="https://x.com/op7418/status/2129473465493471252">Post</a></sub><br>
+<sub>🆕 · <a href="https://x.com/op7418">@op7418</a> · ♥ 395 · <a href="https://x.com/op7418/status/2129473465493471252">Post</a></sub><br>
 <sub>Um designer e criador refez seu site pessoal principalmente com Fable 5.2, Google Neon e Opus 5.5, com assets do Jimeng CLI e do Tripo CLI e dados do seu projeto pessoal de memória para Agent.</sub>
 </td>
 <td width="33%" valign="top">
@@ -301,7 +301,7 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="https://crt-ident.vercel.app"><img src="../assets/gifs/444.gif" width="100%" alt="CRT Ident — seu nome como uma animação de logo de 1986"></a><br>
 <b><a href="https://crt-ident.vercel.app">CRT Ident — seu nome como uma animação de logo de 1986</a></b><br>
-<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 124 · <a href="https://x.com/AmirMushich/status/2127549864737399142">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 123 · <a href="https://x.com/AmirMushich/status/2127549864737399142">▶ Vídeo</a></sub><br>
 <sub>Digite um nome e receba uma vinheta de logo no estilo CRT de 1986. O autor fez uma para a Bethesda com ela.</sub>
 </td>
 <td width="33%" valign="top">
@@ -328,7 +328,7 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="https://hashem-al-ghaili.github.io/music-maker/"><img src="../assets/gifs/383.gif" width="100%" alt="Music Maker — um instrumento que se toca no ar"></a><br>
 <b><a href="https://hashem-al-ghaili.github.io/music-maker/">Music Maker — um instrumento que se toca no ar</a></b><br>
-<sub><a href="https://x.com/HashemGhaili">@HashemGhaili</a> · ♥ 70 · <a href="https://x.com/HashemGhaili/status/2124135871293329809">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/HashemGhaili">@HashemGhaili</a> · ♥ 71 · <a href="https://x.com/HashemGhaili/status/2124135871293329809">▶ Vídeo</a></sub><br>
 <sub>Ligue a webcam, faça uma pinça com as duas mãos e afaste-as para esticar uma corda no ar, escolha um entre 24 instrumentos e deslize a ponta do dedo sobre ela para tocar. Adicione batidas, sobreponha loops e grave o resultado.</sub><br>
 <sub><a href="https://github.com/Hashem-Al-Ghaili/music-maker">Código-fonte</a></sub>
 </td>
@@ -383,11 +383,19 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Uma superfície feita de pontos que se move com o som. Feita com Fable 5.2 e Opus 5.5, revisada pelo GPT-6.2 Astra.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://openvibes.si/robotics"><img src="../assets/gifs/483.gif" width="100%" alt="Robotics Engineering — um curso interativo e gratuito de robótica"></a><br>
+<b><a href="https://openvibes.si/robotics">Robotics Engineering — um curso interativo e gratuito de robótica</a></b><br>
+<sub>🆕 · <a href="https://x.com/eng_khairallah1">@eng_khairallah1</a> · ♥ 28 · <a href="https://x.com/eng_khairallah1/status/2129959413373173790">▶ Vídeo</a></sub><br>
+<sub>16 capítulos, das matrizes de rotação aos humanoides, cada um com uma simulação 3D prática: pick and place, reflow, soldagem, conexão. O Fable 5.2 gerou todos os modelos 3D em código. Grátis, sem cadastro.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://shiraeisenberg.com/composed-of-nows"><img src="../assets/gifs/365.gif" width="100%" alt="Composed of Nows"></a><br>
 <b><a href="https://shiraeisenberg.com/composed-of-nows">Composed of Nows</a></b><br>
 <sub><a href="https://x.com/shiraeis">@shiraeis</a> · ♥ 25 · <a href="https://x.com/shiraeis/status/2123562764203589648">▶ Vídeo</a></sub><br>
 <sub>Nove peças interativas sobre como é a "sensação" de ser um modelo de linguagem, feitas depois de pedir que ele lesse poesia. De primeira.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://piano.yoshiyukikoyanagi.com"><img src="../assets/gifs/374.gif" width="100%" alt="Physical Modeling Piano F1"></a><br>
 <b><a href="https://piano.yoshiyukikoyanagi.com">Physical Modeling Piano F1</a></b><br>
@@ -395,14 +403,20 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Um piano que calcula o próprio som em tempo real no navegador. Toque pelo teclado do computador, com pedal de sustain.</sub><br>
 <sub><a href="https://github.com/moutend/physical-modeling-piano-f1">Código-fonte</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="http://tinynorthpole.com"><img src="../assets/gifs/472.gif" width="100%" alt="Tiny North Pole — uma minúscula oficina do Papai Noel"></a><br>
 <b><a href="http://tinynorthpole.com">Tiny North Pole — uma minúscula oficina do Papai Noel</a></b><br>
 <sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 21 · <a href="https://x.com/anmoltukrel/status/2128972522066481247">▶ Vídeo</a></sub><br>
 <sub>Uma equipe de 21 agentes do Fable 5.2 construiu uma minúscula oficina do Papai Noel funcionando, com mais de 1.600 elfos, 48 easter eggs e 68 trenós para encontrar.</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://noclipepe.com/potato"><img src="../assets/gifs/484.gif" width="100%" alt="Potato. Finally. — um site de lançamento para uma batata"></a><br>
+<b><a href="https://noclipepe.com/potato">Potato. Finally. — um site de lançamento para uma batata</a></b><br>
+<sub>🆕 · <a href="https://x.com/noclipepe">@noclipepe</a> · ♥ 21 · <a href="https://x.com/noclipepe/status/2129995094740906477">▶ Vídeo</a></sub><br>
+<sub>20 agentes do Claude criaram o site de lançamento de uma batata de $999: liquid glass, 3 acabamentos e até uma versão Pro. Fable 5.2, $46.</sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://noclipepe.com/city"><img src="../assets/gifs/445.gif" width="100%" alt="DRIVE ANYWHERE — transforme qualquer lugar da Terra em uma cidade 3D para dirigir"></a><br>
 <b><a href="https://noclipepe.com/city">DRIVE ANYWHERE — transforme qualquer lugar da Terra em uma cidade 3D para dirigir</a></b><br>
@@ -416,14 +430,14 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Transforma sua webcam ou qualquer vídeo em chuva de código do Matrix em 3D, mantendo rostos, jaquetas e mãos reconhecíveis. O Fable 5.2 fez em 25 minutos; tudo roda no navegador.</sub><br>
 <sub><a href="https://github.com/noclipepe/enter-the-matrix">Código-fonte</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://riemann.zondark.com/course"><img src="../assets/gifs/407.gif" width="100%" alt="A hipótese de Riemann — um curso prático de 10 minutos"></a><br>
 <b><a href="https://riemann.zondark.com/course">A hipótese de Riemann — um curso prático de 10 minutos</a></b><br>
 <sub><a href="https://x.com/ZondarkAI">@ZondarkAI</a> · ♥ 18 · <a href="https://x.com/ZondarkAI/status/2125506885487034601">▶ Vídeo</a></sub><br>
 <sub>Um site de ensino interativo. Duas aulas em que cada etapa pede que você faça algo: encontre você mesmo o primeiro zero não trivial em 14,13 e veja 1.000 zeros se somarem até formar a distribuição dos primos. Em chinês e inglês, com um curta.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://ember-vesper.aura.build/"><img src="../assets/gifs/366.gif" width="100%" alt="Ember Vesper"></a><br>
 <b><a href="https://ember-vesper.aura.build/">Ember Vesper</a></b><br>
@@ -437,8 +451,6 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Só uma instrução: "faça a página web estática mais forte que mostre o que você sabe fazer agora".</sub><br>
 <sub><a href="https://x.com/hideki_climax/status/2120165464722809190">📝 Prompt do criador (grátis)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://rain-1.github.io/intel4004/web/4004-lesion.html"><img src="../assets/gifs/310.gif" width="100%" alt="4004 Lesion Map"></a><br>
 <b><a href="https://rain-1.github.io/intel4004/web/4004-lesion.html">4004 Lesion Map</a></b><br>
@@ -446,6 +458,8 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Cada um dos 2,242 transistores do Intel 4004 foi quebrado, um de cada vez, numa simulação em nível de transistor. Passe o cursor sobre qualquer transistor no mapa do chip para ver o que para de funcionar.</sub><br>
 <sub><a href="https://github.com/rain-1/intel4004">Código-fonte</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://jwt-designs-preview.noone-697.workers.dev/"><img src="../assets/gifs/046.gif" width="100%" alt="20 Landing Page Redesigns"></a><br>
 <b><a href="https://jwt-designs-preview.noone-697.workers.dev/">20 Landing Page Redesigns</a></b><br>
@@ -453,16 +467,6 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>20 alternativas à landing page de um plugin JWT a partir de um prompt simples.</sub><br>
 <sub><a href="https://x.com/Tmeister/status/2119983842841018482">📝 Prompt do criador (grátis)</a></sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://www.asumacodes.xyz/arena/driftwood"><img src="../assets/gifs/047.gif" width="100%" alt="Driftwood (Fable vs Opus)"></a><br>
-<b><a href="https://www.asumacodes.xyz/arena/driftwood">Driftwood (Fable vs Opus)</a></b><br>
-<sub><a href="https://x.com/AsumaCodes">@AsumaCodes</a> · ♥ 9 · <a href="https://x.com/AsumaCodes/status/2120130668848177432">▶ Vídeo</a></sub><br>
-<sub>Mesmo prompt, uma tentativa cada, as duas páginas no ar. Também: uma sala de foco Pomodoro e uma caça a bugs.</sub><br>
-<sub><a href="https://www.asumacodes.xyz/arena/focus-room">Focus room</a> · <a href="https://www.asumacodes.xyz/arena/bug-hunt">Bug hunt comparison</a> · <a href="https://www.asumacodes.xyz/arena">Series</a></sub><br>
-<sub><a href="https://x.com/AsumaCodes/status/2120130668848177432">📝 Prompt do criador (grátis)</a></sub>
-</td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://uberdesigner.ai/t/araneae"><img src="../assets/gifs/290.gif" width="100%" alt="araneae"></a><br>
 <b><a href="https://uberdesigner.ai/t/araneae">araneae</a></b><br>
@@ -476,6 +480,8 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Uma proposta de projeto de casa isolada (em coreano), feita em um dia.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/pt/prompts/?w=house-design-proposal&ref=gh"><b>✨ Pegue o prompt</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/9yQkezie4jY3oz2YDLFDiq"><img src="../assets/gifs/040.gif" width="100%" alt="Bay Drum Kit"></a><br>
 <b><a href="https://claude.ai/artifact/9yQkezie4jY3oz2YDLFDiq">Bay Drum Kit</a></b><br>
@@ -483,8 +489,6 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Cada batida reverbera por toda a baía.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/pt/prompts/?w=bay-drum-kit&ref=gh"><b>✨ Pegue o prompt</b></a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/Pk6rHPyRwfShT37kiU1sT6"><img src="../assets/gifs/041.gif" width="100%" alt="Dub Techno Track + Visualizer"></a><br>
 <b><a href="https://claude.ai/artifact/Pk6rHPyRwfShT37kiU1sT6">Dub Techno Track + Visualizer</a></b><br>
@@ -499,6 +503,8 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Os laços de sangue e casamento do ator principal com 65 estrelas de Bollywood.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/pt/prompts/?w=ramayana-family-tree&ref=gh"><b>✨ Pegue o prompt</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/4aEy6FtUi7jrm9U7uYgp8K"><img src="../assets/gifs/042.gif" width="100%" alt="Demoscene Demo"></a><br>
 <b><a href="https://claude.ai/artifact/4aEy6FtUi7jrm9U7uYgp8K">Demoscene Demo</a></b><br>
@@ -506,8 +512,6 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>"Faça uma demo na tradição da demoscene que rode no navegador."</sub><br>
 <sub><a href="https://x.com/ndril/status/2119899340642894235">📝 Prompt do criador (grátis)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/H8E7AonW2KFrzdRimaLeXb"><img src="../assets/gifs/043.gif" width="100%" alt="112 Forms of Meditation"></a><br>
 <b><a href="https://claude.ai/artifact/H8E7AonW2KFrzdRimaLeXb">112 Forms of Meditation</a></b><br>

@@ -5,9 +5,9 @@
 <h3>O que as pessoas criaram com o Claude Fable 5.2 e que dá para abrir e jogar</h3>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Works](https://img.shields.io/badge/obras-297-6b4eff)](#-jogos)
-[![Demos](https://img.shields.io/badge/demos_em_vídeo-171-ff7a59)](#-demos-em-vídeo)
-[![Links checked](https://img.shields.io/badge/links_conferidos-2026--12--07-2ea44f)](#-contribuir)
+[![Works](https://img.shields.io/badge/obras-300-6b4eff)](#-jogos)
+[![Demos](https://img.shields.io/badge/demos_em_vídeo-172-ff7a59)](#-demos-em-vídeo)
+[![Links checked](https://img.shields.io/badge/links_conferidos-2026--12--08-2ea44f)](#-contribuir)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · **Português** · [Français](README.fr.md) · [Deutsch](README.de.md) · [Русский](README.ru.md)
@@ -18,11 +18,11 @@
 
 </div>
 
-297 obras no ar e 171 demos em vídeo feitas com o Claude Fable 5.2, links conferidos em 2026-12-07. Atualizado todo dia; uma ⭐ ajuda.
+300 obras no ar e 172 demos em vídeo feitas com o Claude Fable 5.2, links conferidos em 2026-12-08. Atualizado todo dia; uma ⭐ ajuda.
 
 ## 📑 Conteúdo
 
-[⭐ Os mais curtidos](#-os-mais-curtidos) · [🆕 Recentes](#-recentes) · [🎮 Jogos](#-jogos) 141 · [🌍 Mundos e cenas 3D](#-mundos-e-cenas-3d) 65 · [🧰 Páginas e ferramentas](#-páginas-e-ferramentas) 70 · [🎬 Animação e filmes](#-animação-e-filmes) 21 · [📺 Demos em vídeo](#-demos-em-vídeo) 171 · [🤝 Contribuir](#-contribuir)
+[⭐ Os mais curtidos](#-os-mais-curtidos) · [🆕 Recentes](#-recentes) · [🎮 Jogos](#-jogos) 143 · [🌍 Mundos e cenas 3D](#-mundos-e-cenas-3d) 65 · [🧰 Páginas e ferramentas](#-páginas-e-ferramentas) 71 · [🎬 Animação e filmes](#-animação-e-filmes) 21 · [📺 Demos em vídeo](#-demos-em-vídeo) 172 · [🤝 Contribuir](#-contribuir)
 
 ## ⭐ Os mais curtidos
 
@@ -81,24 +81,23 @@ Publicados nos últimos 3 dias, por curtidas.
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://www.spawn.co/@j/orrow"><img src="assets/gifs/466.gif" width="100%" alt="Orrow — um mundo aberto feito por 1.600 agentes em uma semana"></a><br>
-<b><a href="https://www.spawn.co/@j/orrow">Orrow — um mundo aberto feito por 1.600 agentes em uma semana</a></b><br>
-<sub>🆕 · <a href="https://x.com/jsnnsa">@jsnnsa</a> · ♥ 7.1k · <a href="https://x.com/jsnnsa/status/2128957518655180985">▶ Vídeo</a></sub><br>
-<sub>Um mundo enorme no navegador construído em uma semana por mais de 1.600 agentes do Fable 5.2. Todos os assets são feitos em código, há centenas de lugares com histórias próprias, leva dezenas de horas para ver tudo e mesmo assim carrega em segundos.</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://kevintngo.github.io/hollowcore/"><img src="assets/gifs/467.gif" width="100%" alt="HOLLOWCORE — um bullet hell estilo anime"></a><br>
 <b><a href="https://kevintngo.github.io/hollowcore/">HOLLOWCORE — um bullet hell estilo anime</a></b><br>
-<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 904 · <a href="https://x.com/kevin_t_ngo/status/2129620714445844975">▶ Vídeo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 1.0k · <a href="https://x.com/kevin_t_ngo/status/2129620714445844975">▶ Vídeo</a></sub><br>
 <sub>Um shooter bullet hell estilo anime com fases procedurais, feito com fal e Fable 5.2. Cada partida é diferente; jogue no navegador.</sub><br>
 <sub><a href="https://github.com/kevintngo/hollowcore">Código-fonte</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://aureliengmz.github.io/cloud-surfing/"><img src="assets/gifs/468.gif" width="100%" alt="Cloud Surfing"></a><br>
-<b><a href="https://aureliengmz.github.io/cloud-surfing/">Cloud Surfing</a></b><br>
-<sub>🆕 · <a href="https://x.com/Aurelien_Gz">@Aurelien_Gz</a> · ♥ 553 · <a href="https://x.com/Aurelien_Gz/status/2128890930107208027">▶ Vídeo</a></sub><br>
-<sub>Um experimento open source em que você surfa sobre um mar de nuvens, feito com Fable 5.2. Roda no navegador.</sub><br>
-<sub><a href="https://github.com/Aureliengmz/cloud-surfing">Código-fonte</a></sub>
+<a href="https://guizang.ai"><img src="assets/gifs/469.gif" width="100%" alt="Guizang — um site pessoal"></a><br>
+<b><a href="https://guizang.ai">Guizang — um site pessoal</a></b><br>
+<sub>🆕 · <a href="https://x.com/op7418">@op7418</a> · ♥ 395 · <a href="https://x.com/op7418/status/2129473465493471252">Post</a></sub><br>
+<sub>Um designer e criador refez seu site pessoal principalmente com Fable 5.2, Google Neon e Opus 5.5, com assets do Jimeng CLI e do Tripo CLI e dados do seu projeto pessoal de memória para Agent.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/SamG-Coder/SmartCore"><img src="assets/gifs/470.gif" width="100%" alt="SmartCore — gramado e nuvens volumétricas a partir de fotos"></a><br>
+<b><a href="https://github.com/SamG-Coder/SmartCore">SmartCore — gramado e nuvens volumétricas a partir de fotos</a></b><br>
+<sub>🆕 · <a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 169 · <a href="https://x.com/SamGCoder/status/2129507103144652938">Post</a></sub><br>
+<sub>O autor fotografou o céu e a grama e pediu ao Fable 5.2 para renderizá-los de forma procedural em C# e Vulkan: um gramado que cresce folha por folha sob nuvens volumétricas. Código completo incluído.</sub>
 </td>
 </tr>
 </table>
@@ -222,7 +221,7 @@ Publicados nos últimos 3 dias, por curtidas.
 <td width="33%" valign="top">
 <a href="https://loktar00.github.io/lanternfall/"><img src="assets/gifs/128.gif" width="100%" alt="LANTERNFALL"></a><br>
 <b><a href="https://loktar00.github.io/lanternfall/">LANTERNFALL</a></b><br>
-<sub><a href="https://x.com/loktar00">@loktar00</a> · ♥ 1.5k · <a href="https://x.com/loktar00/status/2120192761542615271">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/loktar00">@loktar00</a> · ♥ 1.4k · <a href="https://x.com/loktar00/status/2120192761542615271">▶ Vídeo</a></sub><br>
 <sub>O jogo inteiro — animações, modelos, tudo — gerado pelo Fable. Veja o efeito quando os inimigos morrem.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/pt/prompts/?w=lanternfall&ref=gh"><b>✨ Pegue o prompt</b></a></sub>
 </td>
@@ -278,15 +277,16 @@ Publicados nos últimos 3 dias, por curtidas.
 <sub>A cidade inteira de Shenzhen construída com dados do OpenStreetMap: 83.182 prédios e 62.088 ruas. Sobrevoe, pouse e dirija um carro, procure qualquer lugar e, à noite, dispare um show de luzes pela cidade toda. Feito com Fable 5.2 e Tripo em três dias.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://thaxnay.com/ramayana/"><img src="assets/gifs/389.gif" width="100%" alt="Ramayana: The Sacred Fires"></a><br>
-<b><a href="https://thaxnay.com/ramayana/">Ramayana: The Sacred Fires</a></b><br>
-<sub><a href="https://x.com/Thaxnay">@Thaxnay</a> · ♥ 982 · <a href="https://x.com/Thaxnay/status/2124574054296219939">▶ Vídeo</a></sub><br>
-<sub>Aventura de ação em terceira pessoa em que você joga como Rama: atravessa um vale aberto, protege os sábios e descobre segredos. Roda no navegador, no computador e no celular.</sub>
+<a href="https://kevintngo.github.io/hollowcore/"><img src="assets/gifs/467.gif" width="100%" alt="HOLLOWCORE — um bullet hell estilo anime"></a><br>
+<b><a href="https://kevintngo.github.io/hollowcore/">HOLLOWCORE — um bullet hell estilo anime</a></b><br>
+<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 1.0k · <a href="https://x.com/kevin_t_ngo/status/2129620714445844975">▶ Vídeo</a></sub><br>
+<sub>Um shooter bullet hell estilo anime com fases procedurais, feito com fal e Fable 5.2. Cada partida é diferente; jogue no navegador.</sub><br>
+<sub><a href="https://github.com/kevintngo/hollowcore">Código-fonte</a></sub>
 </td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/games.pt-BR.md">Ver todos os 141 →</a></b></p>
+<p align="center"><b><a href="all/games.pt-BR.md">Ver todos os 143 →</a></b></p>
 
 <div align="right"><a href="#-conteúdo">↑ Voltar ao conteúdo</a></div>
 
@@ -376,7 +376,7 @@ Publicados nos últimos 3 dias, por curtidas.
 <td width="33%" valign="top">
 <a href="https://ship-42-catch.netlify.app/"><img src="assets/gifs/297.gif" width="100%" alt="Ship 42 Catch"></a><br>
 <b><a href="https://ship-42-catch.netlify.app/">Ship 42 Catch</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 738 · <a href="https://x.com/emollick/status/2122036763468214711">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 737 · <a href="https://x.com/emollick/status/2122036763468214711">▶ Vídeo</a></sub><br>
 <sub>Fable e Opus encontraram o vídeo da captura da Starship pela torre e recriaram os últimos 40 segundos em 3D detalhado com three.js. Dá para trocar a câmera.</sub>
 </td>
 </tr>
@@ -390,7 +390,7 @@ Publicados nos últimos 3 dias, por curtidas.
 <td width="33%" valign="top">
 <a href="https://aureliengmz.github.io/cloud-surfing/"><img src="assets/gifs/468.gif" width="100%" alt="Cloud Surfing"></a><br>
 <b><a href="https://aureliengmz.github.io/cloud-surfing/">Cloud Surfing</a></b><br>
-<sub>🆕 · <a href="https://x.com/Aurelien_Gz">@Aurelien_Gz</a> · ♥ 553 · <a href="https://x.com/Aurelien_Gz/status/2128890930107208027">▶ Vídeo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Aurelien_Gz">@Aurelien_Gz</a> · ♥ 556 · <a href="https://x.com/Aurelien_Gz/status/2128890930107208027">▶ Vídeo</a></sub><br>
 <sub>Um experimento open source em que você surfa sobre um mar de nuvens, feito com Fable 5.2. Roda no navegador.</sub><br>
 <sub><a href="https://github.com/Aureliengmz/cloud-surfing">Código-fonte</a></sub>
 </td>
@@ -436,13 +436,13 @@ Publicados nos últimos 3 dias, por curtidas.
 <td width="33%" valign="top">
 <a href="http://taoistvibe.com"><img src="assets/gifs/307.gif" width="100%" alt="Chill Taoist Vibe: uma colina com um templo taoísta"></a><br>
 <b><a href="http://taoistvibe.com">Chill Taoist Vibe: uma colina com um templo taoísta</a></b><br>
-<sub><a href="https://x.com/qiqileyuan">@qiqileyuan</a> · ♥ 251 · <a href="https://x.com/qiqileyuan/status/2122006851298693277">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/qiqileyuan">@qiqileyuan</a> · ♥ 252 · <a href="https://x.com/qiqileyuan/status/2122006851298693277">▶ Vídeo</a></sub><br>
 <sub>Um templo taoísta em estilo Ghibli numa pequena montanha. Siga o velho sacerdote morro acima, queime incenso, tire um palito da sorte, medite ou só fique na cadeira de balanço vendo as estações mudarem. As estátuas e o personagem principal vêm do Tripo3D; todo o resto é código gerado.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://opengame.io/@ball-zee/a-journey"><img src="assets/gifs/441.gif" width="100%" alt="A Journey — um mundo surfável dentro de um cilindro de O'Neill"></a><br>
 <b><a href="https://opengame.io/@ball-zee/a-journey">A Journey — um mundo surfável dentro de um cilindro de O'Neill</a></b><br>
-<sub><a href="https://x.com/KaladinOG">@KaladinOG</a> · ♥ 241 · <a href="https://x.com/KaladinOG/status/2127480224874889592">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/KaladinOG">@KaladinOG</a> · ♥ 243 · <a href="https://x.com/KaladinOG/status/2127480224874889592">▶ Vídeo</a></sub><br>
 <sub>Explore deserto, neve e campos no interior de um cilindro de O'Neill, de prancha ou de jetpack. three.js + WebGPU, feito com Claude Fable 5.2 em poucos dias.</sub>
 </td>
 </tr>
@@ -566,7 +566,7 @@ Publicados nos últimos 3 dias, por curtidas.
 <td width="33%" valign="top">
 <a href="https://github.com/deedy/chess-chatarunga"><img src="assets/gifs/420.gif" width="100%" alt="Chatarunga — um motor de xadrez em Rust sem dependências"></a><br>
 <b><a href="https://github.com/deedy/chess-chatarunga">Chatarunga — um motor de xadrez em Rust sem dependências</a></b><br>
-<sub><a href="https://x.com/deedydas">@deedydas</a> · ♥ 906 · <a href="https://x.com/deedydas/status/2126140365208224057">Post</a></sub><br>
+<sub><a href="https://x.com/deedydas">@deedydas</a> · ♥ 907 · <a href="https://x.com/deedydas/status/2126140365208224057">Post</a></sub><br>
 <sub>Um motor de xadrez escrito do zero em Rust sem dependências, com ELO 3533, entre os 50 e 100 melhores do mundo. Marca 37% contra o Stockfish, o motor número um, e dá xeque-mate em 7% das partidas. Totalmente de código aberto, feito com cerca de US$ 50 de computação usando o Fable e algumas outras ferramentas.</sub>
 </td>
 </tr>
@@ -637,7 +637,7 @@ Publicados nos últimos 3 dias, por curtidas.
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/8yKUbL5KQgvfqcWH6UgZrq"><img src="assets/gifs/359.gif" width="100%" alt="Kastle Sim"></a><br>
 <b><a href="https://claude.ai/artifact/8yKUbL5KQgvfqcWH6UgZrq">Kastle Sim</a></b><br>
-<sub><a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 470 · <a href="https://x.com/parhelion318/status/2123344270732202421">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 468 · <a href="https://x.com/parhelion318/status/2123344270732202421">▶ Vídeo</a></sub><br>
 <sub>Uma simulação no navegador do mini sintetizador modular Bastl Kastle: conecte os cabos, gire os botões e ele faz som.</sub>
 </td>
 <td width="33%" valign="top">
@@ -651,14 +651,14 @@ Publicados nos últimos 3 dias, por curtidas.
 <td width="33%" valign="top">
 <a href="https://gsplan.org"><img src="assets/gifs/206.gif" width="100%" alt="Vista dos assentos do Galatasaray"></a><br>
 <b><a href="https://gsplan.org">Vista dos assentos do Galatasaray</a></b><br>
-<sub><a href="https://x.com/molenbeek84">@molenbeek84</a> · ♥ 429 · <a href="https://x.com/molenbeek84/status/2120847639411331097">Post</a></sub><br>
+<sub><a href="https://x.com/molenbeek84">@molenbeek84</a> · ♥ 428 · <a href="https://x.com/molenbeek84/status/2120847639411331097">Post</a></sub><br>
 <sub>Veja a vista do campo de cada setor do RAMS Park antes de comprar o ingresso.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/pt/prompts/?w=galatasaray-seat-view&ref=gh"><b>✨ Pegue o prompt</b></a></sub>
 </td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/web-and-tools.pt-BR.md">Ver todos os 70 →</a></b></p>
+<p align="center"><b><a href="all/web-and-tools.pt-BR.md">Ver todos os 71 →</a></b></p>
 
 <div align="right"><a href="#-conteúdo">↑ Voltar ao conteúdo</a></div>
 
@@ -682,7 +682,7 @@ Publicados nos últimos 3 dias, por curtidas.
 <td width="33%" valign="top">
 <a href="https://github.com/moritzkremb/robovac-pov"><img src="assets/gifs/334.gif" width="100%" alt="Robovac POV: um filme realista do ponto de vista de um robô aspirador"></a><br>
 <b><a href="https://github.com/moritzkremb/robovac-pov">Robovac POV: um filme realista do ponto de vista de um robô aspirador</a></b><br>
-<sub><a href="https://x.com/moritzkremb">@moritzkremb</a> · ♥ 464 · <a href="https://x.com/moritzkremb/status/2122702891819377117">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/moritzkremb">@moritzkremb</a> · ♥ 465 · <a href="https://x.com/moritzkremb/status/2122702891819377117">▶ Vídeo</a></sub><br>
 <sub>Um filme de 53 segundos feito só com código: um mundo escrito em C++, um path tracer próprio em GPU, uma câmera simulada com foco, motion blur e grão, um tapete com cerca de 900,000 fibras e som sintetizado em Python.</sub>
 </td>
 </tr>
@@ -747,7 +747,7 @@ Publicados nos últimos 3 dias, por curtidas.
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/ink-dragon"><img src="assets/gifs/335.gif" width="100%" alt="Ink Dragon: uma gota de tinta vira dragão"></a><br>
 <b><a href="https://github.com/Leonxlnx/ink-dragon">Ink Dragon: uma gota de tinta vira dragão</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 215 · <a href="https://x.com/LexnLin/status/2122698775831671258">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 214 · <a href="https://x.com/LexnLin/status/2122698775831671258">▶ Vídeo</a></sub><br>
 <sub>Um filme de 45 segundos no Blender em que uma gota de tinta preta cai na água e vira um dragão. A simulação da tinta, os volumes e o render são gerados por scripts Python.</sub>
 </td>
 </tr>
@@ -809,7 +809,7 @@ Os criadores postaram um vídeo, mas não um link. Clique na prévia para ver o 
 <td width="33%" valign="top">
 <a href="https://x.com/imjustnewatai/status/2120383964686729410"><img src="assets/gifs/152.gif" width="100%" alt="Uma sinfonia em forma de treinamento de modelo"></a><br>
 <b><a href="https://x.com/imjustnewatai/status/2120383964686729410">Uma sinfonia em forma de treinamento de modelo</a></b><br>
-<sub><a href="https://x.com/imjustnewatai">@imjustnewatai</a> · ♥ 9.7k · <a href="https://x.com/imjustnewatai/status/2120383964686729410">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/imjustnewatai">@imjustnewatai</a> · ♥ 9.6k · <a href="https://x.com/imjustnewatai/status/2120383964686729410">▶ Vídeo</a></sub><br>
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/pt/prompts/?w=a-symphony-shaped-like-a-training-run&ref=gh"><b>✨ Pegue o prompt</b></a></sub>
 </td>
@@ -957,16 +957,15 @@ Os criadores postaram um vídeo, mas não um link. Clique na prévia para ver o 
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/alexalbert__/status/2119916954337349737"><img src="assets/gifs/062.gif" width="100%" alt="Os cadernos de Da Vinci, interativos"></a><br>
-<b><a href="https://x.com/alexalbert__/status/2119916954337349737">Os cadernos de Da Vinci, interativos</a></b><br>
-<sub><a href="https://x.com/alexalbert__">@alexalbert__</a> · ♥ 2.5k · <a href="https://x.com/alexalbert__/status/2119916954337349737">▶ Vídeo</a></sub><br>
-<sub>Um PDF de caderno de 500 anos transformado em invenções com as quais você pode brincar.</sub><br>
-<sub><a href="https://fablelist.000ooo.ooo/pt/prompts/?w=da-vinci-s-notebooks-interactive&ref=gh"><b>✨ Pegue o prompt</b></a></sub>
+<a href="https://x.com/mattshumer_/status/2129971500069376493"><img src="assets/gifs/487.gif" width="100%" alt="Uma cena de luta 3D no estilo Pacific Rim criada no Blender e animada com o Higgsfield HappyWan"></a><br>
+<b><a href="https://x.com/mattshumer_/status/2129971500069376493">Uma cena de luta 3D no estilo Pacific Rim criada no Blender e animada com o Higgsfield HappyWan</a></b><br>
+<sub>🆕 · <a href="https://x.com/mattshumer_">@mattshumer_</a> · ♥ 2.6k · <a href="https://x.com/mattshumer_/status/2129971500069376493">▶ Vídeo</a></sub><br>
+
 </td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-demos.pt-BR.md">Ver todos os 171 →</a></b></p>
+<p align="center"><b><a href="all/video-demos.pt-BR.md">Ver todos os 172 →</a></b></p>
 
 ## 🤝 Contribuir
 
@@ -986,8 +985,8 @@ Todas as obras pertencem aos criadores. Este repositório só as indexa, com pr�
 
 ## 📰 Novidades
 
+- **2026-12-08**: +4 obras e +1 demos em vídeo.
 - **2026-12-07**: +11 obras e +6 demos em vídeo.
 - **2026-12-04**: +4 obras e +1 demos em vídeo.
 - **2026-12-03**: +5 obras e +0 demos em vídeo.
-- **2026-12-02**: +4 obras e +3 demos em vídeo.
 - **2026-11-10**: Primeira versão: 57 obras + 61 demos em vídeo, cada uma com prévia em GIF.
