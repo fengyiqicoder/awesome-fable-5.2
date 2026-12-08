@@ -42,20 +42,20 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub>Transforme n'importe quel coin de rue en petite ville dessinée à la main qu'on peut faire tourner et explorer, mesurée d'après OpenStreetMap, avec la météo et les saisons du lieu. Réalisé avec Fable 5.2 et GPT-6.2 Astra.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://claude.ai/artifact/CTjrZXVdUgKJ6qJXrvvr28"><img src="../assets/gifs/218.gif" width="100%" alt="Ancient Babylon, 600 BC"></a><br>
-<b><a href="https://claude.ai/artifact/CTjrZXVdUgKJ6qJXrvvr28">Ancient Babylon, 600 BC</a></b><br>
-<sub><a href="https://x.com/literallydenis">@literallydenis</a> · ♥ 1.2k · <a href="https://x.com/literallydenis/status/2120866958790848953">▶ Vidéo</a></sub><br>
-<sub>Babylone reconstruite à partir de documents historiques et de plans qu'il a trouvés lui-même, en 8 heures d'exécution. Promenez-vous librement.</sub><br>
-<sub><a href="https://fablelist.000ooo.ooo/fr/prompts/?w=ancient-babylon-600-bc&ref=gh"><b>✨ Obtenir le prompt</b></a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
 <a href="https://indiranagar-live.vercel.app"><img src="../assets/gifs/024.gif" width="100%" alt="1 km² d'Indiranagar"></a><br>
 <b><a href="https://indiranagar-live.vercel.app">1 km² d'Indiranagar</a></b><br>
 <sub><a href="https://x.com/anshu4321">@anshu4321</a> · ♥ 1.2k · <a href="https://x.com/anshu4321/status/2119938067758772403">▶ Vidéo</a></sub><br>
 <sub>Une tranche 3D vivante de Bangalore à partir de données cartographiques et d'un prompt.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/fr/prompts/?w=1-km2-of-indiranagar&ref=gh"><b>✨ Obtenir le prompt</b></a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://claude.ai/artifact/CTjrZXVdUgKJ6qJXrvvr28"><img src="../assets/gifs/218.gif" width="100%" alt="Ancient Babylon, 600 BC"></a><br>
+<b><a href="https://claude.ai/artifact/CTjrZXVdUgKJ6qJXrvvr28">Ancient Babylon, 600 BC</a></b><br>
+<sub><a href="https://x.com/literallydenis">@literallydenis</a> · ♥ 1.2k · <a href="https://x.com/literallydenis/status/2120866958790848953">▶ Vidéo</a></sub><br>
+<sub>Babylone reconstruite à partir de documents historiques et de plans qu'il a trouvés lui-même, en 8 heures d'exécution. Promenez-vous librement.</sub><br>
+<sub><a href="https://fablelist.000ooo.ooo/fr/prompts/?w=ancient-babylon-600-bc&ref=gh"><b>✨ Obtenir le prompt</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://fable-rome.surge.sh/"><img src="../assets/gifs/136.gif" width="100%" alt="Rome, AD 320"></a><br>
@@ -82,7 +82,7 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="http://exponential.scottsun.io"><img src="../assets/gifs/422.gif" width="100%" alt="Exponential — un vaisseau spatial à la première personne dans le navigateur"></a><br>
 <b><a href="http://exponential.scottsun.io">Exponential — un vaisseau spatial à la première personne dans le navigateur</a></b><br>
-<sub><a href="https://x.com/scottstts">@scottstts</a> · ♥ 809 · <a href="https://x.com/scottstts/status/2126411782411427883">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/scottstts">@scottstts</a> · ♥ 808 · <a href="https://x.com/scottstts/status/2126411782411427883">▶ Vidéo</a></sub><br>
 <sub>Une expérience de vaisseau spatial en 3D à la première personne dont Fable 5.2 a posé les fondations et que neon a continué à peaufiner. Conçue avec WebGPU, un éclairage physique et une acoustique spatiale, elle permet d'explorer un vaisseau photoréaliste complet de l'intérieur.</sub>
 </td>
 <td width="33%" valign="top">
@@ -102,7 +102,7 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://aureliengmz.github.io/cloud-surfing/"><img src="../assets/gifs/468.gif" width="100%" alt="Cloud Surfing"></a><br>
 <b><a href="https://aureliengmz.github.io/cloud-surfing/">Cloud Surfing</a></b><br>
-<sub>🆕 · <a href="https://x.com/Aurelien_Gz">@Aurelien_Gz</a> · ♥ 556 · <a href="https://x.com/Aurelien_Gz/status/2128890930107208027">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Aurelien_Gz">@Aurelien_Gz</a> · ♥ 557 · <a href="https://x.com/Aurelien_Gz/status/2128890930107208027">▶ Vidéo</a></sub><br>
 <sub>Une expérience open source où l'on surfe sur une mer de nuages, faite avec Fable 5.2. Tourne dans le navigateur.</sub><br>
 <sub><a href="https://github.com/Aureliengmz/cloud-surfing">Code source</a></sub>
 </td>
@@ -154,7 +154,7 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://opengame.io/@ball-zee/a-journey"><img src="../assets/gifs/441.gif" width="100%" alt="A Journey — un monde à surfer à l'intérieur d'un cylindre d'O'Neill"></a><br>
 <b><a href="https://opengame.io/@ball-zee/a-journey">A Journey — un monde à surfer à l'intérieur d'un cylindre d'O'Neill</a></b><br>
-<sub><a href="https://x.com/KaladinOG">@KaladinOG</a> · ♥ 244 · <a href="https://x.com/KaladinOG/status/2127480224874889592">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/KaladinOG">@KaladinOG</a> · ♥ 245 · <a href="https://x.com/KaladinOG/status/2127480224874889592">▶ Vidéo</a></sub><br>
 <sub>Explorez désert, neige et prairies sur la paroi intérieure d'un cylindre d'O'Neill, en planche ou en jetpack. three.js + WebGPU, réalisé avec Claude Fable 5.2 en quelques jours.</sub>
 </td>
 </tr>
@@ -214,7 +214,7 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://github.com/SamG-Coder/SmartCore"><img src="../assets/gifs/470.gif" width="100%" alt="SmartCore — une pelouse et des nuages volumétriques à partir de photos"></a><br>
 <b><a href="https://github.com/SamG-Coder/SmartCore">SmartCore — une pelouse et des nuages volumétriques à partir de photos</a></b><br>
-<sub>🆕 · <a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 169 · <a href="https://x.com/SamGCoder/status/2129507103144652938">Publication</a></sub><br>
+<sub>🆕 · <a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 171 · <a href="https://x.com/SamGCoder/status/2129507103144652938">Publication</a></sub><br>
 <sub>L'auteur a photographié le ciel et l'herbe, puis a demandé à Fable 5.2 de les rendre de façon procédurale en C# et Vulkan : une pelouse qui pousse brin par brin sous des nuages volumétriques. Code source complet inclus.</sub>
 </td>
 <td width="33%" valign="top">

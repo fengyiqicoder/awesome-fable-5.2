@@ -42,20 +42,20 @@
 <sub>どんな街角も、くるくる回して歩き回れる手描きの小さな街に。OpenStreetMap の実測データに、その土地の天気と季節つき。Fable 5.2 と GPT-6.2 Astra で制作。</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://claude.ai/artifact/CTjrZXVdUgKJ6qJXrvvr28"><img src="../assets/gifs/218.gif" width="100%" alt="Ancient Babylon, 600 BC"></a><br>
-<b><a href="https://claude.ai/artifact/CTjrZXVdUgKJ6qJXrvvr28">Ancient Babylon, 600 BC</a></b><br>
-<sub><a href="https://x.com/literallydenis">@literallydenis</a> · ♥ 1.2k · <a href="https://x.com/literallydenis/status/2120866958790848953">▶ 動画</a></sub><br>
-<sub>8 時間の実行中に自分で見つけた歴史資料と図面から再現したバビロン。自由に歩き回れる。</sub><br>
-<sub><a href="https://fablelist.000ooo.ooo/ja/prompts/?w=ancient-babylon-600-bc&ref=gh"><b>✨ プロンプトを入手</b></a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
 <a href="https://indiranagar-live.vercel.app"><img src="../assets/gifs/024.gif" width="100%" alt="インディラナガル 1 km²"></a><br>
 <b><a href="https://indiranagar-live.vercel.app">インディラナガル 1 km²</a></b><br>
 <sub><a href="https://x.com/anshu4321">@anshu4321</a> · ♥ 1.2k · <a href="https://x.com/anshu4321/status/2119938067758772403">▶ 動画</a></sub><br>
 <sub>地図データと 1 つのプロンプトから作った、ベンガルールのライブ 3D 断面。</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ja/prompts/?w=1-km2-of-indiranagar&ref=gh"><b>✨ プロンプトを入手</b></a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://claude.ai/artifact/CTjrZXVdUgKJ6qJXrvvr28"><img src="../assets/gifs/218.gif" width="100%" alt="Ancient Babylon, 600 BC"></a><br>
+<b><a href="https://claude.ai/artifact/CTjrZXVdUgKJ6qJXrvvr28">Ancient Babylon, 600 BC</a></b><br>
+<sub><a href="https://x.com/literallydenis">@literallydenis</a> · ♥ 1.2k · <a href="https://x.com/literallydenis/status/2120866958790848953">▶ 動画</a></sub><br>
+<sub>8 時間の実行中に自分で見つけた歴史資料と図面から再現したバビロン。自由に歩き回れる。</sub><br>
+<sub><a href="https://fablelist.000ooo.ooo/ja/prompts/?w=ancient-babylon-600-bc&ref=gh"><b>✨ プロンプトを入手</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://fable-rome.surge.sh/"><img src="../assets/gifs/136.gif" width="100%" alt="Rome, AD 320"></a><br>
@@ -82,7 +82,7 @@
 <td width="33%" valign="top">
 <a href="http://exponential.scottsun.io"><img src="../assets/gifs/422.gif" width="100%" alt="Exponential — ブラウザで動く一人称視点の宇宙船"></a><br>
 <b><a href="http://exponential.scottsun.io">Exponential — ブラウザで動く一人称視点の宇宙船</a></b><br>
-<sub><a href="https://x.com/scottstts">@scottstts</a> · ♥ 809 · <a href="https://x.com/scottstts/status/2126411782411427883">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/scottstts">@scottstts</a> · ♥ 808 · <a href="https://x.com/scottstts/status/2126411782411427883">▶ 動画</a></sub><br>
 <sub>Fable 5.2 が土台を作り、neon で磨き続けた一人称視点の 3D 宇宙船体験。WebGPU、物理ベースのライティング、空間音響で作られ、完全なフォトリアルな宇宙船を内側から隅々まで探索できる。</sub>
 </td>
 <td width="33%" valign="top">
@@ -102,7 +102,7 @@
 <td width="33%" valign="top">
 <a href="https://aureliengmz.github.io/cloud-surfing/"><img src="../assets/gifs/468.gif" width="100%" alt="Cloud Surfing"></a><br>
 <b><a href="https://aureliengmz.github.io/cloud-surfing/">Cloud Surfing</a></b><br>
-<sub>🆕 · <a href="https://x.com/Aurelien_Gz">@Aurelien_Gz</a> · ♥ 556 · <a href="https://x.com/Aurelien_Gz/status/2128890930107208027">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Aurelien_Gz">@Aurelien_Gz</a> · ♥ 557 · <a href="https://x.com/Aurelien_Gz/status/2128890930107208027">▶ 動画</a></sub><br>
 <sub>雲の海をサーフィンするオープンソースの実験作品。Fable 5.2 製で、ブラウザで動きます。</sub><br>
 <sub><a href="https://github.com/Aureliengmz/cloud-surfing">ソースコード</a></sub>
 </td>
@@ -154,7 +154,7 @@
 <td width="33%" valign="top">
 <a href="https://opengame.io/@ball-zee/a-journey"><img src="../assets/gifs/441.gif" width="100%" alt="A Journey — オニール・シリンダーの中をサーフできる世界"></a><br>
 <b><a href="https://opengame.io/@ball-zee/a-journey">A Journey — オニール・シリンダーの中をサーフできる世界</a></b><br>
-<sub><a href="https://x.com/KaladinOG">@KaladinOG</a> · ♥ 244 · <a href="https://x.com/KaladinOG/status/2127480224874889592">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/KaladinOG">@KaladinOG</a> · ♥ 245 · <a href="https://x.com/KaladinOG/status/2127480224874889592">▶ 動画</a></sub><br>
 <sub>オニール・シリンダーの内側に広がる砂漠、雪原、草原を、ボードやジェットパックで探索する。three.js + WebGPU、Claude Fable 5.2 で数日かけて制作。</sub>
 </td>
 </tr>
@@ -214,7 +214,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/SamG-Coder/SmartCore"><img src="../assets/gifs/470.gif" width="100%" alt="SmartCore — 写真から生まれた芝生と体積雲"></a><br>
 <b><a href="https://github.com/SamG-Coder/SmartCore">SmartCore — 写真から生まれた芝生と体積雲</a></b><br>
-<sub>🆕 · <a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 169 · <a href="https://x.com/SamGCoder/status/2129507103144652938">投稿</a></sub><br>
+<sub>🆕 · <a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 171 · <a href="https://x.com/SamGCoder/status/2129507103144652938">投稿</a></sub><br>
 <sub>作者が撮った空と芝生の写真をもとに、Fable 5.2 が C# と Vulkan で手続き的にレンダリング。一本ずつ生えた芝生の上に体積雲が浮かびます。ソースコード付き。</sub>
 </td>
 <td width="33%" valign="top">

@@ -42,20 +42,20 @@
 <sub>把任意一个街角变成能转着看的手绘小城：按 OpenStreetMap 实测，带当地的天气和四季，有阿姆斯特丹、上海、京都、新加坡等；Fable 5.2 和 GPT-6.2 Astra 一起做</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://claude.ai/artifact/CTjrZXVdUgKJ6qJXrvvr28"><img src="../assets/gifs/218.gif" width="100%" alt="Ancient Babylon 古巴比伦城"></a><br>
-<b><a href="https://claude.ai/artifact/CTjrZXVdUgKJ6qJXrvvr28">Ancient Babylon 古巴比伦城</a></b><br>
-<sub><a href="https://x.com/literallydenis">@literallydenis</a> · ♥ 1.2k · <a href="https://x.com/literallydenis/status/2120866958790848953">▶ 视频</a></sub><br>
-<sub>公元前 600 年的巴比伦，它自己查史料和建筑图纸，跑了 8 小时，能自由逛</sub><br>
-<sub><a href="https://fablelist.000ooo.ooo/zh/prompts/?w=ancient-babylon-600-bc&ref=gh"><b>✨ 获取提示词</b></a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
 <a href="https://indiranagar-live.vercel.app"><img src="../assets/gifs/024.gif" width="100%" alt="印度班加罗尔 Indiranagar 1 平方公里"></a><br>
 <b><a href="https://indiranagar-live.vercel.app">印度班加罗尔 Indiranagar 1 平方公里</a></b><br>
 <sub><a href="https://x.com/anshu4321">@anshu4321</a> · ♥ 1.2k · <a href="https://x.com/anshu4321/status/2119938067758772403">▶ 视频</a></sub><br>
 <sub>用他们的地图数据 + 一条提示词</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/zh/prompts/?w=1-km2-of-indiranagar&ref=gh"><b>✨ 获取提示词</b></a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://claude.ai/artifact/CTjrZXVdUgKJ6qJXrvvr28"><img src="../assets/gifs/218.gif" width="100%" alt="Ancient Babylon 古巴比伦城"></a><br>
+<b><a href="https://claude.ai/artifact/CTjrZXVdUgKJ6qJXrvvr28">Ancient Babylon 古巴比伦城</a></b><br>
+<sub><a href="https://x.com/literallydenis">@literallydenis</a> · ♥ 1.2k · <a href="https://x.com/literallydenis/status/2120866958790848953">▶ 视频</a></sub><br>
+<sub>公元前 600 年的巴比伦，它自己查史料和建筑图纸，跑了 8 小时，能自由逛</sub><br>
+<sub><a href="https://fablelist.000ooo.ooo/zh/prompts/?w=ancient-babylon-600-bc&ref=gh"><b>✨ 获取提示词</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://fable-rome.surge.sh/"><img src="../assets/gifs/136.gif" width="100%" alt="Rome, AD 320 古罗马"></a><br>
@@ -82,7 +82,7 @@
 <td width="33%" valign="top">
 <a href="http://exponential.scottsun.io"><img src="../assets/gifs/422.gif" width="100%" alt="Exponential 第一人称飞船"></a><br>
 <b><a href="http://exponential.scottsun.io">Exponential 第一人称飞船</a></b><br>
-<sub><a href="https://x.com/scottstts">@scottstts</a> · ♥ 809 · <a href="https://x.com/scottstts/status/2126411782411427883">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/scottstts">@scottstts</a> · ♥ 808 · <a href="https://x.com/scottstts/status/2126411782411427883">▶ 视频</a></sub><br>
 <sub>Fable 5.2 打底、再用 neon 持续打磨的第一人称 3D 飞船体验，基于 WebGPU、物理光照和空间音效；在浏览器里从内到外探索一艘完整的飞船</sub>
 </td>
 <td width="33%" valign="top">
@@ -102,7 +102,7 @@
 <td width="33%" valign="top">
 <a href="https://aureliengmz.github.io/cloud-surfing/"><img src="../assets/gifs/468.gif" width="100%" alt="Cloud Surfing 在云海上冲浪"></a><br>
 <b><a href="https://aureliengmz.github.io/cloud-surfing/">Cloud Surfing 在云海上冲浪</a></b><br>
-<sub>🆕 · <a href="https://x.com/Aurelien_Gz">@Aurelien_Gz</a> · ♥ 556 · <a href="https://x.com/Aurelien_Gz/status/2128890930107208027">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Aurelien_Gz">@Aurelien_Gz</a> · ♥ 557 · <a href="https://x.com/Aurelien_Gz/status/2128890930107208027">▶ 视频</a></sub><br>
 <sub>用 Fable 5.2 做的云上冲浪实验，浏览器里能玩，已开源</sub><br>
 <sub><a href="https://github.com/Aureliengmz/cloud-surfing">源码</a></sub>
 </td>
@@ -154,7 +154,7 @@
 <td width="33%" valign="top">
 <a href="https://opengame.io/@ball-zee/a-journey"><img src="../assets/gifs/441.gif" width="100%" alt="A Journey 奥尼尔圆筒里的冲浪世界"></a><br>
 <b><a href="https://opengame.io/@ball-zee/a-journey">A Journey 奥尼尔圆筒里的冲浪世界</a></b><br>
-<sub><a href="https://x.com/KaladinOG">@KaladinOG</a> · ♥ 244 · <a href="https://x.com/KaladinOG/status/2127480224874889592">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/KaladinOG">@KaladinOG</a> · ♥ 245 · <a href="https://x.com/KaladinOG/status/2127480224874889592">▶ 视频</a></sub><br>
 <sub>在奥尼尔圆筒太空殖民地内壁上滑行探索：沙漠、雪地和草甸，可以踩滑板也可以背喷气背包；three.js + WebGPU，几天里用 Fable 5.2 做的</sub>
 </td>
 </tr>
@@ -214,7 +214,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/SamG-Coder/SmartCore"><img src="../assets/gifs/470.gif" width="100%" alt="SmartCore 照着自拍天空长出来的草地和体积云"></a><br>
 <b><a href="https://github.com/SamG-Coder/SmartCore">SmartCore 照着自拍天空长出来的草地和体积云</a></b><br>
-<sub>🆕 · <a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 169 · <a href="https://x.com/SamGCoder/status/2129507103144652938">原帖</a></sub><br>
+<sub>🆕 · <a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 171 · <a href="https://x.com/SamGCoder/status/2129507103144652938">原帖</a></sub><br>
 <sub>作者拍了几张天空和草地的照片，让 Fable 5.2 用 C# / Vulkan 程序化渲染出来：一根根长出来的草地，上面是体积云，附完整源码</sub>
 </td>
 <td width="33%" valign="top">

@@ -22,7 +22,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/moritzkremb/robovac-pov"><img src="../assets/gifs/334.gif" width="100%" alt="Robovac POV：掃地機器人視角的寫實短片"></a><br>
 <b><a href="https://github.com/moritzkremb/robovac-pov">Robovac POV：掃地機器人視角的寫實短片</a></b><br>
-<sub><a href="https://x.com/moritzkremb">@moritzkremb</a> · ♥ 465 · <a href="https://x.com/moritzkremb/status/2122702891819377117">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/moritzkremb">@moritzkremb</a> · ♥ 464 · <a href="https://x.com/moritzkremb/status/2122702891819377117">▶ 影片</a></sub><br>
 <sub>一支只用程式碼做出的 53 秒短片：用 C++ 寫的世界、自製 GPU 路徑追蹤器、模擬對焦、動態模糊與顆粒的鏡頭、約 900,000 根纖維的地毯，聲音以 Python 合成。</sub>
 </td>
 </tr>
@@ -58,7 +58,7 @@
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/Ri6CzrAWoVdyGTTrpwMW44"><img src="../assets/gifs/434.gif" width="100%" alt="Momotaro — 不用影片生成的動畫風短片"></a><br>
 <b><a href="https://claude.ai/artifact/Ri6CzrAWoVdyGTTrpwMW44">Momotaro — 不用影片生成的動畫風短片</a></b><br>
-<sub><a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 327 · <a href="https://x.com/nakazakifam/status/2126487354131275887">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 326 · <a href="https://x.com/nakazakifam/status/2126487354131275887">▶ 影片</a></sub><br>
 <sub>用多個場景講述桃太郎故事的動畫風短片，完全沒用影片生成 AI。背景以 3D 搭建，賽璐璐圖層擺在空間中，火焰、蒸氣和光都用程式碼繪製。使用 Claude Code（Opus 5.5 / Fable 5.2）和 three.js 製作。</sub>
 </td>
 <td width="33%" valign="top">
@@ -122,7 +122,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/apekshik/blade-runner-2099-spinner"><img src="../assets/gifs/435.gif" width="100%" alt="Blade Runner 2099 飛行車升空鏡頭"></a><br>
 <b><a href="https://github.com/apekshik/blade-runner-2099-spinner">Blade Runner 2099 飛行車升空鏡頭</a></b><br>
-<sub><a href="https://x.com/apekshik">@apekshik</a> · ♥ 86 · <a href="https://x.com/apekshik/status/2126822608821977472">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/apekshik">@apekshik</a> · ♥ 87 · <a href="https://x.com/apekshik/status/2126822608821977472">▶ 影片</a></sub><br>
 <sub>Blade Runner 2099 升空鏡頭背後的一切，以 MIT 授權開源：為車和街道建模的 Blender Python、Houdini Pyro 噴流與煙霧、算圖與合成腳本，以及七層音效混音。由 Claude Code 裡的 Fable 寫成。</sub>
 </td>
 <td width="33%" valign="top">
