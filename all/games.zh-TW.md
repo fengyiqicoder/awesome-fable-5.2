@@ -1,4 +1,4 @@
-# 🎮 遊戲 · 全部 143 個
+# 🎮 遊戲 · 全部 144 個
 
 [← 回到首頁](../README.zh-TW.md) · [English](games.md) · [简体中文](games.zh-CN.md) · **繁體中文** · [日本語](games.ja.md) · [한국어](games.ko.md) · [Español](games.es.md) · [Português](games.pt-BR.md) · [Français](games.fr.md) · [Deutsch](games.de.md) · [Русский](games.ru.md)
 
@@ -171,30 +171,30 @@
 <sub><a href="https://github.com/yaoderek/littlecity.io">原始碼</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://gtashenzhen.com"><img src="../assets/gifs/377.gif" width="100%" alt="GTA Shenzhen"></a><br>
-<b><a href="https://gtashenzhen.com">GTA Shenzhen</a></b><br>
-<sub><a href="https://x.com/KinGao476942">@KinGao476942</a> · ♥ 1.0k · <a href="https://x.com/KinGao476942/status/2123967104601014521">▶ 影片</a></sub><br>
-<sub>用 OpenStreetMap 資料建出的深圳全城：83,182 棟樓、62,088 條路。可以在天上飛、落地開車、搜尋任何地點，晚上還能啟動全城燈光秀。用 Fable 5.2 和 Tripo 三天做成。</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://kevintngo.github.io/hollowcore/"><img src="../assets/gifs/467.gif" width="100%" alt="HOLLOWCORE — 動漫風彈幕射擊"></a><br>
 <b><a href="https://kevintngo.github.io/hollowcore/">HOLLOWCORE — 動漫風彈幕射擊</a></b><br>
 <sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 1.0k · <a href="https://x.com/kevin_t_ngo/status/2129620714445844975">▶ 影片</a></sub><br>
 <sub>用 fal 和 Fable 5.2 做的動漫風彈幕射擊，關卡程序生成，每一局都不一樣，瀏覽器直接玩。</sub><br>
 <sub><a href="https://github.com/kevintngo/hollowcore">原始碼</a></sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://gtashenzhen.com"><img src="../assets/gifs/377.gif" width="100%" alt="GTA Shenzhen"></a><br>
+<b><a href="https://gtashenzhen.com">GTA Shenzhen</a></b><br>
+<sub><a href="https://x.com/KinGao476942">@KinGao476942</a> · ♥ 1.0k · <a href="https://x.com/KinGao476942/status/2123967104601014521">▶ 影片</a></sub><br>
+<sub>用 OpenStreetMap 資料建出的深圳全城：83,182 棟樓、62,088 條路。可以在天上飛、落地開車、搜尋任何地點，晚上還能啟動全城燈光秀。用 Fable 5.2 和 Tripo 三天做成。</sub>
+</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <a href="https://thaxnay.com/ramayana/"><img src="../assets/gifs/389.gif" width="100%" alt="Ramayana: The Sacred Fires"></a><br>
 <b><a href="https://thaxnay.com/ramayana/">Ramayana: The Sacred Fires</a></b><br>
-<sub><a href="https://x.com/Thaxnay">@Thaxnay</a> · ♥ 981 · <a href="https://x.com/Thaxnay/status/2124574054296219939">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/Thaxnay">@Thaxnay</a> · ♥ 982 · <a href="https://x.com/Thaxnay/status/2124574054296219939">▶ 影片</a></sub><br>
 <sub>第三人稱動作冒險遊戲：扮演羅摩穿越開闊的山谷，守護仙人、尋找隱藏的祕密。電腦和手機的瀏覽器都能玩。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://noclipepe.pages.dev/chase"><img src="../assets/gifs/406.gif" width="100%" alt="Red Clay Chase — 紅土路上的警匪追車"></a><br>
 <b><a href="https://noclipepe.pages.dev/chase">Red Clay Chase — 紅土路上的警匪追車</a></b><br>
-<sub><a href="https://x.com/noclipepe">@noclipepe</a> · ♥ 871 · <a href="https://x.com/noclipepe/status/2124805085393813586">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/noclipepe">@noclipepe</a> · ♥ 872 · <a href="https://x.com/noclipepe/status/2124805085393813586">▶ 影片</a></sub><br>
 <sub>GTA 風格的警匪追車，瀏覽器打開就能玩。沒用遊戲引擎，也沒用任何素材。作者說 Fable 5.2 花了 2.5 小時、115 美元。</sub><br>
 <sub><a href="https://github.com/noclipepe/red-clay-chase">原始碼</a></sub>
 </td>
@@ -224,23 +224,23 @@
 <td width="33%" valign="top">
 <a href="https://www.spawn.co/@mattshumer/voxel-engine"><img src="../assets/gifs/004.gif" width="100%" alt="Voxel Engine"></a><br>
 <b><a href="https://www.spawn.co/@mattshumer/voxel-engine">Voxel Engine</a></b><br>
-<sub><a href="https://x.com/mattshumer_">@mattshumer_</a> · ♥ 746 · <a href="https://x.com/mattshumer_/status/2119870965106483384">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/mattshumer_">@mattshumer_</a> · ♥ 747 · <a href="https://x.com/mattshumer_/status/2119870965106483384">▶ 影片</a></sub><br>
 <sub>僅用一則提示打造。請開聲音。</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/zh-tw/prompts/?w=voxel-engine&ref=gh"><b>✨ 取得提示詞</b></a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://tesana.com/game/ebb"><img src="../assets/gifs/379.gif" width="100%" alt="EBB — 會變形的水滴平台遊戲"></a><br>
-<b><a href="https://tesana.com/game/ebb">EBB — 會變形的水滴平台遊戲</a></b><br>
-<sub><a href="https://x.com/Rubzem">@Rubzem</a> · ♥ 700 · <a href="https://x.com/Rubzem/status/2124142554371502140">▶ 影片</a></sub><br>
-<sub>一款物理平台遊戲，你扮演一團水，靠融化、結冰和漂浮來解謎。完全程序化生成，190 KB，一小時做完。</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://aphelion.pplx.app"><img src="../assets/gifs/439.gif" width="100%" alt="Aphelion Station — 受 Quake 3 啟發的競技場射擊遊戲"></a><br>
 <b><a href="https://aphelion.pplx.app">Aphelion Station — 受 Quake 3 啟發的競技場射擊遊戲</a></b><br>
 <sub><a href="https://x.com/AravSrinivas">@AravSrinivas</a> · ♥ 700 · <a href="https://x.com/AravSrinivas/status/2127435993674641499">▶ 影片</a></sub><br>
 <sub>瀏覽器競技場射擊：在太空站裡一路打倒武裝守衛，殺到露天甲板，有四種能量武器。電漿彈、軌道砲光束、火箭尾跡、電弧閃電和發光的焦痕全是即時著色器。在 Perplexity 的多 Agent 模式下製作，Fable 5.2 擔任總指揮、Gemini Neon 擔任子 Agent，花費約 $1240。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://tesana.com/game/ebb"><img src="../assets/gifs/379.gif" width="100%" alt="EBB — 會變形的水滴平台遊戲"></a><br>
+<b><a href="https://tesana.com/game/ebb">EBB — 會變形的水滴平台遊戲</a></b><br>
+<sub><a href="https://x.com/Rubzem">@Rubzem</a> · ♥ 699 · <a href="https://x.com/Rubzem/status/2124142554371502140">▶ 影片</a></sub><br>
+<sub>一款物理平台遊戲，你扮演一團水，靠融化、結冰和漂浮來解謎。完全程序化生成，190 KB，一小時做完。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://patch.gg/blendi/patchwork-quilt"><img src="../assets/gifs/190.gif" width="100%" alt="Patchwork Quilt"></a><br>
@@ -254,7 +254,7 @@
 <td width="33%" valign="top">
 <a href="https://kevintngo.github.io/last-lantern/"><img src="../assets/gifs/459.gif" width="100%" alt="The Last Lantern — 90 年代卡通風塔防遊戲"></a><br>
 <b><a href="https://kevintngo.github.io/last-lantern/">The Last Lantern — 90 年代卡通風塔防遊戲</a></b><br>
-<sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 639 · <a href="https://x.com/kevin_t_ngo/status/2128480691809890782">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 640 · <a href="https://x.com/kevin_t_ngo/status/2128480691809890782">▶ 影片</a></sub><br>
 <sub>看起來像 90 年代卡通的塔防遊戲，瀏覽器裡就能玩。用 fal 和 Fable 5.2 製作，提示詞公開在倉庫裡。</sub><br>
 <sub><a href="https://github.com/kevintngo/last-lantern">原始碼</a></sub>
 </td>
@@ -309,7 +309,7 @@
 <td width="33%" valign="top">
 <a href="https://crashterra.vercel.app"><img src="../assets/gifs/461.gif" width="100%" alt="CRASHTERRA — 一句提示詞做出的外星求生射擊"></a><br>
 <b><a href="https://crashterra.vercel.app">CRASHTERRA — 一句提示詞做出的外星求生射擊</a></b><br>
-<sub><a href="https://x.com/iamchuck504">@iamchuck504</a> · ♥ 424 · <a href="https://x.com/iamchuck504/status/2128353925380080013">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/iamchuck504">@iamchuck504</a> · ♥ 425 · <a href="https://x.com/iamchuck504/status/2128353925380080013">▶ 影片</a></sub><br>
 <sub>一款風格化的第一人稱射擊遊戲，講的是墜毀在外星球後求生，用一句提示詞花 2 小時 40 分鐘做成。地形、飛船、怪物、武器、音樂和音效全部用程式碼生成，沒有任何素材檔案。由 Fable 5.2 統籌，Opus 5.5 和 Astra 6.2 一起協作。</sub>
 </td>
 </tr>
@@ -363,7 +363,7 @@
 <td width="33%" valign="top">
 <a href="https://lauramionel.github.io/cayley-flight-simulator/"><img src="../assets/gifs/198.gif" width="100%" alt="Cayley 飛行模擬器"></a><br>
 <b><a href="https://lauramionel.github.io/cayley-flight-simulator/">Cayley 飛行模擬器</a></b><br>
-<sub><a href="https://x.com/lionel_mora">@lionel_mora</a> · ♥ 299 · <a href="https://x.com/lionel_mora/status/2120554787812860294">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/lionel_mora">@lionel_mora</a> · ♥ 298 · <a href="https://x.com/lionel_mora/status/2120554787812860294">▶ 影片</a></sub><br>
 <sub>一夜一次到位：真實的機翼物理，分別計算機翼各部位的升力與阻力。</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/zh-tw/prompts/?w=cayley-flight-simulator&ref=gh"><b>✨ 取得提示詞</b></a></sub>
 </td>
@@ -451,7 +451,7 @@
 <td width="33%" valign="top">
 <a href="https://spawn.co/@robot/frontline-warfare-deathmatch"><img src="../assets/gifs/012.gif" width="100%" alt="Frontline Warfare Deathmatch"></a><br>
 <b><a href="https://spawn.co/@robot/frontline-warfare-deathmatch">Frontline Warfare Deathmatch</a></b><br>
-<sub><a href="https://x.com/alightinastorm">@alightinastorm</a> · ♥ 162 · <a href="https://x.com/alightinastorm/status/2120020469487440210">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/alightinastorm">@alightinastorm</a> · ♥ 161 · <a href="https://x.com/alightinastorm/status/2120020469487440210">▶ 影片</a></sub><br>
 <sub>瀏覽器中的《決勝時刻》風格射擊遊戲。</sub>
 </td>
 <td width="33%" valign="top">
@@ -480,7 +480,7 @@
 <td width="33%" valign="top">
 <a href="https://patch.gg/play/blendi/kickoff"><img src="../assets/gifs/418.gif" width="100%" alt="KICKOFF — 跑在瀏覽器裡的火箭聯盟"></a><br>
 <b><a href="https://patch.gg/play/blendi/kickoff">KICKOFF — 跑在瀏覽器裡的火箭聯盟</a></b><br>
-<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 148 · <a href="https://x.com/BlendiByl/status/2126219474768740761">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 149 · <a href="https://x.com/BlendiByl/status/2126219474768740761">▶ 影片</a></sub><br>
 <sub>用 Fable 5.2 做的火箭聯盟式足球車遊戲，跑在瀏覽器裡，手感做得很足，而且開源。</sub>
 </td>
 <td width="33%" valign="top">
@@ -914,6 +914,12 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://www.spawn.co/@abbidabbi/skein"><img src="../assets/gifs/488.gif" width="100%" alt="SKEIN — 瀏覽器裡的動作戰鬥小型 MMO"></a><br>
+<b><a href="https://www.spawn.co/@abbidabbi/skein">SKEIN — 瀏覽器裡的動作戰鬥小型 MMO</a></b><br>
+<sub>🆕 · <a href="https://x.com/Pumpnasterr">@Pumpnasterr</a> · ♥ 15 · <a href="https://x.com/Pumpnasterr/status/2130134186958668208">▶ 影片</a></sub><br>
+<sub>作者在 Spawn 7 裡用 Fable 5.2 每天做 10 小時：500 多件可換裝備、連招戰鬥、親手寫的劇情任務，兩個種族爭奪一個破碎的世界。已開放搶先體驗。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://maple-run-fable.vercel.app"><img src="../assets/gifs/395.gif" width="100%" alt="Maple Run"></a><br>
 <b><a href="https://maple-run-fable.vercel.app">Maple Run</a></b><br>
 <sub><a href="https://x.com/nan_in_space">@nan_in_space</a> · ♥ 14 · <a href="https://x.com/nan_in_space/status/2125041219244015900">▶ 影片</a></sub><br>
@@ -927,14 +933,14 @@
 <sub>2D 格鬥遊戲，有生成的配音與音效、遊玩紀錄和重播。</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/zh-tw/prompts/?w=ignition-fighting-game&ref=gh"><b>✨ 取得提示詞</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://shinygen.ai/godot_html/lighthouse_storm.html"><img src="../assets/gifs/460.gif" width="100%" alt="Last Light — 單一 HTML 檔裡的 Godot 遊戲"></a><br>
 <b><a href="https://shinygen.ai/godot_html/lighthouse_storm.html">Last Light — 單一 HTML 檔裡的 Godot 遊戲</a></b><br>
 <sub><a href="https://x.com/davidpwalter">@davidpwalter</a> · ♥ 13 · <a href="https://x.com/davidpwalter/status/2127466185021411421">▶ 影片</a></sub><br>
 <sub>把 Godot 遊戲塞進一個 HTML 檔：WebGPU 渲染、WebGL 備援，下載約 10MB，gdscript 直接寫在頁面裡。這份約 1,300 行的檔案由 Fable 5.2 寫成。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://silicon-seduction.vercel.app/"><img src="../assets/gifs/019.gif" width="100%" alt="Silicon Seduction"></a><br>
 <b><a href="https://silicon-seduction.vercel.app/">Silicon Seduction</a></b><br>
@@ -949,6 +955,8 @@
 <sub>扮演神明，引導小圓點走向光明。</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/zh-tw/prompts/?w=handful-island-god&ref=gh"><b>✨ 取得提示詞</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://wavedash.com/games/reef-dive"><img src="../assets/gifs/252.gif" width="100%" alt="Reef Dive"></a><br>
 <b><a href="https://wavedash.com/games/reef-dive">Reef Dive</a></b><br>
@@ -956,14 +964,20 @@
 <sub>作者把這款 three.js 潛水遊戲交給 Fable 5.2 一天，讓它變得像規模大得多的遊戲。</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/zh-tw/prompts/?w=reef-dive&ref=gh"><b>✨ 取得提示詞</b></a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://aashishgtbit.github.io/PaletteRider/"><img src="../assets/gifs/275.gif" width="100%" alt="PaletteRider — 騎車穿越名畫"></a><br>
 <b><a href="https://aashishgtbit.github.io/PaletteRider/">PaletteRider — 騎車穿越名畫</a></b><br>
 <sub><a href="https://x.com/Aashish_Tiwari_">@Aashish_Tiwari_</a> · ♥ 10 · <a href="https://x.com/Aashish_Tiwari_/status/2120963463610880150">▶ 影片</a></sub><br>
 <sub>騎著腳踏車穿過克利《城堡與太陽》和梵谷《夜間露天咖啡座》裡的城市；音樂也是 Fable 5.2 做的。</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://snowrealm.yivano.com"><img src="../assets/gifs/486.gif" width="100%" alt="Snow Realm — 3D 聖誕小鎮"></a><br>
+<b><a href="https://snowrealm.yivano.com">Snow Realm — 3D 聖誕小鎮</a></b><br>
+<sub>🆕 · <a href="https://x.com/yanchuanlab">@yanchuanlab</a> · ♥ 10 · <a href="https://x.com/yanchuanlab/status/2129932310640574687">▶ 影片</a></sub><br>
+<sub>坐著麋鹿雪橇飛過極光下的雪谷，看一場煙火秀，再把一句祝福變成煙火送給朋友。用 Fable 5.2 和 Gemini Neon 花 12 天做成。</sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://napolehim.com"><img src="../assets/gifs/360.gif" width="100%" alt="Napoleon x Locke"></a><br>
 <b><a href="https://napolehim.com">Napoleon x Locke</a></b><br>
@@ -976,20 +990,14 @@
 <sub><a href="https://x.com/MartinaBuilds">@MartinaBuilds</a> · ♥ 9 · <a href="https://x.com/MartinaBuilds/status/2123424275462053893">▶ 影片</a></sub><br>
 <sub>用懸疑故事學英文的互動遊戲：任何單字點兩下就能查，句子可以翻譯，讀完再闖閱讀測驗。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://playgeopin.netlify.app/"><img src="../assets/gifs/474.gif" width="100%" alt="GeoPin — 每日地理小遊戲"></a><br>
 <b><a href="https://playgeopin.netlify.app/">GeoPin — 每日地理小遊戲</a></b><br>
 <sub>🆕 · <a href="https://x.com/devteamdrew">@devteamdrew</a> · ♥ 9 · <a href="https://x.com/devteamdrew/status/2128545012103418067">▶ 影片</a></sub><br>
 <sub>每天在地圖上釘出 10 個城市和國家，最高 10,000 分。用 Fable 5.2 製作，架在 Netlify 上。</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://snowrealm.yivano.com"><img src="../assets/gifs/486.gif" width="100%" alt="Snow Realm — 3D 聖誕小鎮"></a><br>
-<b><a href="https://snowrealm.yivano.com">Snow Realm — 3D 聖誕小鎮</a></b><br>
-<sub>🆕 · <a href="https://x.com/yanchuanlab">@yanchuanlab</a> · ♥ 8 · <a href="https://x.com/yanchuanlab/status/2129932310640574687">▶ 影片</a></sub><br>
-<sub>坐著麋鹿雪橇飛過極光下的雪谷，看一場煙火秀，再把一句祝福變成煙火送給朋友。用 Fable 5.2 和 Gemini Neon 花 12 天做成。</sub>
-</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://www.aigameshare.com/games/great-wave-off-kanagawa?play=1&mode=fullscreen"><img src="../assets/gifs/235.gif" width="100%" alt="Great Wave"></a><br>
 <b><a href="https://www.aigameshare.com/games/great-wave-off-kanagawa?play=1&mode=fullscreen">Great Wave</a></b><br>
@@ -997,8 +1005,6 @@
 <sub>衝進北齋的《神奈川沖浪裏》，划過風神與雷神，朝富士山前進。</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/zh-tw/prompts/?w=great-wave&ref=gh"><b>✨ 取得提示詞</b></a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://bistroschool.app/"><img src="../assets/gifs/375.gif" width="100%" alt="Bistro School"></a><br>
 <b><a href="https://bistroschool.app/">Bistro School</a></b><br>
@@ -1011,6 +1017,8 @@
 <sub><a href="https://x.com/Raynos">@Raynos</a> · ♥ 7 · <a href="https://x.com/Raynos/status/2126017168613466409">▶ 影片</a></sub><br>
 <sub>Fable 5.2 一次成型的全新 MMO，約 18 小時、70 個子 Agent、約 60 小時 Fable 加 40 小時 Opus 的 Agent 工時做出來；瀏覽器裡直接玩。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/DLnFodkTwvawCNwurDmSZK?sk=5N6PtC07f1niB7h3I6clZQ"><img src="../assets/gifs/016.gif" width="100%" alt="Roost"></a><br>
 <b><a href="https://claude.ai/artifact/DLnFodkTwvawCNwurDmSZK?sk=5N6PtC07f1niB7h3I6clZQ">Roost</a></b><br>
@@ -1018,8 +1026,6 @@
 <sub>一次對話做出 3D 越野摩托競速：5 則提示、15 分鐘、3 條賽道、AI 對手、氮氣加速、車把視角。</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/zh-tw/prompts/?w=roost&ref=gh"><b>✨ 取得提示詞</b></a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://jello.sixfingerpunch.com/"><img src="../assets/gifs/345.gif" width="100%" alt="Hello Jello — 可以拖著玩的果凍物理"></a><br>
 <b><a href="https://jello.sixfingerpunch.com/">Hello Jello — 可以拖著玩的果凍物理</a></b><br>
@@ -1033,6 +1039,8 @@
 <sub>一則提示做出從地球到月球的完整駕駛艙遊戲：1 小時 18 分、約 $30。三種難度、即時儀表、無線電中的任務控制；所有聲音皆由程式碼製作。</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/zh-tw/prompts/?w=go-for-launch&ref=gh"><b>✨ 取得提示詞</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/1QGGhB68jMCjjjeeKtKNUo"><img src="../assets/gifs/021.gif" width="100%" alt="四角色格鬥遊戲"></a><br>
 <b><a href="https://claude.ai/artifact/1QGGhB68jMCjjjeeKtKNUo">四角色格鬥遊戲</a></b><br>
@@ -1040,8 +1048,6 @@
 <sub>Fable 5.2 搭配 ElevenLabs MCP 產出 39 段配音與音效，包括它自己設計的播報員。桌機＋鍵盤。</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/zh-tw/prompts/?w=four-character-fighting-game&ref=gh"><b>✨ 取得提示詞</b></a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://infall-game.vercel.app"><img src="../assets/gifs/268.gif" width="100%" alt="INFALL — 你就是黑洞"></a><br>
 <b><a href="https://infall-game.vercel.app">INFALL — 你就是黑洞</a></b><br>

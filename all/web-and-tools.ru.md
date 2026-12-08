@@ -87,7 +87,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/AlexAtFF/pulp-daw-public"><img src="../assets/gifs/204.gif" width="100%" alt="PULP — AI-native DAW"></a><br>
 <b><a href="https://github.com/AlexAtFF/pulp-daw-public">PULP — AI-native DAW</a></b><br>
-<sub><a href="https://x.com/The_Alex">@The_Alex</a> · ♥ 949 · <a href="https://x.com/The_Alex/status/2119917226769985785">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/The_Alex">@The_Alex</a> · ♥ 948 · <a href="https://x.com/The_Alex/status/2119917226769985785">▶ Видео</a></sub><br>
 <sub>Нативная цифровая звуковая рабочая станция для Windows. Попросите Claude о музыке — он откроет DAW и сделает песню.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ru/prompts/?w=pulp-an-ai-native-daw&ref=gh"><b>✨ Получить промпт</b></a></sub>
 </td>
@@ -115,7 +115,7 @@
 <td width="33%" valign="top">
 <a href="https://itspsneha.com/supplements"><img src="../assets/gifs/037.gif" width="100%" alt="Which Vitamins to Buy in India"></a><br>
 <b><a href="https://itspsneha.com/supplements">Which Vitamins to Buy in India</a></b><br>
-<sub><a href="https://x.com/itspsneha">@itspsneha</a> · ♥ 739 · <a href="https://x.com/itspsneha/status/2120048494761451974">Пост</a></sub><br>
+<sub><a href="https://x.com/itspsneha">@itspsneha</a> · ♥ 738 · <a href="https://x.com/itspsneha/status/2120048494761451974">Пост</a></sub><br>
 <sub>Сделано после изучения лабораторных отчётов по 109 протестированным партиям.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ru/prompts/?w=which-vitamins-to-buy-in-india&ref=gh"><b>✨ Получить промпт</b></a></sub>
 </td>
@@ -137,7 +137,7 @@
 <td width="33%" valign="top">
 <a href="https://auden-english-135.netlify.app/"><img src="../assets/gifs/281.gif" width="100%" alt="Утраченный курс поэзии Одена 1941 года, восстановленный"></a><br>
 <b><a href="https://auden-english-135.netlify.app/">Утраченный курс поэзии Одена 1941 года, восстановленный</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 593 · <a href="https://x.com/emollick/status/2121641417483169934">Пост</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 592 · <a href="https://x.com/emollick/status/2121641417483169934">Пост</a></sub><br>
 <sub>Fable 5.2 восстановил курс У. Х. Одена, «самый сложный в гуманитарных науках», по малоизвестной книге из Internet Archive и разрозненным заметкам.</sub>
 </td>
 </tr>
@@ -188,7 +188,7 @@
 <td width="33%" valign="top">
 <a href="https://guizang.ai"><img src="../assets/gifs/469.gif" width="100%" alt="Guizang — личный сайт"></a><br>
 <b><a href="https://guizang.ai">Guizang — личный сайт</a></b><br>
-<sub>🆕 · <a href="https://x.com/op7418">@op7418</a> · ♥ 395 · <a href="https://x.com/op7418/status/2129473465493471252">Пост</a></sub><br>
+<sub>🆕 · <a href="https://x.com/op7418">@op7418</a> · ♥ 399 · <a href="https://x.com/op7418/status/2129473465493471252">Пост</a></sub><br>
 <sub>Дизайнер и автор контента переделал свой личный сайт в основном с Fable 5.2, Google Neon и Opus 5.5; ассеты — из Jimeng CLI и Tripo CLI, данные — из его личного проекта памяти для Agent.</sub>
 </td>
 <td width="33%" valign="top">
@@ -385,7 +385,7 @@
 <td width="33%" valign="top">
 <a href="https://openvibes.si/robotics"><img src="../assets/gifs/483.gif" width="100%" alt="Robotics Engineering — бесплатный интерактивный курс по робототехнике"></a><br>
 <b><a href="https://openvibes.si/robotics">Robotics Engineering — бесплатный интерактивный курс по робототехнике</a></b><br>
-<sub>🆕 · <a href="https://x.com/eng_khairallah1">@eng_khairallah1</a> · ♥ 28 · <a href="https://x.com/eng_khairallah1/status/2129959413373173790">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/eng_khairallah1">@eng_khairallah1</a> · ♥ 30 · <a href="https://x.com/eng_khairallah1/status/2129959413373173790">▶ Видео</a></sub><br>
 <sub>16 глав от матриц поворота до гуманоидов, в каждой — 3D-симуляция, где всё делаешь руками: pick and place, оплавление, пайка, подключение. Все 3D-модели Fable 5.2 сгенерировала кодом. Бесплатно, без регистрации.</sub>
 </td>
 <td width="33%" valign="top">
@@ -397,23 +397,23 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://piano.yoshiyukikoyanagi.com"><img src="../assets/gifs/374.gif" width="100%" alt="Physical Modeling Piano F1"></a><br>
-<b><a href="https://piano.yoshiyukikoyanagi.com">Physical Modeling Piano F1</a></b><br>
-<sub><a href="https://x.com/moutend">@moutend</a> · ♥ 21 · <a href="https://x.com/moutend/status/2123776671501451468">▶ Видео</a></sub><br>
-<sub>Пианино, которое рассчитывает свой звук в реальном времени прямо в браузере. Играть можно с клавиатуры компьютера, есть педаль сустейна.</sub><br>
-<sub><a href="https://github.com/moutend/physical-modeling-piano-f1">Исходный код</a></sub>
-</td>
-<td width="33%" valign="top">
 <a href="http://tinynorthpole.com"><img src="../assets/gifs/472.gif" width="100%" alt="Tiny North Pole — крошечная мастерская Санты"></a><br>
 <b><a href="http://tinynorthpole.com">Tiny North Pole — крошечная мастерская Санты</a></b><br>
-<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 21 · <a href="https://x.com/anmoltukrel/status/2128972522066481247">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 22 · <a href="https://x.com/anmoltukrel/status/2128972522066481247">▶ Видео</a></sub><br>
 <sub>Команда из 21 агента Fable 5.2 построила крошечную работающую мастерскую Санты: более 1600 эльфов, 48 пасхалок и 68 саней, которые нужно найти.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://noclipepe.com/potato"><img src="../assets/gifs/484.gif" width="100%" alt="Potato. Finally. — промо-сайт для картошки"></a><br>
 <b><a href="https://noclipepe.com/potato">Potato. Finally. — промо-сайт для картошки</a></b><br>
-<sub>🆕 · <a href="https://x.com/noclipepe">@noclipepe</a> · ♥ 21 · <a href="https://x.com/noclipepe/status/2129995094740906477">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/noclipepe">@noclipepe</a> · ♥ 22 · <a href="https://x.com/noclipepe/status/2129995094740906477">▶ Видео</a></sub><br>
 <sub>20 агентов Claude сделали промо-сайт для картошки за $999: liquid glass, 3 варианта отделки и даже Pro-версия. Fable 5.2, $46.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://piano.yoshiyukikoyanagi.com"><img src="../assets/gifs/374.gif" width="100%" alt="Physical Modeling Piano F1"></a><br>
+<b><a href="https://piano.yoshiyukikoyanagi.com">Physical Modeling Piano F1</a></b><br>
+<sub><a href="https://x.com/moutend">@moutend</a> · ♥ 21 · <a href="https://x.com/moutend/status/2123776671501451468">▶ Видео</a></sub><br>
+<sub>Пианино, которое рассчитывает свой звук в реальном времени прямо в браузере. Играть можно с клавиатуры компьютера, есть педаль сустейна.</sub><br>
+<sub><a href="https://github.com/moutend/physical-modeling-piano-f1">Исходный код</a></sub>
 </td>
 </tr>
 <tr>

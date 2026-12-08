@@ -87,7 +87,7 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <td width="33%" valign="top">
 <a href="https://github.com/AlexAtFF/pulp-daw-public"><img src="../assets/gifs/204.gif" width="100%" alt="PULP — an AI-native DAW"></a><br>
 <b><a href="https://github.com/AlexAtFF/pulp-daw-public">PULP — an AI-native DAW</a></b><br>
-<sub><a href="https://x.com/The_Alex">@The_Alex</a> · ♥ 949 · <a href="https://x.com/The_Alex/status/2119917226769985785">▶ Video</a></sub><br>
+<sub><a href="https://x.com/The_Alex">@The_Alex</a> · ♥ 948 · <a href="https://x.com/The_Alex/status/2119917226769985785">▶ Video</a></sub><br>
 <sub>A native Windows digital audio workstation. Ask Claude for music and it opens the DAW and makes the song.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/prompts/?w=pulp-an-ai-native-daw&ref=gh"><b>✨ Get the prompt</b></a></sub>
 </td>
@@ -115,7 +115,7 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <td width="33%" valign="top">
 <a href="https://itspsneha.com/supplements"><img src="../assets/gifs/037.gif" width="100%" alt="Which Vitamins to Buy in India"></a><br>
 <b><a href="https://itspsneha.com/supplements">Which Vitamins to Buy in India</a></b><br>
-<sub><a href="https://x.com/itspsneha">@itspsneha</a> · ♥ 739 · <a href="https://x.com/itspsneha/status/2120048494761451974">Post</a></sub><br>
+<sub><a href="https://x.com/itspsneha">@itspsneha</a> · ♥ 738 · <a href="https://x.com/itspsneha/status/2120048494761451974">Post</a></sub><br>
 <sub>Built after reading lab reports for 109 tested batches.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/prompts/?w=which-vitamins-to-buy-in-india&ref=gh"><b>✨ Get the prompt</b></a></sub>
 </td>
@@ -137,7 +137,7 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <td width="33%" valign="top">
 <a href="https://auden-english-135.netlify.app/"><img src="../assets/gifs/281.gif" width="100%" alt="Auden's lost 1941 poetry class, reconstructed"></a><br>
 <b><a href="https://auden-english-135.netlify.app/">Auden's lost 1941 poetry class, reconstructed</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 593 · <a href="https://x.com/emollick/status/2121641417483169934">Post</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 592 · <a href="https://x.com/emollick/status/2121641417483169934">Post</a></sub><br>
 <sub>Fable 5.2 rebuilt W. H. Auden's "hardest in the humanities" class from an obscure Internet Archive book and scattered notes.</sub>
 </td>
 </tr>
@@ -188,7 +188,7 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <td width="33%" valign="top">
 <a href="https://guizang.ai"><img src="../assets/gifs/469.gif" width="100%" alt="Guizang — a personal website"></a><br>
 <b><a href="https://guizang.ai">Guizang — a personal website</a></b><br>
-<sub>🆕 · <a href="https://x.com/op7418">@op7418</a> · ♥ 395 · <a href="https://x.com/op7418/status/2129473465493471252">Post</a></sub><br>
+<sub>🆕 · <a href="https://x.com/op7418">@op7418</a> · ♥ 399 · <a href="https://x.com/op7418/status/2129473465493471252">Post</a></sub><br>
 <sub>A designer and creator rebuilt his personal site mainly with Fable 5.2, Google Neon and Opus 5.5, with assets from Jimeng CLI and Tripo CLI and data from his personal Agent memory project.</sub>
 </td>
 <td width="33%" valign="top">
@@ -385,7 +385,7 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <td width="33%" valign="top">
 <a href="https://openvibes.si/robotics"><img src="../assets/gifs/483.gif" width="100%" alt="Robotics Engineering — a free interactive robotics course"></a><br>
 <b><a href="https://openvibes.si/robotics">Robotics Engineering — a free interactive robotics course</a></b><br>
-<sub>🆕 · <a href="https://x.com/eng_khairallah1">@eng_khairallah1</a> · ♥ 28 · <a href="https://x.com/eng_khairallah1/status/2129959413373173790">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/eng_khairallah1">@eng_khairallah1</a> · ♥ 30 · <a href="https://x.com/eng_khairallah1/status/2129959413373173790">▶ Video</a></sub><br>
 <sub>16 chapters from rotation matrices to humanoids, each with a hands-on 3D simulation: pick and place, reflow, soldering, plugging in. Fable 5.2 generated every 3D model in code. Free, no sign-up.</sub>
 </td>
 <td width="33%" valign="top">
@@ -397,23 +397,23 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://piano.yoshiyukikoyanagi.com"><img src="../assets/gifs/374.gif" width="100%" alt="Physical Modeling Piano F1"></a><br>
-<b><a href="https://piano.yoshiyukikoyanagi.com">Physical Modeling Piano F1</a></b><br>
-<sub><a href="https://x.com/moutend">@moutend</a> · ♥ 21 · <a href="https://x.com/moutend/status/2123776671501451468">▶ Video</a></sub><br>
-<sub>A piano that computes its sound in real time in your browser. Play it from the computer keyboard, sustain pedal included.</sub><br>
-<sub><a href="https://github.com/moutend/physical-modeling-piano-f1">Source</a></sub>
-</td>
-<td width="33%" valign="top">
 <a href="http://tinynorthpole.com"><img src="../assets/gifs/472.gif" width="100%" alt="Tiny North Pole — a tiny Santa's workshop"></a><br>
 <b><a href="http://tinynorthpole.com">Tiny North Pole — a tiny Santa's workshop</a></b><br>
-<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 21 · <a href="https://x.com/anmoltukrel/status/2128972522066481247">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 22 · <a href="https://x.com/anmoltukrel/status/2128972522066481247">▶ Video</a></sub><br>
 <sub>A team of 21 Fable 5.2 agents built a tiny working Santa's workshop with 1,600+ elves, 48 easter eggs and 68 sleighs to find.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://noclipepe.com/potato"><img src="../assets/gifs/484.gif" width="100%" alt="Potato. Finally. — a launch site for a potato"></a><br>
 <b><a href="https://noclipepe.com/potato">Potato. Finally. — a launch site for a potato</a></b><br>
-<sub>🆕 · <a href="https://x.com/noclipepe">@noclipepe</a> · ♥ 21 · <a href="https://x.com/noclipepe/status/2129995094740906477">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/noclipepe">@noclipepe</a> · ♥ 22 · <a href="https://x.com/noclipepe/status/2129995094740906477">▶ Video</a></sub><br>
 <sub>20 Claude agents built a launch site for a $999 potato: liquid glass, 3 finishes, even a Pro version. Fable 5.2, $46.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://piano.yoshiyukikoyanagi.com"><img src="../assets/gifs/374.gif" width="100%" alt="Physical Modeling Piano F1"></a><br>
+<b><a href="https://piano.yoshiyukikoyanagi.com">Physical Modeling Piano F1</a></b><br>
+<sub><a href="https://x.com/moutend">@moutend</a> · ♥ 21 · <a href="https://x.com/moutend/status/2123776671501451468">▶ Video</a></sub><br>
+<sub>A piano that computes its sound in real time in your browser. Play it from the computer keyboard, sustain pedal included.</sub><br>
+<sub><a href="https://github.com/moutend/physical-modeling-piano-f1">Source</a></sub>
 </td>
 </tr>
 <tr>

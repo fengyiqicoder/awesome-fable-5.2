@@ -87,7 +87,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/AlexAtFF/pulp-daw-public"><img src="../assets/gifs/204.gif" width="100%" alt="PULP — AI 네이티브 DAW"></a><br>
 <b><a href="https://github.com/AlexAtFF/pulp-daw-public">PULP — AI 네이티브 DAW</a></b><br>
-<sub><a href="https://x.com/The_Alex">@The_Alex</a> · ♥ 949 · <a href="https://x.com/The_Alex/status/2119917226769985785">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/The_Alex">@The_Alex</a> · ♥ 948 · <a href="https://x.com/The_Alex/status/2119917226769985785">▶ 영상</a></sub><br>
 <sub>네이티브 Windows 디지털 오디오 워크스테이션. Claude에게 음악을 요청하면 DAW를 열어 곡을 만들어 줍니다.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ko/prompts/?w=pulp-an-ai-native-daw&ref=gh"><b>✨ 프롬프트 받기</b></a></sub>
 </td>
@@ -115,7 +115,7 @@
 <td width="33%" valign="top">
 <a href="https://itspsneha.com/supplements"><img src="../assets/gifs/037.gif" width="100%" alt="인도에서 어떤 비타민을 살까"></a><br>
 <b><a href="https://itspsneha.com/supplements">인도에서 어떤 비타민을 살까</a></b><br>
-<sub><a href="https://x.com/itspsneha">@itspsneha</a> · ♥ 739 · <a href="https://x.com/itspsneha/status/2120048494761451974">게시물</a></sub><br>
+<sub><a href="https://x.com/itspsneha">@itspsneha</a> · ♥ 738 · <a href="https://x.com/itspsneha/status/2120048494761451974">게시물</a></sub><br>
 <sub>검사된 109개 배치의 시험 성적서를 읽고 제작.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ko/prompts/?w=which-vitamins-to-buy-in-india&ref=gh"><b>✨ 프롬프트 받기</b></a></sub>
 </td>
@@ -137,7 +137,7 @@
 <td width="33%" valign="top">
 <a href="https://auden-english-135.netlify.app/"><img src="../assets/gifs/281.gif" width="100%" alt="사라진 Auden의 1941년 시 수업 복원"></a><br>
 <b><a href="https://auden-english-135.netlify.app/">사라진 Auden의 1941년 시 수업 복원</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 593 · <a href="https://x.com/emollick/status/2121641417483169934">게시물</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 592 · <a href="https://x.com/emollick/status/2121641417483169934">게시물</a></sub><br>
 <sub>Fable 5.2가 Internet Archive의 잘 알려지지 않은 책과 흩어진 메모를 바탕으로 W. H. Auden의 '인문학에서 가장 어려운' 수업을 재구성했습니다.</sub>
 </td>
 </tr>
@@ -188,7 +188,7 @@
 <td width="33%" valign="top">
 <a href="https://guizang.ai"><img src="../assets/gifs/469.gif" width="100%" alt="Guizang — 개인 웹사이트"></a><br>
 <b><a href="https://guizang.ai">Guizang — 개인 웹사이트</a></b><br>
-<sub>🆕 · <a href="https://x.com/op7418">@op7418</a> · ♥ 395 · <a href="https://x.com/op7418/status/2129473465493471252">게시물</a></sub><br>
+<sub>🆕 · <a href="https://x.com/op7418">@op7418</a> · ♥ 399 · <a href="https://x.com/op7418/status/2129473465493471252">게시물</a></sub><br>
 <sub>디자이너이자 크리에이터가 주로 Fable 5.2, Google Neon, Opus 5.5로 개인 사이트를 새로 만들었어요. 에셋은 Jimeng CLI와 Tripo CLI, 데이터는 개인 Agent 메모리 프로젝트에서 가져왔습니다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -385,7 +385,7 @@
 <td width="33%" valign="top">
 <a href="https://openvibes.si/robotics"><img src="../assets/gifs/483.gif" width="100%" alt="Robotics Engineering — 무료 인터랙티브 로봇공학 강의"></a><br>
 <b><a href="https://openvibes.si/robotics">Robotics Engineering — 무료 인터랙티브 로봇공학 강의</a></b><br>
-<sub>🆕 · <a href="https://x.com/eng_khairallah1">@eng_khairallah1</a> · ♥ 28 · <a href="https://x.com/eng_khairallah1/status/2129959413373173790">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/eng_khairallah1">@eng_khairallah1</a> · ♥ 30 · <a href="https://x.com/eng_khairallah1/status/2129959413373173790">▶ 영상</a></sub><br>
 <sub>회전 행렬부터 휴머노이드까지 16개 챕터, 챕터마다 픽 앤 플레이스, 리플로, 납땜, 배선을 직접 해 보는 3D 시뮬레이션이 있다. 3D 모델은 전부 Fable 5.2가 코드로 생성했다. 무료, 가입 불필요.</sub>
 </td>
 <td width="33%" valign="top">
@@ -397,23 +397,23 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://piano.yoshiyukikoyanagi.com"><img src="../assets/gifs/374.gif" width="100%" alt="Physical Modeling Piano F1"></a><br>
-<b><a href="https://piano.yoshiyukikoyanagi.com">Physical Modeling Piano F1</a></b><br>
-<sub><a href="https://x.com/moutend">@moutend</a> · ♥ 21 · <a href="https://x.com/moutend/status/2123776671501451468">▶ 영상</a></sub><br>
-<sub>브라우저에서 소리를 실시간으로 계산해 내는 피아노. 컴퓨터 키보드로 연주하며 서스테인 페달도 있다.</sub><br>
-<sub><a href="https://github.com/moutend/physical-modeling-piano-f1">소스 코드</a></sub>
-</td>
-<td width="33%" valign="top">
 <a href="http://tinynorthpole.com"><img src="../assets/gifs/472.gif" width="100%" alt="Tiny North Pole — 작은 산타 공방"></a><br>
 <b><a href="http://tinynorthpole.com">Tiny North Pole — 작은 산타 공방</a></b><br>
-<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 21 · <a href="https://x.com/anmoltukrel/status/2128972522066481247">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 22 · <a href="https://x.com/anmoltukrel/status/2128972522066481247">▶ 영상</a></sub><br>
 <sub>Fable 5.2 Agent 21개로 이뤄진 팀이 실제로 돌아가는 작은 산타 공방을 만들었어요. 요정 1,600명 이상, 이스터에그 48개, 찾아야 할 썰매 68대.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://noclipepe.com/potato"><img src="../assets/gifs/484.gif" width="100%" alt="Potato. Finally. — 감자를 위한 출시 사이트"></a><br>
 <b><a href="https://noclipepe.com/potato">Potato. Finally. — 감자를 위한 출시 사이트</a></b><br>
-<sub>🆕 · <a href="https://x.com/noclipepe">@noclipepe</a> · ♥ 21 · <a href="https://x.com/noclipepe/status/2129995094740906477">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/noclipepe">@noclipepe</a> · ♥ 22 · <a href="https://x.com/noclipepe/status/2129995094740906477">▶ 영상</a></sub><br>
 <sub>Claude 에이전트 20개가 $999짜리 감자의 출시 사이트를 만들었다. 리퀴드 글래스, 3가지 마감, Pro 버전까지. Fable 5.2, $46.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://piano.yoshiyukikoyanagi.com"><img src="../assets/gifs/374.gif" width="100%" alt="Physical Modeling Piano F1"></a><br>
+<b><a href="https://piano.yoshiyukikoyanagi.com">Physical Modeling Piano F1</a></b><br>
+<sub><a href="https://x.com/moutend">@moutend</a> · ♥ 21 · <a href="https://x.com/moutend/status/2123776671501451468">▶ 영상</a></sub><br>
+<sub>브라우저에서 소리를 실시간으로 계산해 내는 피아노. 컴퓨터 키보드로 연주하며 서스테인 페달도 있다.</sub><br>
+<sub><a href="https://github.com/moutend/physical-modeling-piano-f1">소스 코드</a></sub>
 </td>
 </tr>
 <tr>
