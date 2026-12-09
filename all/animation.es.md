@@ -30,7 +30,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://github.com/amirmushichge/shred-kit"><img src="../assets/gifs/269.gif" width="100%" alt="Plantilla de trituración de papel Shred Kit"></a><br>
 <b><a href="https://github.com/amirmushichge/shred-kit">Plantilla de trituración de papel Shred Kit</a></b><br>
-<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 445 · <a href="https://x.com/AmirMushich/status/2121339167800213934">▶ Video</a></sub><br>
+<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 446 · <a href="https://x.com/AmirMushich/status/2121339167800213934">▶ Video</a></sub><br>
 <sub>Un reel de 8 segundos de papel triturado hecho con Fable 5.2 y Blender, compartido como plantilla gratuita.</sub>
 </td>
 <td width="33%" valign="top">
@@ -58,7 +58,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/Ri6CzrAWoVdyGTTrpwMW44"><img src="../assets/gifs/434.gif" width="100%" alt="Momotaro — un corto estilo anime sin generación de vídeo"></a><br>
 <b><a href="https://claude.ai/artifact/Ri6CzrAWoVdyGTTrpwMW44">Momotaro — un corto estilo anime sin generación de vídeo</a></b><br>
-<sub><a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 326 · <a href="https://x.com/nakazakifam/status/2126487354131275887">▶ Video</a></sub><br>
+<sub><a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 327 · <a href="https://x.com/nakazakifam/status/2126487354131275887">▶ Video</a></sub><br>
 <sub>Un corto estilo anime que cuenta la historia de Momotaro en varias escenas, hecho sin ninguna IA de generación de vídeo. Los fondos están construidos en 3D con capas de celuloide colocadas en el espacio, y el fuego, el vapor y la luz se dibujan con código. Hecho con Claude Code (Opus 5.5 / Fable 5.2) y three.js.</sub>
 </td>
 <td width="33%" valign="top">
@@ -87,7 +87,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/ink-dragon"><img src="../assets/gifs/335.gif" width="100%" alt="Ink Dragon: una gota de tinta se convierte en dragón"></a><br>
 <b><a href="https://github.com/Leonxlnx/ink-dragon">Ink Dragon: una gota de tinta se convierte en dragón</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 214 · <a href="https://x.com/LexnLin/status/2122698775831671258">▶ Video</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 213 · <a href="https://x.com/LexnLin/status/2122698775831671258">▶ Video</a></sub><br>
 <sub>Un corto de Blender de 45 segundos en el que una gota de tinta negra cae al agua y se vuelve un dragón. La simulación de tinta, los volúmenes y el render se generan con scripts de Python.</sub>
 </td>
 </tr>

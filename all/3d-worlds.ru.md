@@ -42,20 +42,20 @@
 <sub>Превращает любой перекрёсток в крошечный нарисованный от руки город, который можно крутить и разглядывать: размеры взяты из OpenStreetMap, погода и времена года — местные. Сделано на Fable 5.2 и GPT-6.2 Astra.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://indiranagar-live.vercel.app"><img src="../assets/gifs/024.gif" width="100%" alt="1 км² Индиранагара"></a><br>
-<b><a href="https://indiranagar-live.vercel.app">1 км² Индиранагара</a></b><br>
-<sub><a href="https://x.com/anshu4321">@anshu4321</a> · ♥ 1.2k · <a href="https://x.com/anshu4321/status/2119938067758772403">▶ Видео</a></sub><br>
-<sub>Живой 3D-срез Бангалора из картографических данных и одного промпта.</sub><br>
-<sub><a href="https://fablelist.000ooo.ooo/ru/prompts/?w=1-km2-of-indiranagar&ref=gh"><b>✨ Получить промпт</b></a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
 <a href="https://claude.ai/artifact/CTjrZXVdUgKJ6qJXrvvr28"><img src="../assets/gifs/218.gif" width="100%" alt="Ancient Babylon, 600 BC"></a><br>
 <b><a href="https://claude.ai/artifact/CTjrZXVdUgKJ6qJXrvvr28">Ancient Babylon, 600 BC</a></b><br>
 <sub><a href="https://x.com/literallydenis">@literallydenis</a> · ♥ 1.2k · <a href="https://x.com/literallydenis/status/2120866958790848953">▶ Видео</a></sub><br>
 <sub>Вавилон, воссозданный по историческим документам и планам, которые он нашёл сам, за 8 часов работы. Гуляйте свободно.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ru/prompts/?w=ancient-babylon-600-bc&ref=gh"><b>✨ Получить промпт</b></a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://indiranagar-live.vercel.app"><img src="../assets/gifs/024.gif" width="100%" alt="1 км² Индиранагара"></a><br>
+<b><a href="https://indiranagar-live.vercel.app">1 км² Индиранагара</a></b><br>
+<sub><a href="https://x.com/anshu4321">@anshu4321</a> · ♥ 1.2k · <a href="https://x.com/anshu4321/status/2119938067758772403">▶ Видео</a></sub><br>
+<sub>Живой 3D-срез Бангалора из картографических данных и одного промпта.</sub><br>
+<sub><a href="https://fablelist.000ooo.ooo/ru/prompts/?w=1-km2-of-indiranagar&ref=gh"><b>✨ Получить промпт</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://fable-rome.surge.sh/"><img src="../assets/gifs/136.gif" width="100%" alt="Rome, AD 320"></a><br>
@@ -67,7 +67,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/room-at-dawn"><img src="../assets/gifs/219.gif" width="100%" alt="Room at Dawn"></a><br>
 <b><a href="https://github.com/Leonxlnx/room-at-dawn">Room at Dawn</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 856 · <a href="https://x.com/LexnLin/status/2120910879361548565">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 855 · <a href="https://x.com/LexnLin/status/2120910879361548565">▶ Видео</a></sub><br>
 <sub>Фотореалистичная спальня на three.js без готовых моделей и текстур; всё — код.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ru/prompts/?w=room-at-dawn&ref=gh"><b>✨ Получить промпт</b></a></sub>
 </td>
@@ -154,7 +154,7 @@
 <td width="33%" valign="top">
 <a href="https://opengame.io/@ball-zee/a-journey"><img src="../assets/gifs/441.gif" width="100%" alt="A Journey — мир для сёрфинга внутри цилиндра О'Нила"></a><br>
 <b><a href="https://opengame.io/@ball-zee/a-journey">A Journey — мир для сёрфинга внутри цилиндра О'Нила</a></b><br>
-<sub><a href="https://x.com/KaladinOG">@KaladinOG</a> · ♥ 245 · <a href="https://x.com/KaladinOG/status/2127480224874889592">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/KaladinOG">@KaladinOG</a> · ♥ 247 · <a href="https://x.com/KaladinOG/status/2127480224874889592">▶ Видео</a></sub><br>
 <sub>Исследуйте пустыню, снега и луга на внутренней поверхности цилиндра О'Нила — на доске или с джетпаком. three.js + WebGPU, сделано с Claude Fable 5.2 за несколько дней.</sub>
 </td>
 </tr>

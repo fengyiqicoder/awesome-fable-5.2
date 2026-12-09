@@ -87,7 +87,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/deedy/chess-chatarunga"><img src="../assets/gifs/420.gif" width="100%" alt="Chatarunga — 零相依的 Rust 象棋引擎"></a><br>
 <b><a href="https://github.com/deedy/chess-chatarunga">Chatarunga — 零相依的 Rust 象棋引擎</a></b><br>
-<sub><a href="https://x.com/deedydas">@deedydas</a> · ♥ 907 · <a href="https://x.com/deedydas/status/2126140365208224057">原文</a></sub><br>
+<sub><a href="https://x.com/deedydas">@deedydas</a> · ♥ 906 · <a href="https://x.com/deedydas/status/2126140365208224057">原文</a></sub><br>
 <sub>從零用 Rust 寫的西洋棋引擎，零相依套件，ELO 3533，能排進全球前 50–100；對陣頭號引擎 Stockfish 勝率 37%、7% 的對局能將死它；全部開源，約 50 美元算力由 Fable 搭配其他幾樣工具寫成。</sub>
 </td>
 <td width="33%" valign="top">
@@ -130,7 +130,7 @@
 <td width="33%" valign="top">
 <a href="https://auden-english-135.netlify.app/"><img src="../assets/gifs/281.gif" width="100%" alt="重建 Auden 失傳的 1941 年詩歌課"></a><br>
 <b><a href="https://auden-english-135.netlify.app/">重建 Auden 失傳的 1941 年詩歌課</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 592 · <a href="https://x.com/emollick/status/2121641417483169934">原文</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 593 · <a href="https://x.com/emollick/status/2121641417483169934">原文</a></sub><br>
 <sub>Fable 5.2 從網際網路檔案館一本冷門書和零散筆記中，重建了 W. H. Auden 那門「人文學科最難」的課。</sub>
 </td>
 <td width="33%" valign="top">
@@ -150,7 +150,7 @@
 <td width="33%" valign="top">
 <a href="https://www.bubbbly.com/christmas-cards"><img src="../assets/gifs/315.gif" width="100%" alt="Christmas Cards：互動聖誕賀卡"></a><br>
 <b><a href="https://www.bubbbly.com/christmas-cards">Christmas Cards：互動聖誕賀卡</a></b><br>
-<sub><a href="https://x.com/ann_nnng">@ann_nnng</a> · ♥ 488 · <a href="https://x.com/ann_nnng/status/2122283549000712249">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/ann_nnng">@ann_nnng</a> · ♥ 489 · <a href="https://x.com/ann_nnng/status/2122283549000712249">▶ 影片</a></sub><br>
 <sub>一組可以互動的聖誕賀卡，例如圍著紅圍巾的貓在窗台上看雪落下。</sub>
 </td>
 <td width="33%" valign="top">
@@ -179,7 +179,7 @@
 <td width="33%" valign="top">
 <a href="https://guizang.ai"><img src="../assets/gifs/469.gif" width="100%" alt="Guizang — 個人網站"></a><br>
 <b><a href="https://guizang.ai">Guizang — 個人網站</a></b><br>
-<sub>🆕 · <a href="https://x.com/op7418">@op7418</a> · ♥ 400 · <a href="https://x.com/op7418/status/2129473465493471252">原文</a></sub><br>
+<sub>🆕 · <a href="https://x.com/op7418">@op7418</a> · ♥ 403 · <a href="https://x.com/op7418/status/2129473465493471252">原文</a></sub><br>
 <sub>一位設計師兼創作者重做了自己的個人網站，主要用 Fable 5.2、Google Neon 和 Opus 5.5，素材來自即夢 CLI 和 Tripo CLI，資料來自他的個人 Agent 記憶專案。</sub>
 </td>
 </tr>
@@ -294,7 +294,7 @@
 <td width="33%" valign="top">
 <a href="https://crt-ident.vercel.app"><img src="../assets/gifs/444.gif" width="100%" alt="CRT Ident — 把你的名字做成 1986 年的標誌動畫"></a><br>
 <b><a href="https://crt-ident.vercel.app">CRT Ident — 把你的名字做成 1986 年的標誌動畫</a></b><br>
-<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 123 · <a href="https://x.com/AmirMushich/status/2127549864737399142">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 122 · <a href="https://x.com/AmirMushich/status/2127549864737399142">▶ 影片</a></sub><br>
 <sub>輸入名字，就能得到一段 1986 年 CRT 風格的標誌片頭動畫。作者用它為 Bethesda 做了一個。</sub>
 </td>
 <td width="33%" valign="top">
@@ -364,7 +364,7 @@
 <td width="33%" valign="top">
 <a href="https://openvibes.si/robotics"><img src="../assets/gifs/483.gif" width="100%" alt="Robotics Engineering — 免費的互動式機器人工程課"></a><br>
 <b><a href="https://openvibes.si/robotics">Robotics Engineering — 免費的互動式機器人工程課</a></b><br>
-<sub>🆕 · <a href="https://x.com/eng_khairallah1">@eng_khairallah1</a> · ♥ 35 · <a href="https://x.com/eng_khairallah1/status/2129959413373173790">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/eng_khairallah1">@eng_khairallah1</a> · ♥ 39 · <a href="https://x.com/eng_khairallah1/status/2129959413373173790">▶ 影片</a></sub><br>
 <sub>16 章從旋轉矩陣講到人形機器人，每章都有可以動手的 3D 模擬：取放、迴焊、焊接、插線。所有 3D 模型都是 Fable 5.2 用程式碼生成的。免費，不用註冊。</sub>
 </td>
 <td width="33%" valign="top">
@@ -390,7 +390,7 @@
 <td width="33%" valign="top">
 <a href="https://noclipepe.com/potato"><img src="../assets/gifs/484.gif" width="100%" alt="Potato. Finally. — 為一顆馬鈴薯做的發表網站"></a><br>
 <b><a href="https://noclipepe.com/potato">Potato. Finally. — 為一顆馬鈴薯做的發表網站</a></b><br>
-<sub>🆕 · <a href="https://x.com/noclipepe">@noclipepe</a> · ♥ 23 · <a href="https://x.com/noclipepe/status/2129995094740906477">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/noclipepe">@noclipepe</a> · ♥ 24 · <a href="https://x.com/noclipepe/status/2129995094740906477">▶ 影片</a></sub><br>
 <sub>20 個 Claude Agent 為一顆 $999 的馬鈴薯做了發表網站：液態玻璃、3 種外觀，還有 Pro 版。Fable 5.2，$46。</sub>
 </td>
 </tr>

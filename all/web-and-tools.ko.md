@@ -87,7 +87,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/deedy/chess-chatarunga"><img src="../assets/gifs/420.gif" width="100%" alt="Chatarunga — 의존성 없는 Rust 체스 엔진"></a><br>
 <b><a href="https://github.com/deedy/chess-chatarunga">Chatarunga — 의존성 없는 Rust 체스 엔진</a></b><br>
-<sub><a href="https://x.com/deedydas">@deedydas</a> · ♥ 907 · <a href="https://x.com/deedydas/status/2126140365208224057">게시물</a></sub><br>
+<sub><a href="https://x.com/deedydas">@deedydas</a> · ♥ 906 · <a href="https://x.com/deedydas/status/2126140365208224057">게시물</a></sub><br>
 <sub>Rust로 처음부터 작성한 의존성 제로 체스 엔진. ELO 3533으로 세계 50~100위권에 든다. 1위 엔진 Stockfish를 상대로 37%를 득점하고 7%의 대국에서 체크메이트를 만든다. 전부 오픈소스이며 약 50달러어치 연산을 Fable과 몇 가지 도구로 써서 만들었다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -130,7 +130,7 @@
 <td width="33%" valign="top">
 <a href="https://auden-english-135.netlify.app/"><img src="../assets/gifs/281.gif" width="100%" alt="사라진 Auden의 1941년 시 수업 복원"></a><br>
 <b><a href="https://auden-english-135.netlify.app/">사라진 Auden의 1941년 시 수업 복원</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 592 · <a href="https://x.com/emollick/status/2121641417483169934">게시물</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 593 · <a href="https://x.com/emollick/status/2121641417483169934">게시물</a></sub><br>
 <sub>Fable 5.2가 Internet Archive의 잘 알려지지 않은 책과 흩어진 메모를 바탕으로 W. H. Auden의 '인문학에서 가장 어려운' 수업을 재구성했습니다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -150,7 +150,7 @@
 <td width="33%" valign="top">
 <a href="https://www.bubbbly.com/christmas-cards"><img src="../assets/gifs/315.gif" width="100%" alt="Christmas Cards: 인터랙티브 크리스마스 카드"></a><br>
 <b><a href="https://www.bubbbly.com/christmas-cards">Christmas Cards: 인터랙티브 크리스마스 카드</a></b><br>
-<sub><a href="https://x.com/ann_nnng">@ann_nnng</a> · ♥ 488 · <a href="https://x.com/ann_nnng/status/2122283549000712249">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/ann_nnng">@ann_nnng</a> · ♥ 489 · <a href="https://x.com/ann_nnng/status/2122283549000712249">▶ 영상</a></sub><br>
 <sub>인터랙티브 크리스마스 카드 모음. 빨간 목도리를 두른 고양이가 창가에서 내리는 눈을 바라보는 카드 등이 있다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -179,7 +179,7 @@
 <td width="33%" valign="top">
 <a href="https://guizang.ai"><img src="../assets/gifs/469.gif" width="100%" alt="Guizang — 개인 웹사이트"></a><br>
 <b><a href="https://guizang.ai">Guizang — 개인 웹사이트</a></b><br>
-<sub>🆕 · <a href="https://x.com/op7418">@op7418</a> · ♥ 400 · <a href="https://x.com/op7418/status/2129473465493471252">게시물</a></sub><br>
+<sub>🆕 · <a href="https://x.com/op7418">@op7418</a> · ♥ 403 · <a href="https://x.com/op7418/status/2129473465493471252">게시물</a></sub><br>
 <sub>디자이너이자 크리에이터가 주로 Fable 5.2, Google Neon, Opus 5.5로 개인 사이트를 새로 만들었어요. 에셋은 Jimeng CLI와 Tripo CLI, 데이터는 개인 Agent 메모리 프로젝트에서 가져왔습니다.</sub>
 </td>
 </tr>
@@ -294,7 +294,7 @@
 <td width="33%" valign="top">
 <a href="https://crt-ident.vercel.app"><img src="../assets/gifs/444.gif" width="100%" alt="CRT Ident — 당신의 이름을 1986년 로고 애니메이션으로"></a><br>
 <b><a href="https://crt-ident.vercel.app">CRT Ident — 당신의 이름을 1986년 로고 애니메이션으로</a></b><br>
-<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 123 · <a href="https://x.com/AmirMushich/status/2127549864737399142">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 122 · <a href="https://x.com/AmirMushich/status/2127549864737399142">▶ 영상</a></sub><br>
 <sub>이름을 입력하면 1986년 CRT 스타일의 로고 아이덴트 애니메이션이 만들어진다. 제작자는 이걸로 Bethesda 로고를 만들었다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -364,7 +364,7 @@
 <td width="33%" valign="top">
 <a href="https://openvibes.si/robotics"><img src="../assets/gifs/483.gif" width="100%" alt="Robotics Engineering — 무료 인터랙티브 로봇공학 강의"></a><br>
 <b><a href="https://openvibes.si/robotics">Robotics Engineering — 무료 인터랙티브 로봇공학 강의</a></b><br>
-<sub>🆕 · <a href="https://x.com/eng_khairallah1">@eng_khairallah1</a> · ♥ 35 · <a href="https://x.com/eng_khairallah1/status/2129959413373173790">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/eng_khairallah1">@eng_khairallah1</a> · ♥ 39 · <a href="https://x.com/eng_khairallah1/status/2129959413373173790">▶ 영상</a></sub><br>
 <sub>회전 행렬부터 휴머노이드까지 16개 챕터, 챕터마다 픽 앤 플레이스, 리플로, 납땜, 배선을 직접 해 보는 3D 시뮬레이션이 있다. 3D 모델은 전부 Fable 5.2가 코드로 생성했다. 무료, 가입 불필요.</sub>
 </td>
 <td width="33%" valign="top">
@@ -390,7 +390,7 @@
 <td width="33%" valign="top">
 <a href="https://noclipepe.com/potato"><img src="../assets/gifs/484.gif" width="100%" alt="Potato. Finally. — 감자를 위한 출시 사이트"></a><br>
 <b><a href="https://noclipepe.com/potato">Potato. Finally. — 감자를 위한 출시 사이트</a></b><br>
-<sub>🆕 · <a href="https://x.com/noclipepe">@noclipepe</a> · ♥ 23 · <a href="https://x.com/noclipepe/status/2129995094740906477">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/noclipepe">@noclipepe</a> · ♥ 24 · <a href="https://x.com/noclipepe/status/2129995094740906477">▶ 영상</a></sub><br>
 <sub>Claude 에이전트 20개가 $999짜리 감자의 출시 사이트를 만들었다. 리퀴드 글래스, 3가지 마감, Pro 버전까지. Fable 5.2, $46.</sub>
 </td>
 </tr>
