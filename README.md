@@ -18,7 +18,7 @@
 
 </div>
 
-304 live works and 175 video demos built with Claude Fable 5.2, every link checked 2026-12-09. Updated daily; a ⭐ keeps it coming.
+Claude Fable 5.2 examples: 304 live works you can open (browser games, 3D worlds, web apps, animation) and 175 video demos, every link checked 2026-12-09. Updated daily; a ⭐ keeps it coming.
 
 ## 📑 Contents
 
