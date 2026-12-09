@@ -90,14 +90,14 @@
 <td width="33%" valign="top">
 <a href="https://xikhar.github.io/blight"><img src="assets/gifs/490.gif" width="100%" alt="BLIGHT — демо битвы с боссом в духе soulslike"></a><br>
 <b><a href="https://xikhar.github.io/blight">BLIGHT — демо битвы с боссом в духе soulslike</a></b><br>
-<sub>🆕 · <a href="https://x.com/xikhar">@xikhar</a> · ♥ 481 · <a href="https://x.com/xikhar/status/2130128573747036616">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/xikhar">@xikhar</a> · ♥ 505 · <a href="https://x.com/xikhar/status/2130128573747036616">▶ Видео</a></sub><br>
 <sub>Экшен-демо в духе soulslike, которое работает в браузере на Three.js. Ассеты сделаны в Tripo H3.5 и других моделях на fal, а риггинг и анимацию персонажей Fable 5.2 выполнил в Blender.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://guizang.ai"><img src="assets/gifs/469.gif" width="100%" alt="Guizang — личный сайт"></a><br>
-<b><a href="https://guizang.ai">Guizang — личный сайт</a></b><br>
-<sub>🆕 · <a href="https://x.com/op7418">@op7418</a> · ♥ 403 · <a href="https://x.com/op7418/status/2129473465493471252">Пост</a></sub><br>
-<sub>Дизайнер и автор контента переделал свой личный сайт в основном с Fable 5.2, Google Neon и Opus 5.5; ассеты — из Jimeng CLI и Tripo CLI, данные — из его личного проекта памяти для Agent.</sub>
+<a href="https://kevintngo.github.io/ashgate/"><img src="assets/gifs/493.gif" width="100%" alt="Ashgate — научно-фантастическая пошаговая RPG"></a><br>
+<b><a href="https://kevintngo.github.io/ashgate/">Ashgate — научно-фантастическая пошаговая RPG</a></b><br>
+<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 105 · <a href="https://x.com/kevin_t_ngo/status/2130441103069634673">▶ Видео</a></sub><br>
+<sub>Научно-фантастическая пошаговая RPG, в которую можно играть прямо в браузере. Сделана с помощью fal и Fable 5.2.</sub>
 </td>
 </tr>
 </table>
@@ -221,7 +221,7 @@
 <td width="33%" valign="top">
 <a href="https://meshy.land/g/neon-coast-diy57ugzvugx"><img src="assets/gifs/494.gif" width="100%" alt="Neon Coast — гонки с полицейской погоней в приморском городке"></a><br>
 <b><a href="https://meshy.land/g/neon-coast-diy57ugzvugx">Neon Coast — гонки с полицейской погоней в приморском городке</a></b><br>
-<sub>🆕 · <a href="https://x.com/IndieRoom_">@IndieRoom_</a> · ♥ 1.5k · <a href="https://x.com/IndieRoom_/status/2127679719244181962">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/IndieRoom_">@IndieRoom_</a> · ♥ 1.6k · <a href="https://x.com/IndieRoom_/status/2127679719244181962">▶ Видео</a></sub><br>
 <sub>Гонки с полицейской погоней, сделанные после выхода GTA 6: приморский городок, 12 машин, полиция на хвосте и 3 круга на время. Собрано на Fable 5.2 и Meshy Agent примерно за 10 часов и 170 долларов, без ручного моделирования.</sub>
 </td>
 <td width="33%" valign="top">
@@ -310,7 +310,7 @@
 <td width="33%" valign="top">
 <a href="https://xikhar.github.io/papertrails/"><img src="assets/gifs/330.gif" width="100%" alt="Papertrails: бесконечный бумажный мир-раскладушка"></a><br>
 <b><a href="https://xikhar.github.io/papertrails/">Papertrails: бесконечный бумажный мир-раскладушка</a></b><br>
-<sub><a href="https://x.com/xikhar">@xikhar</a> · ♥ 2.4k · <a href="https://x.com/xikhar/status/2122682962647122403">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/xikhar">@xikhar</a> · ♥ 2.5k · <a href="https://x.com/xikhar/status/2122682962647122403">▶ Видео</a></sub><br>
 <sub>Бумажный человечек идёт вперёд, а деревья, дома и холмы поднимаются из земли, как в книжке-раскладушке: пустыня, снег, лес, день и ночь. Сделано на Fable 5.2, Opus 5.5 и three.js.</sub><br>
 <sub><a href="https://github.com/xikhar/papertrails">Исходный код</a></sub>
 </td>
@@ -442,7 +442,7 @@
 <td width="33%" valign="top">
 <a href="https://opengame.io/@ball-zee/a-journey"><img src="assets/gifs/441.gif" width="100%" alt="A Journey — мир для сёрфинга внутри цилиндра О'Нила"></a><br>
 <b><a href="https://opengame.io/@ball-zee/a-journey">A Journey — мир для сёрфинга внутри цилиндра О'Нила</a></b><br>
-<sub><a href="https://x.com/KaladinOG">@KaladinOG</a> · ♥ 247 · <a href="https://x.com/KaladinOG/status/2127480224874889592">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/KaladinOG">@KaladinOG</a> · ♥ 249 · <a href="https://x.com/KaladinOG/status/2127480224874889592">▶ Видео</a></sub><br>
 <sub>Исследуйте пустыню, снега и луга на внутренней поверхности цилиндра О'Нила — на доске или с джетпаком. three.js + WebGPU, сделано с Claude Fable 5.2 за несколько дней.</sub>
 </td>
 </tr>
@@ -559,7 +559,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/deedy/chess-chatarunga"><img src="assets/gifs/420.gif" width="100%" alt="Chatarunga — шахматный движок на Rust без зависимостей"></a><br>
 <b><a href="https://github.com/deedy/chess-chatarunga">Chatarunga — шахматный движок на Rust без зависимостей</a></b><br>
-<sub><a href="https://x.com/deedydas">@deedydas</a> · ♥ 906 · <a href="https://x.com/deedydas/status/2126140365208224057">Пост</a></sub><br>
+<sub><a href="https://x.com/deedydas">@deedydas</a> · ♥ 907 · <a href="https://x.com/deedydas/status/2126140365208224057">Пост</a></sub><br>
 <sub>Шахматный движок, написанный с нуля на Rust без зависимостей, с рейтингом ELO 3533, входит в топ-50–100 мира. Набирает 37% против движка номер один Stockfish и ставит ему мат в 7% партий. Полностью с открытым кодом, сделан примерно за $50 вычислений с помощью Fable и ещё нескольких инструментов.</sub>
 </td>
 <td width="33%" valign="top">
@@ -587,7 +587,7 @@
 <td width="33%" valign="top">
 <a href="https://v2.video/riley/the-history-of-writing/v1"><img src="assets/gifs/039.gif" width="100%" alt="The History of Writing"></a><br>
 <b><a href="https://v2.video/riley/the-history-of-writing/v1">The History of Writing</a></b><br>
-<sub><a href="https://x.com/rileybrown">@rileybrown</a> · ♥ 664 · <a href="https://x.com/rileybrown/status/2119946022767980985">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/rileybrown">@rileybrown</a> · ♥ 665 · <a href="https://x.com/rileybrown/status/2119946022767980985">▶ Видео</a></sub><br>
 <sub>Интерактивный фильм из одного промпта; промпт и файлы опубликованы.</sub><br>
 <sub><a href="https://x.com/rileybrown/status/2119946022767980985">📝 Промпт автора (бесплатно)</a></sub>
 </td>
@@ -596,7 +596,7 @@
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp"><img src="assets/gifs/446.gif" width="100%" alt="Pachinko Noise Synth — модульный синтезатор жёсткого нойза с визуалом в стиле пачинко"></a><br>
 <b><a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp">Pachinko Noise Synth — модульный синтезатор жёсткого нойза с визуалом в стиле пачинко</a></b><br>
-<sub><a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 630 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 631 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ Видео</a></sub><br>
 <sub>Модульный синтезатор harsh noise на пределе, с нарочито избыточным визуалом в стиле пачинко, вдохновлённый гипербарочной эстетикой. Полностью патчится, есть случайные пресеты и punch-in-эффекты. Сделан с Fable 5.2, Opus 5.5 и Astra 6.2.</sub>
 </td>
 <td width="33%" valign="top">
@@ -651,7 +651,7 @@
 <td width="33%" valign="top">
 <a href="https://guizang.ai"><img src="assets/gifs/469.gif" width="100%" alt="Guizang — личный сайт"></a><br>
 <b><a href="https://guizang.ai">Guizang — личный сайт</a></b><br>
-<sub>🆕 · <a href="https://x.com/op7418">@op7418</a> · ♥ 403 · <a href="https://x.com/op7418/status/2129473465493471252">Пост</a></sub><br>
+<sub>🆕 · <a href="https://x.com/op7418">@op7418</a> · ♥ 402 · <a href="https://x.com/op7418/status/2129473465493471252">Пост</a></sub><br>
 <sub>Дизайнер и автор контента переделал свой личный сайт в основном с Fable 5.2, Google Neon и Opus 5.5; ассеты — из Jimeng CLI и Tripo CLI, данные — из его личного проекта памяти для Agent.</sub>
 </td>
 </tr>
@@ -681,7 +681,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/moritzkremb/robovac-pov"><img src="assets/gifs/334.gif" width="100%" alt="Robovac POV: реалистичный фильм глазами робота-пылесоса"></a><br>
 <b><a href="https://github.com/moritzkremb/robovac-pov">Robovac POV: реалистичный фильм глазами робота-пылесоса</a></b><br>
-<sub><a href="https://x.com/moritzkremb">@moritzkremb</a> · ♥ 464 · <a href="https://x.com/moritzkremb/status/2122702891819377117">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/moritzkremb">@moritzkremb</a> · ♥ 465 · <a href="https://x.com/moritzkremb/status/2122702891819377117">▶ Видео</a></sub><br>
 <sub>53-секундный фильм, сделанный только кодом: мир на C++, собственный GPU-трассировщик путей, симуляция камеры с фокусом, размытием движения и зерном, ковёр примерно из 900,000 ворсинок и звук, синтезированный на Python.</sub>
 </td>
 </tr>
@@ -711,7 +711,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/castle-cinematic"><img src="assets/gifs/302.gif" width="100%" alt="Castle Cinematic"></a><br>
 <b><a href="https://github.com/Leonxlnx/castle-cinematic">Castle Cinematic</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 328 · <a href="https://x.com/LexnLin/status/2122112228522623459">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 329 · <a href="https://x.com/LexnLin/status/2122112228522623459">▶ Видео</a></sub><br>
 <sub>45-секундный 4K-ролик о готическом замке на скале на закате. Каждый кадр создан примерно 9 000 строками Python в Blender, без 3D-ассетов и текстур.</sub>
 </td>
 <td width="33%" valign="top">
@@ -746,7 +746,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/ink-dragon"><img src="assets/gifs/335.gif" width="100%" alt="Ink Dragon: капля чернил превращается в дракона"></a><br>
 <b><a href="https://github.com/Leonxlnx/ink-dragon">Ink Dragon: капля чернил превращается в дракона</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 213 · <a href="https://x.com/LexnLin/status/2122698775831671258">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 214 · <a href="https://x.com/LexnLin/status/2122698775831671258">▶ Видео</a></sub><br>
 <sub>45-секундный фильм в Blender: капля чёрных чернил падает в воду и становится драконом. Симуляция чернил, объёмы и рендер полностью сгенерированы Python-скриптами.</sub>
 </td>
 </tr>
@@ -774,7 +774,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/anstapnever/blackout"><img src="assets/gifs/052.gif" width="100%" alt="Blackout"></a><br>
 <b><a href="https://github.com/anstapnever/blackout">Blackout</a></b><br>
-<sub><a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 116 · <a href="https://x.com/anstapnever/status/2119915123070644263">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 115 · <a href="https://x.com/anstapnever/status/2119915123070644263">▶ Видео</a></sub><br>
 <sub>79-секундная аниме-короткометражка, всё на коде.</sub><br>
 <sub><a href="https://x.com/anstapnever/status/2119915123070644263">📝 Промпт автора (бесплатно)</a></sub>
 </td>
@@ -808,7 +808,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/imjustnewatai/status/2120383964686729410"><img src="assets/gifs/152.gif" width="100%" alt="Симфония в форме обучающего прогона"></a><br>
 <b><a href="https://x.com/imjustnewatai/status/2120383964686729410">Симфония в форме обучающего прогона</a></b><br>
-<sub><a href="https://x.com/imjustnewatai">@imjustnewatai</a> · ♥ 9.7k · <a href="https://x.com/imjustnewatai/status/2120383964686729410">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/imjustnewatai">@imjustnewatai</a> · ♥ 9.6k · <a href="https://x.com/imjustnewatai/status/2120383964686729410">▶ Видео</a></sub><br>
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/ru/prompts/?w=a-symphony-shaped-like-a-training-run&ref=gh"><b>✨ Получить промпт</b></a></sub>
 </td>
@@ -910,7 +910,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/mattshumer_/status/2129971500069376493"><img src="assets/gifs/487.gif" width="100%" alt="3D-сцена боя в духе «Тихоокеанского рубежа», собранная в Blender и анимированная в Higgsfield HappyWan"></a><br>
 <b><a href="https://x.com/mattshumer_/status/2129971500069376493">3D-сцена боя в духе «Тихоокеанского рубежа», собранная в Blender и анимированная в Higgsfield HappyWan</a></b><br>
-<sub>🆕 · <a href="https://x.com/mattshumer_">@mattshumer_</a> · ♥ 3.9k · <a href="https://x.com/mattshumer_/status/2129971500069376493">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/mattshumer_">@mattshumer_</a> · ♥ 4.0k · <a href="https://x.com/mattshumer_/status/2129971500069376493">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

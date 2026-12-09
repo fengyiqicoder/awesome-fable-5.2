@@ -90,14 +90,14 @@ Publicados en los últimos 3 días, por número de me gusta.
 <td width="33%" valign="top">
 <a href="https://xikhar.github.io/blight"><img src="assets/gifs/490.gif" width="100%" alt="BLIGHT — demo de combate contra un jefe estilo soulslike"></a><br>
 <b><a href="https://xikhar.github.io/blight">BLIGHT — demo de combate contra un jefe estilo soulslike</a></b><br>
-<sub>🆕 · <a href="https://x.com/xikhar">@xikhar</a> · ♥ 481 · <a href="https://x.com/xikhar/status/2130128573747036616">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/xikhar">@xikhar</a> · ♥ 505 · <a href="https://x.com/xikhar/status/2130128573747036616">▶ Video</a></sub><br>
 <sub>Una demo de acción soulslike que corre en el navegador con Three.js. Los assets salieron de Tripo H3.5 y otros modelos en fal, y Fable 5.2 hizo el rigging y la animación de los personajes en Blender.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://guizang.ai"><img src="assets/gifs/469.gif" width="100%" alt="Guizang — una web personal"></a><br>
-<b><a href="https://guizang.ai">Guizang — una web personal</a></b><br>
-<sub>🆕 · <a href="https://x.com/op7418">@op7418</a> · ♥ 403 · <a href="https://x.com/op7418/status/2129473465493471252">Publicación</a></sub><br>
-<sub>Un diseñador y creador rehízo su web personal principalmente con Fable 5.2, Google Neon y Opus 5.5, con recursos de Jimeng CLI y Tripo CLI y datos de su proyecto personal de memoria para Agent.</sub>
+<a href="https://kevintngo.github.io/ashgate/"><img src="assets/gifs/493.gif" width="100%" alt="Ashgate — un RPG por turnos de ciencia ficción"></a><br>
+<b><a href="https://kevintngo.github.io/ashgate/">Ashgate — un RPG por turnos de ciencia ficción</a></b><br>
+<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 105 · <a href="https://x.com/kevin_t_ngo/status/2130441103069634673">▶ Video</a></sub><br>
+<sub>Un RPG por turnos de ciencia ficción que se juega en el navegador, hecho con fal y Fable 5.2.</sub>
 </td>
 </tr>
 </table>
@@ -221,7 +221,7 @@ Publicados en los últimos 3 días, por número de me gusta.
 <td width="33%" valign="top">
 <a href="https://meshy.land/g/neon-coast-diy57ugzvugx"><img src="assets/gifs/494.gif" width="100%" alt="Neon Coast — carreras con persecución policial en un pueblo costero"></a><br>
 <b><a href="https://meshy.land/g/neon-coast-diy57ugzvugx">Neon Coast — carreras con persecución policial en un pueblo costero</a></b><br>
-<sub>🆕 · <a href="https://x.com/IndieRoom_">@IndieRoom_</a> · ♥ 1.5k · <a href="https://x.com/IndieRoom_/status/2127679719244181962">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/IndieRoom_">@IndieRoom_</a> · ♥ 1.6k · <a href="https://x.com/IndieRoom_/status/2127679719244181962">▶ Video</a></sub><br>
 <sub>Un juego de carreras con persecución policial hecho tras la salida de GTA 6: un pueblo costero, 12 coches, la policía pisándote los talones y 3 vueltas cronometradas. Hecho con Fable 5.2 y Meshy Agent en unas 10 horas por 170 dólares, sin modelado a mano.</sub>
 </td>
 <td width="33%" valign="top">
@@ -310,7 +310,7 @@ Publicados en los últimos 3 días, por número de me gusta.
 <td width="33%" valign="top">
 <a href="https://xikhar.github.io/papertrails/"><img src="assets/gifs/330.gif" width="100%" alt="Papertrails: un mundo de papel desplegable sin fin"></a><br>
 <b><a href="https://xikhar.github.io/papertrails/">Papertrails: un mundo de papel desplegable sin fin</a></b><br>
-<sub><a href="https://x.com/xikhar">@xikhar</a> · ♥ 2.4k · <a href="https://x.com/xikhar/status/2122682962647122403">▶ Video</a></sub><br>
+<sub><a href="https://x.com/xikhar">@xikhar</a> · ♥ 2.5k · <a href="https://x.com/xikhar/status/2122682962647122403">▶ Video</a></sub><br>
 <sub>Una figura de papel avanza mientras árboles, casas y colinas se levantan del suelo como en un libro pop-up, entre desierto, nieve, bosque, día y noche. Hecho con Fable 5.2, Opus 5.5 y three.js.</sub><br>
 <sub><a href="https://github.com/xikhar/papertrails">Código fuente</a></sub>
 </td>
@@ -442,7 +442,7 @@ Publicados en los últimos 3 días, por número de me gusta.
 <td width="33%" valign="top">
 <a href="https://opengame.io/@ball-zee/a-journey"><img src="assets/gifs/441.gif" width="100%" alt="A Journey — un mundo surfeable dentro de un cilindro de O'Neill"></a><br>
 <b><a href="https://opengame.io/@ball-zee/a-journey">A Journey — un mundo surfeable dentro de un cilindro de O'Neill</a></b><br>
-<sub><a href="https://x.com/KaladinOG">@KaladinOG</a> · ♥ 247 · <a href="https://x.com/KaladinOG/status/2127480224874889592">▶ Video</a></sub><br>
+<sub><a href="https://x.com/KaladinOG">@KaladinOG</a> · ♥ 249 · <a href="https://x.com/KaladinOG/status/2127480224874889592">▶ Video</a></sub><br>
 <sub>Explora desierto, nieve y praderas por el interior de un cilindro de O'Neill, en tabla o con jetpack. three.js + WebGPU, hecho con Claude Fable 5.2 en unos pocos días.</sub>
 </td>
 </tr>
@@ -559,7 +559,7 @@ Publicados en los últimos 3 días, por número de me gusta.
 <td width="33%" valign="top">
 <a href="https://github.com/deedy/chess-chatarunga"><img src="assets/gifs/420.gif" width="100%" alt="Chatarunga — un motor de ajedrez en Rust sin dependencias"></a><br>
 <b><a href="https://github.com/deedy/chess-chatarunga">Chatarunga — un motor de ajedrez en Rust sin dependencias</a></b><br>
-<sub><a href="https://x.com/deedydas">@deedydas</a> · ♥ 906 · <a href="https://x.com/deedydas/status/2126140365208224057">Publicación</a></sub><br>
+<sub><a href="https://x.com/deedydas">@deedydas</a> · ♥ 907 · <a href="https://x.com/deedydas/status/2126140365208224057">Publicación</a></sub><br>
 <sub>Un motor de ajedrez escrito desde cero en Rust sin dependencias, con ELO 3533, entre los 50 y 100 mejores del mundo. Saca un 37% frente a Stockfish, el motor número uno, y le da jaque mate en el 7% de las partidas. Totalmente de código abierto, hecho con unos $50 de cómputo usando Fable y algunas herramientas más.</sub>
 </td>
 <td width="33%" valign="top">
@@ -587,7 +587,7 @@ Publicados en los últimos 3 días, por número de me gusta.
 <td width="33%" valign="top">
 <a href="https://v2.video/riley/the-history-of-writing/v1"><img src="assets/gifs/039.gif" width="100%" alt="The History of Writing"></a><br>
 <b><a href="https://v2.video/riley/the-history-of-writing/v1">The History of Writing</a></b><br>
-<sub><a href="https://x.com/rileybrown">@rileybrown</a> · ♥ 664 · <a href="https://x.com/rileybrown/status/2119946022767980985">▶ Video</a></sub><br>
+<sub><a href="https://x.com/rileybrown">@rileybrown</a> · ♥ 665 · <a href="https://x.com/rileybrown/status/2119946022767980985">▶ Video</a></sub><br>
 <sub>Una película interactiva a partir de un solo prompt; prompt y archivos compartidos.</sub><br>
 <sub><a href="https://x.com/rileybrown/status/2119946022767980985">📝 Prompt del creador (gratis)</a></sub>
 </td>
@@ -596,7 +596,7 @@ Publicados en los últimos 3 días, por número de me gusta.
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp"><img src="assets/gifs/446.gif" width="100%" alt="Pachinko Noise Synth — un sintetizador modular de ruido áspero con estética pachinko"></a><br>
 <b><a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp">Pachinko Noise Synth — un sintetizador modular de ruido áspero con estética pachinko</a></b><br>
-<sub><a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 630 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ Video</a></sub><br>
+<sub><a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 631 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ Video</a></sub><br>
 <sub>Un sintetizador modular de harsh noise llevado al extremo, con visuales exagerados al estilo pachinko e inspirado en la estética hiperbarroca. Totalmente parcheable, con presets aleatorizables y efectos punch-in. Hecho con Fable 5.2, Opus 5.5 y Astra 6.2.</sub>
 </td>
 <td width="33%" valign="top">
@@ -651,7 +651,7 @@ Publicados en los últimos 3 días, por número de me gusta.
 <td width="33%" valign="top">
 <a href="https://guizang.ai"><img src="assets/gifs/469.gif" width="100%" alt="Guizang — una web personal"></a><br>
 <b><a href="https://guizang.ai">Guizang — una web personal</a></b><br>
-<sub>🆕 · <a href="https://x.com/op7418">@op7418</a> · ♥ 403 · <a href="https://x.com/op7418/status/2129473465493471252">Publicación</a></sub><br>
+<sub>🆕 · <a href="https://x.com/op7418">@op7418</a> · ♥ 402 · <a href="https://x.com/op7418/status/2129473465493471252">Publicación</a></sub><br>
 <sub>Un diseñador y creador rehízo su web personal principalmente con Fable 5.2, Google Neon y Opus 5.5, con recursos de Jimeng CLI y Tripo CLI y datos de su proyecto personal de memoria para Agent.</sub>
 </td>
 </tr>
@@ -681,7 +681,7 @@ Publicados en los últimos 3 días, por número de me gusta.
 <td width="33%" valign="top">
 <a href="https://github.com/moritzkremb/robovac-pov"><img src="assets/gifs/334.gif" width="100%" alt="Robovac POV: un corto realista desde la vista de un robot aspirador"></a><br>
 <b><a href="https://github.com/moritzkremb/robovac-pov">Robovac POV: un corto realista desde la vista de un robot aspirador</a></b><br>
-<sub><a href="https://x.com/moritzkremb">@moritzkremb</a> · ♥ 464 · <a href="https://x.com/moritzkremb/status/2122702891819377117">▶ Video</a></sub><br>
+<sub><a href="https://x.com/moritzkremb">@moritzkremb</a> · ♥ 465 · <a href="https://x.com/moritzkremb/status/2122702891819377117">▶ Video</a></sub><br>
 <sub>Un corto de 53 segundos hecho solo con código: un mundo escrito en C++, un path tracer propio en GPU, una cámara simulada con enfoque, desenfoque de movimiento y grano, una alfombra de unas 900,000 fibras y sonido sintetizado en Python.</sub>
 </td>
 </tr>
@@ -711,7 +711,7 @@ Publicados en los últimos 3 días, por número de me gusta.
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/castle-cinematic"><img src="assets/gifs/302.gif" width="100%" alt="Castle Cinematic"></a><br>
 <b><a href="https://github.com/Leonxlnx/castle-cinematic">Castle Cinematic</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 328 · <a href="https://x.com/LexnLin/status/2122112228522623459">▶ Video</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 329 · <a href="https://x.com/LexnLin/status/2122112228522623459">▶ Video</a></sub><br>
 <sub>Un corto de 45 segundos en 4K de un castillo gótico sobre un acantilado al atardecer. Cada fotograma sale de unas 9.000 líneas de Python en Blender, sin assets 3D ni texturas.</sub>
 </td>
 <td width="33%" valign="top">
@@ -746,7 +746,7 @@ Publicados en los últimos 3 días, por número de me gusta.
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/ink-dragon"><img src="assets/gifs/335.gif" width="100%" alt="Ink Dragon: una gota de tinta se convierte en dragón"></a><br>
 <b><a href="https://github.com/Leonxlnx/ink-dragon">Ink Dragon: una gota de tinta se convierte en dragón</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 213 · <a href="https://x.com/LexnLin/status/2122698775831671258">▶ Video</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 214 · <a href="https://x.com/LexnLin/status/2122698775831671258">▶ Video</a></sub><br>
 <sub>Un corto de Blender de 45 segundos en el que una gota de tinta negra cae al agua y se vuelve un dragón. La simulación de tinta, los volúmenes y el render se generan con scripts de Python.</sub>
 </td>
 </tr>
@@ -774,7 +774,7 @@ Publicados en los últimos 3 días, por número de me gusta.
 <td width="33%" valign="top">
 <a href="https://github.com/anstapnever/blackout"><img src="assets/gifs/052.gif" width="100%" alt="Blackout"></a><br>
 <b><a href="https://github.com/anstapnever/blackout">Blackout</a></b><br>
-<sub><a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 116 · <a href="https://x.com/anstapnever/status/2119915123070644263">▶ Video</a></sub><br>
+<sub><a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 115 · <a href="https://x.com/anstapnever/status/2119915123070644263">▶ Video</a></sub><br>
 <sub>Un corto anime de 79 segundos, todo en código.</sub><br>
 <sub><a href="https://x.com/anstapnever/status/2119915123070644263">📝 Prompt del creador (gratis)</a></sub>
 </td>
@@ -808,7 +808,7 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/imjustnewatai/status/2120383964686729410"><img src="assets/gifs/152.gif" width="100%" alt="Una sinfonía con forma de entrenamiento de modelo"></a><br>
 <b><a href="https://x.com/imjustnewatai/status/2120383964686729410">Una sinfonía con forma de entrenamiento de modelo</a></b><br>
-<sub><a href="https://x.com/imjustnewatai">@imjustnewatai</a> · ♥ 9.7k · <a href="https://x.com/imjustnewatai/status/2120383964686729410">▶ Video</a></sub><br>
+<sub><a href="https://x.com/imjustnewatai">@imjustnewatai</a> · ♥ 9.6k · <a href="https://x.com/imjustnewatai/status/2120383964686729410">▶ Video</a></sub><br>
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/es/prompts/?w=a-symphony-shaped-like-a-training-run&ref=gh"><b>✨ Consigue el prompt</b></a></sub>
 </td>
@@ -910,7 +910,7 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/mattshumer_/status/2129971500069376493"><img src="assets/gifs/487.gif" width="100%" alt="Una escena de pelea 3D al estilo Pacific Rim creada en Blender y animada con Higgsfield HappyWan"></a><br>
 <b><a href="https://x.com/mattshumer_/status/2129971500069376493">Una escena de pelea 3D al estilo Pacific Rim creada en Blender y animada con Higgsfield HappyWan</a></b><br>
-<sub>🆕 · <a href="https://x.com/mattshumer_">@mattshumer_</a> · ♥ 3.9k · <a href="https://x.com/mattshumer_/status/2129971500069376493">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/mattshumer_">@mattshumer_</a> · ♥ 4.0k · <a href="https://x.com/mattshumer_/status/2129971500069376493">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

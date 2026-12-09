@@ -87,7 +87,7 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://github.com/deedy/chess-chatarunga"><img src="../assets/gifs/420.gif" width="100%" alt="Chatarunga — un moteur d'échecs en Rust sans dépendances"></a><br>
 <b><a href="https://github.com/deedy/chess-chatarunga">Chatarunga — un moteur d'échecs en Rust sans dépendances</a></b><br>
-<sub><a href="https://x.com/deedydas">@deedydas</a> · ♥ 906 · <a href="https://x.com/deedydas/status/2126140365208224057">Publication</a></sub><br>
+<sub><a href="https://x.com/deedydas">@deedydas</a> · ♥ 907 · <a href="https://x.com/deedydas/status/2126140365208224057">Publication</a></sub><br>
 <sub>Un moteur d'échecs écrit de zéro en Rust sans aucune dépendance, ELO 3533, dans le top 50–100 mondial. Il marque 37% face à Stockfish, le moteur numéro un, et le met échec et mat dans 7% des parties. Entièrement open source, réalisé avec environ 50 $ de calcul en utilisant Fable et quelques autres outils.</sub>
 </td>
 <td width="33%" valign="top">
@@ -115,7 +115,7 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://v2.video/riley/the-history-of-writing/v1"><img src="../assets/gifs/039.gif" width="100%" alt="The History of Writing"></a><br>
 <b><a href="https://v2.video/riley/the-history-of-writing/v1">The History of Writing</a></b><br>
-<sub><a href="https://x.com/rileybrown">@rileybrown</a> · ♥ 664 · <a href="https://x.com/rileybrown/status/2119946022767980985">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/rileybrown">@rileybrown</a> · ♥ 665 · <a href="https://x.com/rileybrown/status/2119946022767980985">▶ Vidéo</a></sub><br>
 <sub>Un film interactif à partir d'un prompt ; prompt et fichiers partagés.</sub><br>
 <sub><a href="https://x.com/rileybrown/status/2119946022767980985">📝 Prompt du créateur (gratuit)</a></sub>
 </td>
@@ -124,7 +124,7 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp"><img src="../assets/gifs/446.gif" width="100%" alt="Pachinko Noise Synth — un synthé modulaire de harsh noise aux visuels pachinko"></a><br>
 <b><a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp">Pachinko Noise Synth — un synthé modulaire de harsh noise aux visuels pachinko</a></b><br>
-<sub><a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 630 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 631 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ Vidéo</a></sub><br>
 <sub>Un synthétiseur modulaire de harsh noise poussé à l'extrême, avec des visuels exubérants façon pachinko, inspiré par l'esthétique hyperbaroque. Entièrement patchable, avec des presets aléatoires et des effets punch-in. Fait avec Fable 5.2, Opus 5.5 et Astra 6.2.</sub>
 </td>
 <td width="33%" valign="top">
@@ -179,7 +179,7 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://guizang.ai"><img src="../assets/gifs/469.gif" width="100%" alt="Guizang — un site personnel"></a><br>
 <b><a href="https://guizang.ai">Guizang — un site personnel</a></b><br>
-<sub>🆕 · <a href="https://x.com/op7418">@op7418</a> · ♥ 403 · <a href="https://x.com/op7418/status/2129473465493471252">Publication</a></sub><br>
+<sub>🆕 · <a href="https://x.com/op7418">@op7418</a> · ♥ 402 · <a href="https://x.com/op7418/status/2129473465493471252">Publication</a></sub><br>
 <sub>Un designer et créateur a refait son site personnel principalement avec Fable 5.2, Google Neon et Opus 5.5, avec des assets issus de Jimeng CLI et Tripo CLI et des données de son projet personnel de mémoire pour Agent.</sub>
 </td>
 </tr>
@@ -343,7 +343,7 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="http://promptronic3000.com"><img src="../assets/gifs/358.gif" width="100%" alt="Promptronic 3000"></a><br>
 <b><a href="http://promptronic3000.com">Promptronic 3000</a></b><br>
-<sub><a href="https://x.com/fabianstelzer">@fabianstelzer</a> · ♥ 55 · <a href="https://x.com/fabianstelzer/status/2123121678670520627">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/fabianstelzer">@fabianstelzer</a> · ♥ 54 · <a href="https://x.com/fabianstelzer/status/2123121678670520627">▶ Vidéo</a></sub><br>
 <sub>Un synthétiseur modulaire à agents sur le web : branchez Claude ou un autre agent via MCP pour créer des patchs, voire de nouveaux modules, puis partagez-les par URL.</sub>
 </td>
 <td width="33%" valign="top">
@@ -364,7 +364,7 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://openvibes.si/robotics"><img src="../assets/gifs/483.gif" width="100%" alt="Robotics Engineering — un cours de robotique interactif et gratuit"></a><br>
 <b><a href="https://openvibes.si/robotics">Robotics Engineering — un cours de robotique interactif et gratuit</a></b><br>
-<sub>🆕 · <a href="https://x.com/eng_khairallah1">@eng_khairallah1</a> · ♥ 39 · <a href="https://x.com/eng_khairallah1/status/2129959413373173790">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/eng_khairallah1">@eng_khairallah1</a> · ♥ 41 · <a href="https://x.com/eng_khairallah1/status/2129959413373173790">▶ Vidéo</a></sub><br>
 <sub>16 chapitres, des matrices de rotation aux humanoïdes, chacun avec une simulation 3D à manipuler : pick and place, refusion, soudure, branchement. Fable 5.2 a généré tous les modèles 3D en code. Gratuit, sans inscription.</sub>
 </td>
 <td width="33%" valign="top">

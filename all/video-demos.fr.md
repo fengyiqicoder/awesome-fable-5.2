@@ -25,7 +25,7 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <td width="33%" valign="top">
 <a href="https://x.com/imjustnewatai/status/2120383964686729410"><img src="../assets/gifs/152.gif" width="100%" alt="Une symphonie en forme d'entraînement de modèle"></a><br>
 <b><a href="https://x.com/imjustnewatai/status/2120383964686729410">Une symphonie en forme d'entraînement de modèle</a></b><br>
-<sub><a href="https://x.com/imjustnewatai">@imjustnewatai</a> · ♥ 9.7k · <a href="https://x.com/imjustnewatai/status/2120383964686729410">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/imjustnewatai">@imjustnewatai</a> · ♥ 9.6k · <a href="https://x.com/imjustnewatai/status/2120383964686729410">▶ Vidéo</a></sub><br>
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/fr/prompts/?w=a-symphony-shaped-like-a-training-run&ref=gh"><b>✨ Obtenir le prompt</b></a></sub>
 </td>
@@ -127,7 +127,7 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <td width="33%" valign="top">
 <a href="https://x.com/mattshumer_/status/2129971500069376493"><img src="../assets/gifs/487.gif" width="100%" alt="Une scène de combat 3D façon Pacific Rim créée dans Blender et animée avec Higgsfield HappyWan"></a><br>
 <b><a href="https://x.com/mattshumer_/status/2129971500069376493">Une scène de combat 3D façon Pacific Rim créée dans Blender et animée avec Higgsfield HappyWan</a></b><br>
-<sub>🆕 · <a href="https://x.com/mattshumer_">@mattshumer_</a> · ♥ 3.9k · <a href="https://x.com/mattshumer_/status/2129971500069376493">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/mattshumer_">@mattshumer_</a> · ♥ 4.0k · <a href="https://x.com/mattshumer_/status/2129971500069376493">▶ Vidéo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -318,20 +318,26 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <sub><a href="https://fablelist.000ooo.ooo/fr/prompts/?w=fast-camera-3d-scene&ref=gh"><b>✨ Obtenir le prompt</b></a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/mattshumer_/status/2130384945474335173"><img src="../assets/gifs/495.gif" width="100%" alt="Vibe Directing : une scène mise en place dans Blender puis animée avec Higgsfield HappyWan"></a><br>
+<b><a href="https://x.com/mattshumer_/status/2130384945474335173">Vibe Directing : une scène mise en place dans Blender puis animée avec Higgsfield HappyWan</a></b><br>
+<sub>🆕 · <a href="https://x.com/mattshumer_">@mattshumer_</a> · ♥ 1.6k · <a href="https://x.com/mattshumer_/status/2130384945474335173">▶ Vidéo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/JungleSilicon/status/2120452158961397975"><img src="../assets/gifs/213.gif" width="100%" alt="Gaussian splats en pixel art"></a><br>
 <b><a href="https://x.com/JungleSilicon/status/2120452158961397975">Gaussian splats en pixel art</a></b><br>
 <sub><a href="https://x.com/JungleSilicon">@JungleSilicon</a> · ♥ 1.6k · <a href="https://x.com/JungleSilicon/status/2120452158961397975">▶ Vidéo</a></sub><br>
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/fr/prompts/?w=pixel-art-gaussian-splats&ref=gh"><b>✨ Obtenir le prompt</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/ChrisGPT/status/2122866766590173419"><img src="../assets/gifs/346.gif" width="100%" alt="Un jeu de survie sous-marine, créé en 4 jours"></a><br>
 <b><a href="https://x.com/ChrisGPT/status/2122866766590173419">Un jeu de survie sous-marine, créé en 4 jours</a></b><br>
 <sub><a href="https://x.com/ChrisGPT">@ChrisGPT</a> · ♥ 1.5k · <a href="https://x.com/ChrisGPT/status/2122866766590173419">▶ Vidéo</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/ryanvogel/status/2122000027543617844"><img src="../assets/gifs/304.gif" width="100%" alt="Un court-métrage Portal 2 rendu dans Blender"></a><br>
 <b><a href="https://x.com/ryanvogel/status/2122000027543617844">Un court-métrage Portal 2 rendu dans Blender</a></b><br>
@@ -345,6 +351,8 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/fr/prompts/?w=glass-pool-fable-vs-opus&ref=gh"><b>✨ Obtenir le prompt</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/RezAIT00/status/2120498246426706176"><img src="../assets/gifs/193.gif" width="100%" alt="Réveillé avec ça : environnement de jeu dans Blender + Unreal"></a><br>
 <b><a href="https://x.com/RezAIT00/status/2120498246426706176">Réveillé avec ça : environnement de jeu dans Blender + Unreal</a></b><br>
@@ -352,8 +360,6 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/fr/prompts/?w=woke-up-to-this-game-environment-in-blender&ref=gh"><b>✨ Obtenir le prompt</b></a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/DeryaTR_/status/2120382619082727604"><img src="../assets/gifs/238.gif" width="100%" alt="La vie d'un lymphocyte T, un film de 8 minutes"></a><br>
 <b><a href="https://x.com/DeryaTR_/status/2120382619082727604">La vie d'un lymphocyte T, un film de 8 minutes</a></b><br>
@@ -368,20 +374,28 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/fr/prompts/?w=previz-run-cycles-from-three-words&ref=gh"><b>✨ Obtenir le prompt</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/viktoroddy/status/2122711903877358056"><img src="../assets/gifs/341.gif" width="100%" alt="Une série de landing pages de marque qui ont du goût"></a><br>
 <b><a href="https://x.com/viktoroddy/status/2122711903877358056">Une série de landing pages de marque qui ont du goût</a></b><br>
 <sub><a href="https://x.com/viktoroddy">@viktoroddy</a> · ♥ 1.4k · <a href="https://x.com/viktoroddy/status/2122711903877358056">▶ Vidéo</a></sub><br>
 
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Stefan_3D_AI/status/2129510365717565648"><img src="../assets/gifs/477.gif" width="100%" alt="Un buggy-baignoire pilotable dans Unity, sans aucune expérience d'Unity"></a><br>
+<b><a href="https://x.com/Stefan_3D_AI/status/2129510365717565648">Un buggy-baignoire pilotable dans Unity, sans aucune expérience d'Unity</a></b><br>
+<sub>🆕 · <a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a> · ♥ 1.3k · <a href="https://x.com/Stefan_3D_AI/status/2129510365717565648">▶ Vidéo</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/Yokohara_h/status/2121301810363465749"><img src="../assets/gifs/325.gif" width="100%" alt="Animation de personnage dans Blender à partir d'instructions simples"></a><br>
 <b><a href="https://x.com/Yokohara_h/status/2121301810363465749">Animation de personnage dans Blender à partir d'instructions simples</a></b><br>
 <sub><a href="https://x.com/Yokohara_h">@Yokohara_h</a> · ♥ 1.3k · <a href="https://x.com/Yokohara_h/status/2121301810363465749">▶ Vidéo</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/xikhar/status/2119966147328299284"><img src="../assets/gifs/156.gif" width="100%" alt="Bugatti Tourbillon modélisée et rendue dans Blender"></a><br>
 <b><a href="https://x.com/xikhar/status/2119966147328299284">Bugatti Tourbillon modélisée et rendue dans Blender</a></b><br>
@@ -395,14 +409,14 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <sub><a href="https://x.com/tobiadonadon_">@tobiadonadon_</a> · ♥ 1.2k · <a href="https://x.com/tobiadonadon_/status/2127825058920108225">▶ Vidéo</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Stefan_3D_AI/status/2125493150517268588"><img src="../assets/gifs/408.gif" width="100%" alt="Sculpture par IA : 32 139 vrais coups de brosse dans Blender"></a><br>
 <b><a href="https://x.com/Stefan_3D_AI/status/2125493150517268588">Sculpture par IA : 32 139 vrais coups de brosse dans Blender</a></b><br>
 <sub><a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a> · ♥ 1.2k · <a href="https://x.com/Stefan_3D_AI/status/2125493150517268588">▶ Vidéo</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/nakazakifam/status/2127657602318270867"><img src="../assets/gifs/448.gif" width="100%" alt="Un anime comique à trois personnages sur un budget d'animation qui fond, sans IA de génération vidéo"></a><br>
 <b><a href="https://x.com/nakazakifam/status/2127657602318270867">Un anime comique à trois personnages sur un budget d'animation qui fond, sans IA de génération vidéo</a></b><br>
@@ -416,14 +430,14 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/fr/prompts/?w=video-to-3d-animation&ref=gh"><b>✨ Obtenir le prompt</b></a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/hectorVFX/status/2125250192773390610"><img src="../assets/gifs/405.gif" width="100%" alt="Une maison en feu dans Blender et Unreal Engine, dirigée en parlant à un téléphone"></a><br>
 <b><a href="https://x.com/hectorVFX/status/2125250192773390610">Une maison en feu dans Blender et Unreal Engine, dirigée en parlant à un téléphone</a></b><br>
 <sub><a href="https://x.com/hectorVFX">@hectorVFX</a> · ♥ 1.2k · <a href="https://x.com/hectorVFX/status/2125250192773390610">▶ Vidéo</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/chetaslua/status/2119870650722763052"><img src="../assets/gifs/067.gif" width="100%" alt="Un système d'exploitation à partir d'un dossier vide"></a><br>
 <b><a href="https://x.com/chetaslua/status/2119870650722763052">Un système d'exploitation à partir d'un dossier vide</a></b><br>
@@ -436,8 +450,6 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <sub><a href="https://x.com/pl4tinumeffects">@pl4tinumeffects</a> · ♥ 1.2k · <a href="https://x.com/pl4tinumeffects/status/2123074786415001972">▶ Vidéo</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/vib3coded/status/2119876781700505627"><img src="../assets/gifs/068.gif" width="100%" alt="Curseur de volume addictif"></a><br>
 <b><a href="https://x.com/vib3coded/status/2119876781700505627">Curseur de volume addictif</a></b><br>
@@ -445,6 +457,8 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <sub>10 minutes, 8,43 $.</sub><br>
 <sub><a href="https://x.com/vib3coded/status/2119876781700505627">📝 Prompt du créateur (gratuit)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/MengTo/status/2121896633848017145"><img src="../assets/gifs/294.gif" width="100%" alt="Un jeu navigateur inspiré de Dark Souls"></a><br>
 <b><a href="https://x.com/MengTo/status/2121896633848017145">Un jeu navigateur inspiré de Dark Souls</a></b><br>
@@ -458,14 +472,14 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <br>
 <sub><a href="https://x.com/ericmaskfr/status/2119910195325481026">📝 Prompt du créateur (gratuit)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/AstrablueAI/status/2121635642836918385"><img src="../assets/gifs/292.gif" width="100%" alt="FABLE-OUS, un clip fait d'un seul jet"></a><br>
 <b><a href="https://x.com/AstrablueAI/status/2121635642836918385">FABLE-OUS, un clip fait d'un seul jet</a></b><br>
 <sub><a href="https://x.com/AstrablueAI">@AstrablueAI</a> · ♥ 973 · <a href="https://x.com/AstrablueAI/status/2121635642836918385">▶ Vidéo</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/jakemor/status/2122551786045059205"><img src="../assets/gifs/327.gif" width="100%" alt="Function, un clavier conçu en 229 builds en boucle"></a><br>
 <b><a href="https://x.com/jakemor/status/2122551786045059205">Function, un clavier conçu en 229 builds en boucle</a></b><br>
@@ -478,8 +492,6 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <sub><a href="https://x.com/maxt3chno">@maxt3chno</a> · ♥ 917 · <a href="https://x.com/maxt3chno/status/2123157986713747468">▶ Vidéo</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/oalanicolas/status/2120138473826877590"><img src="../assets/gifs/239.gif" width="100%" alt="Un aménagement complet d'appartement"></a><br>
 <b><a href="https://x.com/oalanicolas/status/2120138473826877590">Un aménagement complet d'appartement</a></b><br>
@@ -487,10 +499,12 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/fr/prompts/?w=a-full-apartment-design&ref=gh"><b>✨ Obtenir le prompt</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/kinderlayer/status/2120112222227648957"><img src="../assets/gifs/116.gif" width="100%" alt="Lion fait d'un tapis (Fable vs Gemini)"></a><br>
 <b><a href="https://x.com/kinderlayer/status/2120112222227648957">Lion fait d'un tapis (Fable vs Gemini)</a></b><br>
-<sub><a href="https://x.com/kinderlayer">@kinderlayer</a> · ♥ 870 · <a href="https://x.com/kinderlayer/status/2120112222227648957">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/kinderlayer">@kinderlayer</a> · ♥ 869 · <a href="https://x.com/kinderlayer/status/2120112222227648957">▶ Vidéo</a></sub><br>
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/fr/prompts/?w=lion-from-a-carpet-fable-vs-gemini&ref=gh"><b>✨ Obtenir le prompt</b></a></sub>
 </td>
@@ -500,8 +514,6 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <sub><a href="https://x.com/nickvernij">@nickvernij</a> · ♥ 868 · <a href="https://x.com/nickvernij/status/2122361634190696575">▶ Vidéo</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/KHvostikk/status/2120621109125202344"><img src="../assets/gifs/242.gif" width="100%" alt="Image vers modèle 3D avec textures PBR"></a><br>
 <b><a href="https://x.com/KHvostikk/status/2120621109125202344">Image vers modèle 3D avec textures PBR</a></b><br>
@@ -509,6 +521,8 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/fr/prompts/?w=image-to-3d-model-with-pbr-textures&ref=gh"><b>✨ Obtenir le prompt</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/ofilipeflores/status/2126690881130610888"><img src="../assets/gifs/437.gif" width="100%" alt="Rio de Janeiro en papier, entièrement en code avec Fable 5.2 et three.js"></a><br>
 <b><a href="https://x.com/ofilipeflores/status/2126690881130610888">Rio de Janeiro en papier, entièrement en code avec Fable 5.2 et three.js</a></b><br>
@@ -522,14 +536,14 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/fr/prompts/?w=ai-avatar-video&ref=gh"><b>✨ Obtenir le prompt</b></a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/fabianstelzer/status/2125461266999476224"><img src="../assets/gifs/409.gif" width="100%" alt="« Tuesday » : un court-métrage sur la singularité façon MS Paint"></a><br>
 <b><a href="https://x.com/fabianstelzer/status/2125461266999476224">« Tuesday » : un court-métrage sur la singularité façon MS Paint</a></b><br>
 <sub><a href="https://x.com/fabianstelzer">@fabianstelzer</a> · ♥ 807 · <a href="https://x.com/fabianstelzer/status/2125461266999476224">▶ Vidéo</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/scottstts/status/2120254108104007712"><img src="../assets/gifs/216.gif" width="100%" alt="Dragon's Nest, three.js + Tripo"></a><br>
 <b><a href="https://x.com/scottstts/status/2120254108104007712">Dragon's Nest, three.js + Tripo</a></b><br>
@@ -540,18 +554,18 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <td width="33%" valign="top">
 <a href="https://x.com/Dstudio_ai/status/2121168620760019389"><img src="../assets/gifs/270.gif" width="100%" alt="Construire un avatar VRM — textures des yeux, parties qui ballottent et corrections du cou, sans ouvrir Blender"></a><br>
 <b><a href="https://x.com/Dstudio_ai/status/2121168620760019389">Construire un avatar VRM — textures des yeux, parties qui ballottent et corrections du cou, sans ouvrir Blender</a></b><br>
-<sub><a href="https://x.com/Dstudio_ai">@Dstudio_ai</a> · ♥ 788 · <a href="https://x.com/Dstudio_ai/status/2121168620760019389">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/Dstudio_ai">@Dstudio_ai</a> · ♥ 787 · <a href="https://x.com/Dstudio_ai/status/2121168620760019389">▶ Vidéo</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/jaimintf/status/2120553374286594292"><img src="../assets/gifs/243.gif" width="100%" alt="Vue du siège de train avant de réserver"></a><br>
 <b><a href="https://x.com/jaimintf/status/2120553374286594292">Vue du siège de train avant de réserver</a></b><br>
-<sub><a href="https://x.com/jaimintf">@jaimintf</a> · ♥ 773 · <a href="https://x.com/jaimintf/status/2120553374286594292">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/jaimintf">@jaimintf</a> · ♥ 774 · <a href="https://x.com/jaimintf/status/2120553374286594292">▶ Vidéo</a></sub><br>
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/fr/prompts/?w=train-seat-view-before-you-book&ref=gh"><b>✨ Obtenir le prompt</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/ryanvogel/status/2128992855536406533"><img src="../assets/gifs/481.gif" width="100%" alt="Un système d'UI complet généré et conçu de zéro"></a><br>
 <b><a href="https://x.com/ryanvogel/status/2128992855536406533">Un système d'UI complet généré et conçu de zéro</a></b><br>
@@ -565,14 +579,6 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/fr/prompts/?w=a-90s-toy-commercial&ref=gh"><b>✨ Obtenir le prompt</b></a></sub>
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/Stefan_3D_AI/status/2129510365717565648"><img src="../assets/gifs/477.gif" width="100%" alt="Un buggy-baignoire pilotable dans Unity, sans aucune expérience d'Unity"></a><br>
-<b><a href="https://x.com/Stefan_3D_AI/status/2129510365717565648">Un buggy-baignoire pilotable dans Unity, sans aucune expérience d'Unity</a></b><br>
-<sub>🆕 · <a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a> · ♥ 765 · <a href="https://x.com/Stefan_3D_AI/status/2129510365717565648">▶ Vidéo</a></sub><br>
-
-</td>
 <td width="33%" valign="top">
 <a href="https://x.com/rute1203d/status/2120077147872391540"><img src="../assets/gifs/158.gif" width="100%" alt="« Montre-moi ta meilleure vidéo » — avec une surprise"></a><br>
 <b><a href="https://x.com/rute1203d/status/2120077147872391540">« Montre-moi ta meilleure vidéo » — avec une surprise</a></b><br>
@@ -580,6 +586,8 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/fr/prompts/?w=show-me-your-best-video-with-a-twist&ref=gh"><b>✨ Obtenir le prompt</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/anikrisn/status/2119950148294119483"><img src="../assets/gifs/241.gif" width="100%" alt="Diorama isométrique lumineux d'un étang"></a><br>
 <b><a href="https://x.com/anikrisn/status/2119950148294119483">Diorama isométrique lumineux d'un étang</a></b><br>
@@ -587,25 +595,17 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/fr/prompts/?w=glowing-isometric-pond-diorama&ref=gh"><b>✨ Obtenir le prompt</b></a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/WesRoth/status/2119953913160093817"><img src="../assets/gifs/071.gif" width="100%" alt="Reel en un seul essai"></a><br>
 <b><a href="https://x.com/WesRoth/status/2119953913160093817">Reel en un seul essai</a></b><br>
-<sub><a href="https://x.com/WesRoth">@WesRoth</a> · ♥ 742 · <a href="https://x.com/WesRoth/status/2119953913160093817">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/WesRoth">@WesRoth</a> · ♥ 743 · <a href="https://x.com/WesRoth/status/2119953913160093817">▶ Vidéo</a></sub><br>
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/fr/prompts/?w=one-shot-reel&ref=gh"><b>✨ Obtenir le prompt</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/chetaslua/status/2129155502840099315"><img src="../assets/gifs/476.gif" width="100%" alt="Un anime fait uniquement en code : shaders, maths GLSL et bande-son codée"></a><br>
 <b><a href="https://x.com/chetaslua/status/2129155502840099315">Un anime fait uniquement en code : shaders, maths GLSL et bande-son codée</a></b><br>
-<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 739 · <a href="https://x.com/chetaslua/status/2129155502840099315">▶ Vidéo</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/mattshumer_/status/2130384945474335173"><img src="../assets/gifs/495.gif" width="100%" alt="Vibe Directing : une scène mise en place dans Blender puis animée avec Higgsfield HappyWan"></a><br>
-<b><a href="https://x.com/mattshumer_/status/2130384945474335173">Vibe Directing : une scène mise en place dans Blender puis animée avec Higgsfield HappyWan</a></b><br>
-<sub>🆕 · <a href="https://x.com/mattshumer_">@mattshumer_</a> · ♥ 734 · <a href="https://x.com/mattshumer_/status/2130384945474335173">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 740 · <a href="https://x.com/chetaslua/status/2129155502840099315">▶ Vidéo</a></sub><br>
 
 </td>
 </tr>
@@ -636,7 +636,7 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <td width="33%" valign="top">
 <a href="https://x.com/op7418/status/2120085300185833878"><img src="../assets/gifs/076.gif" width="100%" alt="Ink letters"></a><br>
 <b><a href="https://x.com/op7418/status/2120085300185833878">Ink letters</a></b><br>
-<sub><a href="https://x.com/op7418">@op7418</a> · ♥ 689 · <a href="https://x.com/op7418/status/2120085300185833878">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/op7418">@op7418</a> · ♥ 688 · <a href="https://x.com/op7418/status/2120085300185833878">▶ Vidéo</a></sub><br>
 <sub>Tapez un caractère et il devient de l'encre fluide en direct, avec du son.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/fr/prompts/?w=ink-letters&ref=gh"><b>✨ Obtenir le prompt</b></a></sub>
 </td>
@@ -733,7 +733,7 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <td width="33%" valign="top">
 <a href="https://x.com/LongLeRobot/status/2126094850835534049"><img src="../assets/gifs/421.gif" width="100%" alt="Fable 5.2 relié à un bras robotisé SO-101, chargé de peindre Jensen Huang. Code et simulation fournis"></a><br>
 <b><a href="https://x.com/LongLeRobot/status/2126094850835534049">Fable 5.2 relié à un bras robotisé SO-101, chargé de peindre Jensen Huang. Code et simulation fournis</a></b><br>
-<sub><a href="https://x.com/LongLeRobot">@LongLeRobot</a> · ♥ 553 · <a href="https://x.com/LongLeRobot/status/2126094850835534049">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/LongLeRobot">@LongLeRobot</a> · ♥ 554 · <a href="https://x.com/LongLeRobot/status/2126094850835534049">▶ Vidéo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -755,13 +755,13 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <td width="33%" valign="top">
 <a href="https://x.com/rileybrown/status/2119973951027724385"><img src="../assets/gifs/078.gif" width="100%" alt="Une vidéo montée par Fable sur le montage avec Fable"></a><br>
 <b><a href="https://x.com/rileybrown/status/2119973951027724385">Une vidéo montée par Fable sur le montage avec Fable</a></b><br>
-<sub><a href="https://x.com/rileybrown">@rileybrown</a> · ♥ 502 · <a href="https://x.com/rileybrown/status/2119973951027724385">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/rileybrown">@rileybrown</a> · ♥ 503 · <a href="https://x.com/rileybrown/status/2119973951027724385">▶ Vidéo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/oalanicolas/status/2120266468780585456"><img src="../assets/gifs/163.gif" width="100%" alt="Une visite d'une maison pas encore construite"></a><br>
 <b><a href="https://x.com/oalanicolas/status/2120266468780585456">Une visite d'une maison pas encore construite</a></b><br>
-<sub><a href="https://x.com/oalanicolas">@oalanicolas</a> · ♥ 499 · <a href="https://x.com/oalanicolas/status/2120266468780585456">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/oalanicolas">@oalanicolas</a> · ♥ 498 · <a href="https://x.com/oalanicolas/status/2120266468780585456">▶ Vidéo</a></sub><br>
 <br>
 <sub><a href="https://x.com/oalanicolas/status/2120266468780585456">📝 Prompt du créateur (gratuit)</a></sub>
 </td>
@@ -776,7 +776,7 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <td width="33%" valign="top">
 <a href="https://x.com/lucian__03/status/2120197600255361025"><img src="../assets/gifs/255.gif" width="100%" alt="Jeu de ferme 3D réaliste, pur code, 3 prompts en 4 heures"></a><br>
 <b><a href="https://x.com/lucian__03/status/2120197600255361025">Jeu de ferme 3D réaliste, pur code, 3 prompts en 4 heures</a></b><br>
-<sub><a href="https://x.com/lucian__03">@lucian__03</a> · ♥ 491 · <a href="https://x.com/lucian__03/status/2120197600255361025">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/lucian__03">@lucian__03</a> · ♥ 490 · <a href="https://x.com/lucian__03/status/2120197600255361025">▶ Vidéo</a></sub><br>
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/fr/prompts/?w=realistic-3d-farm-game-pure-code-3-prompts&ref=gh"><b>✨ Obtenir le prompt</b></a></sub>
 </td>
@@ -791,7 +791,7 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <td width="33%" valign="top">
 <a href="https://x.com/jeanalexandre_b/status/2120783430606840084"><img src="../assets/gifs/287.gif" width="100%" alt="Une photo repeinte avec 100 000 touches de couleur, en code uniquement"></a><br>
 <b><a href="https://x.com/jeanalexandre_b/status/2120783430606840084">Une photo repeinte avec 100 000 touches de couleur, en code uniquement</a></b><br>
-<sub><a href="https://x.com/jeanalexandre_b">@jeanalexandre_b</a> · ♥ 480 · <a href="https://x.com/jeanalexandre_b/status/2120783430606840084">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/jeanalexandre_b">@jeanalexandre_b</a> · ♥ 479 · <a href="https://x.com/jeanalexandre_b/status/2120783430606840084">▶ Vidéo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -804,7 +804,7 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <td width="33%" valign="top">
 <a href="https://x.com/gavinpurcell/status/2121407421465985382"><img src="../assets/gifs/286.gif" width="100%" alt="Western du spaghetti dans le larynx, dernier chapitre"></a><br>
 <b><a href="https://x.com/gavinpurcell/status/2121407421465985382">Western du spaghetti dans le larynx, dernier chapitre</a></b><br>
-<sub><a href="https://x.com/gavinpurcell">@gavinpurcell</a> · ♥ 475 · <a href="https://x.com/gavinpurcell/status/2121407421465985382">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/gavinpurcell">@gavinpurcell</a> · ♥ 476 · <a href="https://x.com/gavinpurcell/status/2121407421465985382">▶ Vidéo</a></sub><br>
 
 </td>
 </tr>
@@ -832,6 +832,12 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/hxhsandy/status/2129959940177756359"><img src="../assets/gifs/489.gif" width="100%" alt="Un personnage et une scène en cel-shading avec une transition de changement de couleur high-tech"></a><br>
+<b><a href="https://x.com/hxhsandy/status/2129959940177756359">Un personnage et une scène en cel-shading avec une transition de changement de couleur high-tech</a></b><br>
+<sub>🆕 · <a href="https://x.com/hxhsandy">@hxhsandy</a> · ♥ 465 · <a href="https://x.com/hxhsandy/status/2129959940177756359">▶ Vidéo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/kevin_t_ngo/status/2128693276610097267"><img src="../assets/gifs/478.gif" width="100%" alt="Une animation pixel art en JavaScript pur avec la skill pixelcore"></a><br>
 <b><a href="https://x.com/kevin_t_ngo/status/2128693276610097267">Une animation pixel art en JavaScript pur avec la skill pixelcore</a></b><br>
 <sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 460 · <a href="https://x.com/kevin_t_ngo/status/2128693276610097267">▶ Vidéo</a></sub><br>
@@ -843,18 +849,12 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <sub><a href="https://x.com/amrnth0">@amrnth0</a> · ♥ 459 · <a href="https://x.com/amrnth0/status/2120849097871810973">▶ Vidéo</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/withbassam/status/2121536898976100486"><img src="../assets/gifs/312.gif" width="100%" alt="Une carte du ciel des noms d'étoiles arabes"></a><br>
-<b><a href="https://x.com/withbassam/status/2121536898976100486">Une carte du ciel des noms d'étoiles arabes</a></b><br>
-<sub><a href="https://x.com/withbassam">@withbassam</a> · ♥ 458 · <a href="https://x.com/withbassam/status/2121536898976100486">▶ Vidéo</a></sub><br>
-
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/hxhsandy/status/2129959940177756359"><img src="../assets/gifs/489.gif" width="100%" alt="Un personnage et une scène en cel-shading avec une transition de changement de couleur high-tech"></a><br>
-<b><a href="https://x.com/hxhsandy/status/2129959940177756359">Un personnage et une scène en cel-shading avec une transition de changement de couleur high-tech</a></b><br>
-<sub>🆕 · <a href="https://x.com/hxhsandy">@hxhsandy</a> · ♥ 458 · <a href="https://x.com/hxhsandy/status/2129959940177756359">▶ Vidéo</a></sub><br>
+<a href="https://x.com/withbassam/status/2121536898976100486"><img src="../assets/gifs/312.gif" width="100%" alt="Une carte du ciel des noms d'étoiles arabes"></a><br>
+<b><a href="https://x.com/withbassam/status/2121536898976100486">Une carte du ciel des noms d'étoiles arabes</a></b><br>
+<sub><a href="https://x.com/withbassam">@withbassam</a> · ♥ 457 · <a href="https://x.com/withbassam/status/2121536898976100486">▶ Vidéo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -874,7 +874,7 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <td width="33%" valign="top">
 <a href="https://x.com/Vtuber7144/status/2121739961938428167"><img src="../assets/gifs/305.gif" width="100%" alt="Transformer des références bruitées en dessin cel-shading propre"></a><br>
 <b><a href="https://x.com/Vtuber7144/status/2121739961938428167">Transformer des références bruitées en dessin cel-shading propre</a></b><br>
-<sub><a href="https://x.com/Vtuber7144">@Vtuber7144</a> · ♥ 447 · <a href="https://x.com/Vtuber7144/status/2121739961938428167">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/Vtuber7144">@Vtuber7144</a> · ♥ 448 · <a href="https://x.com/Vtuber7144/status/2121739961938428167">▶ Vidéo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -906,19 +906,19 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <sub><a href="https://fablelist.000ooo.ooo/fr/prompts/?w=designed-a-font-then-a-documentary-about-it&ref=gh"><b>✨ Obtenir le prompt</b></a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/themianoo/status/2120042064666882266"><img src="../assets/gifs/090.gif" width="100%" alt="Pélican à vélo dans Blender"></a><br>
-<b><a href="https://x.com/themianoo/status/2120042064666882266">Pélican à vélo dans Blender</a></b><br>
-<sub><a href="https://x.com/themianoo">@themianoo</a> · ♥ 418 · <a href="https://x.com/themianoo/status/2120042064666882266">▶ Vidéo</a></sub><br>
-<sub>~4 800 lignes de Python, 444 images.</sub><br>
-<sub><a href="https://fablelist.000ooo.ooo/fr/prompts/?w=pelican-riding-a-bicycle-in-blender&ref=gh"><b>✨ Obtenir le prompt</b></a></sub>
+<a href="https://x.com/bubosees/status/2128905270604550524"><img src="../assets/gifs/492.gif" width="100%" alt="Un gorille sculpté dans Blender à partir de 4 images sur un vieux Mac 2 cœurs sans GPU"></a><br>
+<b><a href="https://x.com/bubosees/status/2128905270604550524">Un gorille sculpté dans Blender à partir de 4 images sur un vieux Mac 2 cœurs sans GPU</a></b><br>
+<sub>🆕 · <a href="https://x.com/bubosees">@bubosees</a> · ♥ 419 · <a href="https://x.com/bubosees/status/2128905270604550524">▶ Vidéo</a></sub><br>
+
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/bubosees/status/2128905270604550524"><img src="../assets/gifs/492.gif" width="100%" alt="Un gorille sculpté dans Blender à partir de 4 images sur un vieux Mac 2 cœurs sans GPU"></a><br>
-<b><a href="https://x.com/bubosees/status/2128905270604550524">Un gorille sculpté dans Blender à partir de 4 images sur un vieux Mac 2 cœurs sans GPU</a></b><br>
-<sub>🆕 · <a href="https://x.com/bubosees">@bubosees</a> · ♥ 418 · <a href="https://x.com/bubosees/status/2128905270604550524">▶ Vidéo</a></sub><br>
-
+<a href="https://x.com/themianoo/status/2120042064666882266"><img src="../assets/gifs/090.gif" width="100%" alt="Pélican à vélo dans Blender"></a><br>
+<b><a href="https://x.com/themianoo/status/2120042064666882266">Pélican à vélo dans Blender</a></b><br>
+<sub><a href="https://x.com/themianoo">@themianoo</a> · ♥ 417 · <a href="https://x.com/themianoo/status/2120042064666882266">▶ Vidéo</a></sub><br>
+<sub>~4 800 lignes de Python, 444 images.</sub><br>
+<sub><a href="https://fablelist.000ooo.ooo/fr/prompts/?w=pelican-riding-a-bicycle-in-blender&ref=gh"><b>✨ Obtenir le prompt</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/seftsaint/status/2121931382255755691"><img src="../assets/gifs/306.gif" width="100%" alt="Visite de la ville du jeu Ashira2093"></a><br>
@@ -944,7 +944,7 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <td width="33%" valign="top">
 <a href="https://x.com/nakazakifam/status/2129361295195635842"><img src="../assets/gifs/479.gif" width="100%" alt="Un avatar anime bon marché qui discute en temps réel, sans modèle vidéo"></a><br>
 <b><a href="https://x.com/nakazakifam/status/2129361295195635842">Un avatar anime bon marché qui discute en temps réel, sans modèle vidéo</a></b><br>
-<sub>🆕 · <a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 349 · <a href="https://x.com/nakazakifam/status/2129361295195635842">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 351 · <a href="https://x.com/nakazakifam/status/2129361295195635842">▶ Vidéo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -972,7 +972,7 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <td width="33%" valign="top">
 <a href="https://x.com/Stefan_3D_AI/status/2120041169719894165"><img src="../assets/gifs/089.gif" width="100%" alt="Château Blender (Fable vs Opus)"></a><br>
 <b><a href="https://x.com/Stefan_3D_AI/status/2120041169719894165">Château Blender (Fable vs Opus)</a></b><br>
-<sub><a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a> · ♥ 306 · <a href="https://x.com/Stefan_3D_AI/status/2120041169719894165">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a> · ♥ 305 · <a href="https://x.com/Stefan_3D_AI/status/2120041169719894165">▶ Vidéo</a></sub><br>
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/fr/prompts/?w=blender-castle-fable-vs-opus&ref=gh"><b>✨ Obtenir le prompt</b></a></sub>
 </td>
@@ -1046,18 +1046,18 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/dfeinition/status/2119881243990859818"><img src="../assets/gifs/083.gif" width="100%" alt="Un dessin à la craie prend vie"></a><br>
-<b><a href="https://x.com/dfeinition/status/2119881243990859818">Un dessin à la craie prend vie</a></b><br>
-<sub><a href="https://x.com/dfeinition">@dfeinition</a> · ♥ 229 · <a href="https://x.com/dfeinition/status/2119881243990859818">▶ Vidéo</a></sub><br>
-<br>
-<sub><a href="https://fablelist.000ooo.ooo/fr/prompts/?w=chalk-art-comes-alive&ref=gh"><b>✨ Obtenir le prompt</b></a></sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://x.com/pleometric/status/2119973274402668852"><img src="../assets/gifs/169.gif" width="100%" alt="BRYCEBALL : un moteur de rendu utilisé comme moteur de jeu"></a><br>
 <b><a href="https://x.com/pleometric/status/2119973274402668852">BRYCEBALL : un moteur de rendu utilisé comme moteur de jeu</a></b><br>
 <sub><a href="https://x.com/pleometric">@pleometric</a> · ♥ 229 · <a href="https://x.com/pleometric/status/2119973274402668852">▶ Vidéo</a></sub><br>
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/fr/prompts/?w=bryceball-a-renderer-used-as-a-game-engine&ref=gh"><b>✨ Obtenir le prompt</b></a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/dfeinition/status/2119881243990859818"><img src="../assets/gifs/083.gif" width="100%" alt="Un dessin à la craie prend vie"></a><br>
+<b><a href="https://x.com/dfeinition/status/2119881243990859818">Un dessin à la craie prend vie</a></b><br>
+<sub><a href="https://x.com/dfeinition">@dfeinition</a> · ♥ 228 · <a href="https://x.com/dfeinition/status/2119881243990859818">▶ Vidéo</a></sub><br>
+<br>
+<sub><a href="https://fablelist.000ooo.ooo/fr/prompts/?w=chalk-art-comes-alive&ref=gh"><b>✨ Obtenir le prompt</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/chetaslua/status/2120548065044234504"><img src="../assets/gifs/172.gif" width="100%" alt="Superman traverse l'histoire de l'infographie, en JS pur"></a><br>
