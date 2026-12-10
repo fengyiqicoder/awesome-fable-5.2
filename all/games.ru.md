@@ -215,7 +215,7 @@
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/MXxb36zKgN261ckbGhmNin"><img src="../assets/gifs/002.gif" width="100%" alt="Three Games (Saltline · The Clockmaker's Heart · Tidewright)"></a><br>
 <b><a href="https://claude.ai/artifact/MXxb36zKgN261ckbGhmNin">Three Games (Saltline · The Clockmaker's Heart · Tidewright)</a></b><br>
-<sub><a href="https://x.com/felixrieseberg">@felixrieseberg</a> · ♥ 799 · <a href="https://x.com/vineerpasam/status/2119955306096857145">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/felixrieseberg">@felixrieseberg</a> · ♥ 798 · <a href="https://x.com/vineerpasam/status/2119955306096857145">▶ Видео</a></sub><br>
 <sub>Подпись Felix Rieseberg: «Все игры сделаны с помощью Claude Fable 5.2. Первые черновики, без обратной связи от человека». Самая репостнутая ссылка в день запуска.</sub><br>
 <sub><a href="https://claude.ai/artifact/6MjtQjf4ee1ZZjEpafaEpa">The Clockmaker's Heart</a> · <a href="https://claude.ai/artifact/JTgyEMn7sn1q2riWrMb7D4">Tidewright</a></sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ru/prompts/?w=three-games-saltline-the-clockmaker-s-heart-tidewright&ref=gh"><b>✨ Получить промпт</b></a></sub>
@@ -232,7 +232,7 @@
 <td width="33%" valign="top">
 <a href="https://www.spawn.co/@mattshumer/voxel-engine"><img src="../assets/gifs/004.gif" width="100%" alt="Voxel Engine"></a><br>
 <b><a href="https://www.spawn.co/@mattshumer/voxel-engine">Voxel Engine</a></b><br>
-<sub><a href="https://x.com/mattshumer_">@mattshumer_</a> · ♥ 747 · <a href="https://x.com/mattshumer_/status/2119870965106483384">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/mattshumer_">@mattshumer_</a> · ♥ 746 · <a href="https://x.com/mattshumer_/status/2119870965106483384">▶ Видео</a></sub><br>
 <sub>Сделано из одного промпта. Со звуком.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ru/prompts/?w=voxel-engine&ref=gh"><b>✨ Получить промпт</b></a></sub>
 </td>
@@ -245,7 +245,7 @@
 <td width="33%" valign="top">
 <a href="https://aphelion.pplx.app"><img src="../assets/gifs/439.gif" width="100%" alt="Aphelion Station — арена-шутер в духе Quake 3"></a><br>
 <b><a href="https://aphelion.pplx.app">Aphelion Station — арена-шутер в духе Quake 3</a></b><br>
-<sub><a href="https://x.com/AravSrinivas">@AravSrinivas</a> · ♥ 699 · <a href="https://x.com/AravSrinivas/status/2127435993674641499">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/AravSrinivas">@AravSrinivas</a> · ♥ 700 · <a href="https://x.com/AravSrinivas/status/2127435993674641499">▶ Видео</a></sub><br>
 <sub>Браузерный арена-шутер: с четырьмя энергетическими оружиями вы пробиваетесь сквозь вооружённую охрану космической станции на её открытые палубы. Плазменные заряды, рельсовый луч, следы ракет, дуговые молнии и светящиеся следы ожогов — всё это шейдеры в реальном времени. Сделано в Perplexity в мультиагентном режиме: Fable 5.2 — оркестратор, Gemini Neon — субагенты; обошлось примерно в $1240.</sub>
 </td>
 </tr>
@@ -279,17 +279,17 @@
 <sub>Скоростная гонка с дрифтом по заснеженным трассам, работает в браузере на компьютере и телефоне. Сделано с Claude Code и Fable 5.2.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://xikhar.github.io/blight"><img src="../assets/gifs/490.gif" width="100%" alt="BLIGHT — демо битвы с боссом в духе soulslike"></a><br>
+<b><a href="https://xikhar.github.io/blight">BLIGHT — демо битвы с боссом в духе soulslike</a></b><br>
+<sub>🆕 · <a href="https://x.com/xikhar">@xikhar</a> · ♥ 521 · <a href="https://x.com/xikhar/status/2130128573747036616">▶ Видео</a></sub><br>
+<sub>Экшен-демо в духе soulslike, которое работает в браузере на Three.js. Ассеты сделаны в Tripo H3.5 и других моделях на fal, а риггинг и анимацию персонажей Fable 5.2 выполнил в Blender.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://i-would-have-gotten-away-with-it.netlify.app/"><img src="../assets/gifs/007.gif" width="100%" alt="I Would Have Gotten Away With It"></a><br>
 <b><a href="https://i-would-have-gotten-away-with-it.netlify.app/">I Would Have Gotten Away With It</a></b><br>
 <sub><a href="https://x.com/emollick">@emollick</a> · ♥ 520 · <a href="https://x.com/emollick/status/2119876449494540554">▶ Видео</a></sub><br>
 <sub>Скуби-Ду наоборот: вы злодей и пугаете назойливых ребят. Трейлер, музыку и звук тоже сделал Fable.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ru/prompts/?w=i-would-have-gotten-away-with-it&ref=gh"><b>✨ Получить промпт</b></a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://xikhar.github.io/blight"><img src="../assets/gifs/490.gif" width="100%" alt="BLIGHT — демо битвы с боссом в духе soulslike"></a><br>
-<b><a href="https://xikhar.github.io/blight">BLIGHT — демо битвы с боссом в духе soulslike</a></b><br>
-<sub>🆕 · <a href="https://x.com/xikhar">@xikhar</a> · ♥ 517 · <a href="https://x.com/xikhar/status/2130128573747036616">▶ Видео</a></sub><br>
-<sub>Экшен-демо в духе soulslike, которое работает в браузере на Three.js. Ассеты сделаны в Tripo H3.5 и других моделях на fal, а риггинг и анимацию персонажей Fable 5.2 выполнил в Blender.</sub>
 </td>
 </tr>
 <tr>
@@ -302,7 +302,7 @@
 <td width="33%" valign="top">
 <a href="https://tesana.com/game/getting-there"><img src="../assets/gifs/442.gif" width="100%" alt="Getting There — игра-книжка о ребёнке, собаке и долгой дороге домой"></a><br>
 <b><a href="https://tesana.com/game/getting-there">Getting There — игра-книжка о ребёнке, собаке и долгой дороге домой</a></b><br>
-<sub><a href="https://x.com/Rubzem">@Rubzem</a> · ♥ 483 · <a href="https://x.com/Rubzem/status/2127489547328233732">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/Rubzem">@Rubzem</a> · ♥ 484 · <a href="https://x.com/Rubzem/status/2127489547328233732">▶ Видео</a></sub><br>
 <sub>Спокойная 2D-игра с ощущением ручной росписи, сделанная с нуля за 5 часов. Среди 11 новых глав — Мачу-Пикчу, Тадж-Махал, Великая Китайская стена, пирамиды, Рио, лес бабочек и рождественская ярмарка. Всё, что вы видите и слышите, создано ИИ.</sub>
 </td>
 <td width="33%" valign="top">
@@ -409,25 +409,25 @@
 <sub><a href="https://fablelist.000ooo.ooo/ru/prompts/?w=worm-rider&ref=gh"><b>✨ Получить промпт</b></a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://maad-maxxing.vercel.app/"><img src="../assets/gifs/199.gif" width="100%" alt="MAAD MAXXING"></a><br>
-<b><a href="https://maad-maxxing.vercel.app/">MAAD MAXXING</a></b><br>
-<sub><a href="https://x.com/Andrew_Blumson">@Andrew_Blumson</a> · ♥ 251 · <a href="https://x.com/Andrew_Blumson/status/2120599812512833557">▶ Видео</a></sub><br>
-<sub>100% код, без ассетов. Первые 3 этапа играбельны; аудио от ElevenLabs.</sub><br>
-<sub><a href="https://fablelist.000ooo.ooo/ru/prompts/?w=maad-maxxing&ref=gh"><b>✨ Получить промпт</b></a></sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://sanwan.ai/games/xingyun-moba/"><img src="../assets/gifs/256.gif" width="100%" alt="Starfall — MOBA в браузере"></a><br>
 <b><a href="https://sanwan.ai/games/xingyun-moba/">Starfall — MOBA в браузере</a></b><br>
 <sub><a href="https://x.com/FuSheng_0306">@FuSheng_0306</a> · ♥ 251 · <a href="https://x.com/FuSheng_0306/status/2121237878097207583">▶ Видео</a></sub><br>
 <sub>Один промпт, около 20 часов Fable 5.2: пять героев, один живой игрок и NPC.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ru/prompts/?w=starfall-a-browser-moba&ref=gh"><b>✨ Получить промпт</b></a></sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://maad-maxxing.vercel.app/"><img src="../assets/gifs/199.gif" width="100%" alt="MAAD MAXXING"></a><br>
+<b><a href="https://maad-maxxing.vercel.app/">MAAD MAXXING</a></b><br>
+<sub><a href="https://x.com/Andrew_Blumson">@Andrew_Blumson</a> · ♥ 250 · <a href="https://x.com/Andrew_Blumson/status/2120599812512833557">▶ Видео</a></sub><br>
+<sub>100% код, без ассетов. Первые 3 этапа играбельны; аудио от ElevenLabs.</sub><br>
+<sub><a href="https://fablelist.000ooo.ooo/ru/prompts/?w=maad-maxxing&ref=gh"><b>✨ Получить промпт</b></a></sub>
+</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <a href="https://kevintngo.github.io/pocketling2/"><img src="../assets/gifs/497.gif" width="100%" alt="Pocketling 2 — настраиваемый карманный питомец"></a><br>
 <b><a href="https://kevintngo.github.io/pocketling2/">Pocketling 2 — настраиваемый карманный питомец</a></b><br>
-<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 242 · <a href="https://x.com/kevin_t_ngo/status/2130424840687636499">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 248 · <a href="https://x.com/kevin_t_ngo/status/2130424840687636499">▶ Видео</a></sub><br>
 <sub>Настраиваемый карманный питомец с широким пиксельным экраном, двенадцатью кнопками действий и цепочкой брелоков. Сделан на fal, Fable 5.2 и three.js, с открытым исходным кодом.</sub><br>
 <sub><a href="https://github.com/kevintngo/pocketling2">Исходный код</a></sub>
 </td>
@@ -456,14 +456,14 @@
 <td width="33%" valign="top">
 <a href="https://kevintngo.github.io/pocketling/"><img src="../assets/gifs/496.gif" width="100%" alt="Pocketling — виртуальный питомец в духе тамагочи"></a><br>
 <b><a href="https://kevintngo.github.io/pocketling/">Pocketling — виртуальный питомец в духе тамагочи</a></b><br>
-<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 176 · <a href="https://x.com/kevin_t_ngo/status/2130233460816248933">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 177 · <a href="https://x.com/kevin_t_ngo/status/2130233460816248933">▶ Видео</a></sub><br>
 <sub>Питомец в духе тамагочи, которого растишь прямо в браузере. Сделан на Fable 5.2 и three.js, с открытым исходным кодом.</sub><br>
 <sub><a href="https://github.com/kevintngo/pocketling">Исходный код</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://cozylisbon.vercel.app"><img src="../assets/gifs/200.gif" width="100%" alt="Cozy Lisbon"></a><br>
 <b><a href="https://cozylisbon.vercel.app">Cozy Lisbon</a></b><br>
-<sub><a href="https://x.com/goncalo_canhoto">@goncalo_canhoto</a> · ♥ 173 · <a href="https://x.com/goncalo_canhoto/status/2119932946346094690">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/goncalo_canhoto">@goncalo_canhoto</a> · ♥ 174 · <a href="https://x.com/goncalo_canhoto/status/2119932946346094690">▶ Видео</a></sub><br>
 <sub>Уютная игра из одного промпта про маленький самолёт, летающий над Лиссабоном.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ru/prompts/?w=cozy-lisbon&ref=gh"><b>✨ Получить промпт</b></a></sub>
 </td>
@@ -537,17 +537,17 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://kevintngo.github.io/ashgate/"><img src="../assets/gifs/493.gif" width="100%" alt="Ashgate — научно-фантастическая пошаговая RPG"></a><br>
+<b><a href="https://kevintngo.github.io/ashgate/">Ashgate — научно-фантастическая пошаговая RPG</a></b><br>
+<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 127 · <a href="https://x.com/kevin_t_ngo/status/2130441103069634673">▶ Видео</a></sub><br>
+<sub>Научно-фантастическая пошаговая RPG, в которую можно играть прямо в браузере. Сделана с помощью fal и Fable 5.2.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://starknightt.github.io/firefly-jar"><img src="../assets/gifs/414.gif" width="100%" alt="Firefly Jar — поймай светлячков до наступления ночи"></a><br>
 <b><a href="https://starknightt.github.io/firefly-jar">Firefly Jar — поймай светлячков до наступления ночи</a></b><br>
 <sub><a href="https://x.com/prasenx">@prasenx</a> · ♥ 126 · <a href="https://x.com/prasenx/status/2125980702336549056">▶ Видео</a></sub><br>
 <sub>Летний вечер, когда тебе было восемь: гуляй по лугу, до темноты собери двадцать светлячков в стеклянную банку, а потом отпусти их. Играется прямо в браузере.</sub><br>
 <sub><a href="https://github.com/StarKnightt/firefly-jar">Исходный код</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://kevintngo.github.io/ashgate/"><img src="../assets/gifs/493.gif" width="100%" alt="Ashgate — научно-фантастическая пошаговая RPG"></a><br>
-<b><a href="https://kevintngo.github.io/ashgate/">Ashgate — научно-фантастическая пошаговая RPG</a></b><br>
-<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 124 · <a href="https://x.com/kevin_t_ngo/status/2130441103069634673">▶ Видео</a></sub><br>
-<sub>Научно-фантастическая пошаговая RPG, в которую можно играть прямо в браузере. Сделана с помощью fal и Fable 5.2.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://luminazombies.com/"><img src="../assets/gifs/176.gif" width="100%" alt="Lumina Zombies"></a><br>
@@ -590,7 +590,7 @@
 <td width="33%" valign="top">
 <a href="https://goodstuff.pixijs.io/kuzushi/"><img src="../assets/gifs/417.gif" width="100%" alt="KUZUSHI — игра с открытым кодом, написанная Fable и Opus"></a><br>
 <b><a href="https://goodstuff.pixijs.io/kuzushi/">KUZUSHI — игра с открытым кодом, написанная Fable и Opus</a></b><br>
-<sub><a href="https://x.com/PixiJS">@PixiJS</a> · ♥ 85 · <a href="https://x.com/PixiJS/status/2126137684506619982">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/PixiJS">@PixiJS</a> · ♥ 86 · <a href="https://x.com/PixiJS/status/2126137684506619982">▶ Видео</a></sub><br>
 <sub>Игра с открытым исходным кодом, выпущенная PixiJS и полностью написанная Fable и Opus. Построена на Ritmo — ориентированной на агентов ECS-среде — вместе с PixiJS 3D. Играется в браузере.</sub><br>
 <sub><a href="https://github.com/pixijs/open-games/tree/main/kuzushi">Исходный код</a></sub>
 </td>
@@ -677,7 +677,7 @@
 <td width="33%" valign="top">
 <a href="https://www.spawn.co/@abbidabbi/skein"><img src="../assets/gifs/488.gif" width="100%" alt="SKEIN — экшен-мини-MMO с боями прямо в браузере"></a><br>
 <b><a href="https://www.spawn.co/@abbidabbi/skein">SKEIN — экшен-мини-MMO с боями прямо в браузере</a></b><br>
-<sub>🆕 · <a href="https://x.com/Pumpnasterr">@Pumpnasterr</a> · ♥ 61 · <a href="https://x.com/Pumpnasterr/status/2130134186958668208">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Pumpnasterr">@Pumpnasterr</a> · ♥ 62 · <a href="https://x.com/Pumpnasterr/status/2130134186958668208">▶ Видео</a></sub><br>
 <sub>Сделано в Spawn 7 с Fable 5.2, по десять часов в день: более 500 модульных предметов снаряжения, комбо-бои, квесты, написанные вручную, и две расы, сражающиеся за расколотый мир. Уже в раннем доступе.</sub>
 </td>
 <td width="33%" valign="top">
@@ -1008,16 +1008,16 @@
 <sub><a href="https://fablelist.000ooo.ooo/ru/prompts/?w=reef-dive&ref=gh"><b>✨ Получить промпт</b></a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://snowrealm.yivano.com"><img src="../assets/gifs/486.gif" width="100%" alt="Snow Realm — рождественский городок в 3D"></a><br>
+<b><a href="https://snowrealm.yivano.com">Snow Realm — рождественский городок в 3D</a></b><br>
+<sub>🆕 · <a href="https://x.com/yanchuanlab">@yanchuanlab</a> · ♥ 11 · <a href="https://x.com/yanchuanlab/status/2129932310640574687">▶ Видео</a></sub><br>
+<sub>Летите на оленьей упряжке над снежной долиной под северным сиянием, смотрите фейерверк и отправьте другу пожелание в виде фейерверка. Сделано за 12 дней на Fable 5.2 и Gemini Neon.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://aashishgtbit.github.io/PaletteRider/"><img src="../assets/gifs/275.gif" width="100%" alt="PaletteRider — на велосипеде по знаменитым картинам"></a><br>
 <b><a href="https://aashishgtbit.github.io/PaletteRider/">PaletteRider — на велосипеде по знаменитым картинам</a></b><br>
 <sub><a href="https://x.com/Aashish_Tiwari_">@Aashish_Tiwari_</a> · ♥ 10 · <a href="https://x.com/Aashish_Tiwari_/status/2120963463610880150">▶ Видео</a></sub><br>
 <sub>Катайтесь на велосипеде по городам из «Замка и солнца» Клее и «Ночной террасы кафе» Ван Гога; музыку тоже написал Fable 5.2.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://snowrealm.yivano.com"><img src="../assets/gifs/486.gif" width="100%" alt="Snow Realm — рождественский городок в 3D"></a><br>
-<b><a href="https://snowrealm.yivano.com">Snow Realm — рождественский городок в 3D</a></b><br>
-<sub>🆕 · <a href="https://x.com/yanchuanlab">@yanchuanlab</a> · ♥ 10 · <a href="https://x.com/yanchuanlab/status/2129932310640574687">▶ Видео</a></sub><br>
-<sub>Летите на оленьей упряжке над снежной долиной под северным сиянием, смотрите фейерверк и отправьте другу пожелание в виде фейерверка. Сделано за 12 дней на Fable 5.2 и Gemini Neon.</sub>
 </td>
 </tr>
 <tr>
