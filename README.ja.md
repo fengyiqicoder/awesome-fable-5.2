@@ -5,9 +5,9 @@
 <h3>Claude Fable 5.2 で作られた、実際に開いて遊べる作品</h3>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Works](https://img.shields.io/badge/公開作品-304-6b4eff)](#-ゲーム)
+[![Works](https://img.shields.io/badge/公開作品-306-6b4eff)](#-ゲーム)
 [![Demos](https://img.shields.io/badge/動画デモ-175-ff7a59)](#-動画デモ)
-[![Links checked](https://img.shields.io/badge/リンク確認-2026--12--09-2ea44f)](#-投稿貢献)
+[![Links checked](https://img.shields.io/badge/リンク確認-2026--12--10-2ea44f)](#-投稿貢献)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · **日本語** · [한국어](README.ko.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Русский](README.ru.md)
@@ -18,11 +18,11 @@
 
 </div>
 
-Claude Fable 5.2 で作られた公開作品 304 件と動画デモ 175 件。リンクは 2026-12-09 に確認済み。毎日更新、役立ったら ⭐ を。
+Claude Fable 5.2 で作られた公開作品 306 件と動画デモ 175 件。リンクは 2026-12-10 に確認済み。毎日更新、役立ったら ⭐ を。
 
 ## 📑 目次
 
-[⭐ 人気の作品](#-人気の作品) · [🆕 新着](#-新着) · [🎮 ゲーム](#-ゲーム) 148 · [🌍 3D ワールドとシーン](#-3d-ワールドとシーン) 65 · [🧰 Web ページとツール](#-web-ページとツール) 70 · [🎬 アニメーションと映像](#-アニメーションと映像) 21 · [📺 動画デモ](#-動画デモ) 175 · [🤝 投稿・貢献](#-投稿貢献)
+[⭐ 人気の作品](#-人気の作品) · [🆕 新着](#-新着) · [🎮 ゲーム](#-ゲーム) 150 · [🌍 3D ワールドとシーン](#-3d-ワールドとシーン) 65 · [🧰 Web ページとツール](#-web-ページとツール) 70 · [🎬 アニメーションと映像](#-アニメーションと映像) 21 · [📺 動画デモ](#-動画デモ) 175 · [🤝 投稿・貢献](#-投稿貢献)
 
 ## ⭐ 人気の作品
 
@@ -68,7 +68,7 @@ Claude Fable 5.2 で作られた公開作品 304 件と動画デモ 175 件。�
 <td width="33%" valign="top">
 <a href="https://www.spawn.co/@j/orrow"><img src="assets/gifs/466.gif" width="100%" alt="Orrow — 1,600 の Agent が 1 週間で作ったオープンワールド"></a><br>
 <b><a href="https://www.spawn.co/@j/orrow">Orrow — 1,600 の Agent が 1 週間で作ったオープンワールド</a></b><br>
-<sub>🆕 · <a href="https://x.com/jsnnsa">@jsnnsa</a> · ♥ 7.1k · <a href="https://x.com/jsnnsa/status/2128957518655180985">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/jsnnsa">@jsnnsa</a> · ♥ 7.1k · <a href="https://x.com/jsnnsa/status/2128957518655180985">▶ 動画</a></sub><br>
 <sub>1,600 を超える Fable 5.2 Agent が 1 週間で作った巨大なブラウザの世界。アセットはすべてコード製で、物語を持つ場所が何百もあり、全部見るには数十時間かかるのに、数秒で読み込めます。</sub>
 </td>
 </tr>
@@ -81,23 +81,24 @@ Claude Fable 5.2 で作られた公開作品 304 件と動画デモ 175 件。�
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://kevintngo.github.io/hollowcore/"><img src="assets/gifs/467.gif" width="100%" alt="HOLLOWCORE — アニメ風弾幕シューティング"></a><br>
-<b><a href="https://kevintngo.github.io/hollowcore/">HOLLOWCORE — アニメ風弾幕シューティング</a></b><br>
-<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 1.1k · <a href="https://x.com/kevin_t_ngo/status/2129620714445844975">▶ 動画</a></sub><br>
-<sub>fal と Fable 5.2 で作った、ステージが手続き生成されるアニメ風弾幕シューティング。毎回違う展開で、ブラウザで遊べます。</sub><br>
-<sub><a href="https://github.com/kevintngo/hollowcore">ソースコード</a></sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://xikhar.github.io/blight"><img src="assets/gifs/490.gif" width="100%" alt="BLIGHT — ソウルライクのボス戦デモ"></a><br>
 <b><a href="https://xikhar.github.io/blight">BLIGHT — ソウルライクのボス戦デモ</a></b><br>
-<sub>🆕 · <a href="https://x.com/xikhar">@xikhar</a> · ♥ 505 · <a href="https://x.com/xikhar/status/2130128573747036616">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/xikhar">@xikhar</a> · ♥ 517 · <a href="https://x.com/xikhar/status/2130128573747036616">▶ 動画</a></sub><br>
 <sub>ブラウザ上で Three.js で動くソウルライクのアクションデモ。アセットは fal 上の Tripo H3.5 などのモデルで生成し、キャラクターのリギングとアニメーションは Fable 5.2 が Blender で行った。</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://kevintngo.github.io/ashgate/"><img src="assets/gifs/493.gif" width="100%" alt="Ashgate — SFターン制RPG"></a><br>
-<b><a href="https://kevintngo.github.io/ashgate/">Ashgate — SFターン制RPG</a></b><br>
-<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 105 · <a href="https://x.com/kevin_t_ngo/status/2130441103069634673">▶ 動画</a></sub><br>
-<sub>ブラウザで遊べるSFターン制RPG。fal と Fable 5.2 で制作。</sub>
+<a href="https://kevintngo.github.io/pocketling2/"><img src="assets/gifs/497.gif" width="100%" alt="Pocketling 2 — カスタマイズできるポケットペット"></a><br>
+<b><a href="https://kevintngo.github.io/pocketling2/">Pocketling 2 — カスタマイズできるポケットペット</a></b><br>
+<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 242 · <a href="https://x.com/kevin_t_ngo/status/2130424840687636499">▶ 動画</a></sub><br>
+<sub>ワイドなピクセル画面、12 個のアクションボタン、チャームチェーンを備えた、カスタマイズできるポケットペット。fal、Fable 5.2、three.js で制作、オープンソース。</sub><br>
+<sub><a href="https://github.com/kevintngo/pocketling2">ソースコード</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://kevintngo.github.io/pocketling/"><img src="assets/gifs/496.gif" width="100%" alt="Pocketling — たまごっち風のバーチャルペット"></a><br>
+<b><a href="https://kevintngo.github.io/pocketling/">Pocketling — たまごっち風のバーチャルペット</a></b><br>
+<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 176 · <a href="https://x.com/kevin_t_ngo/status/2130233460816248933">▶ 動画</a></sub><br>
+<sub>ブラウザでそのまま育てられる、たまごっち風のペット。Fable 5.2 と three.js で制作、オープンソース。</sub><br>
+<sub><a href="https://github.com/kevintngo/pocketling">ソースコード</a></sub>
 </td>
 </tr>
 </table>
@@ -264,7 +265,7 @@ Claude Fable 5.2 で作られた公開作品 304 件と動画デモ 175 件。�
 <td width="33%" valign="top">
 <a href="https://kevintngo.github.io/hollowcore/"><img src="assets/gifs/467.gif" width="100%" alt="HOLLOWCORE — アニメ風弾幕シューティング"></a><br>
 <b><a href="https://kevintngo.github.io/hollowcore/">HOLLOWCORE — アニメ風弾幕シューティング</a></b><br>
-<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 1.1k · <a href="https://x.com/kevin_t_ngo/status/2129620714445844975">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 1.1k · <a href="https://x.com/kevin_t_ngo/status/2129620714445844975">▶ 動画</a></sub><br>
 <sub>fal と Fable 5.2 で作った、ステージが手続き生成されるアニメ風弾幕シューティング。毎回違う展開で、ブラウザで遊べます。</sub><br>
 <sub><a href="https://github.com/kevintngo/hollowcore">ソースコード</a></sub>
 </td>
@@ -286,7 +287,7 @@ Claude Fable 5.2 で作られた公開作品 304 件と動画デモ 175 件。�
 </tr>
 </table>
 
-<p align="center"><b><a href="all/games.ja.md">すべて見る（148）→</a></b></p>
+<p align="center"><b><a href="all/games.ja.md">すべて見る（150）→</a></b></p>
 
 <div align="right"><a href="#-目次">↑ 目次に戻る</a></div>
 
@@ -297,7 +298,7 @@ Claude Fable 5.2 で作られた公開作品 304 件と動画デモ 175 件。�
 <td width="33%" valign="top">
 <a href="https://www.spawn.co/@j/orrow"><img src="assets/gifs/466.gif" width="100%" alt="Orrow — 1,600 の Agent が 1 週間で作ったオープンワールド"></a><br>
 <b><a href="https://www.spawn.co/@j/orrow">Orrow — 1,600 の Agent が 1 週間で作ったオープンワールド</a></b><br>
-<sub>🆕 · <a href="https://x.com/jsnnsa">@jsnnsa</a> · ♥ 7.1k · <a href="https://x.com/jsnnsa/status/2128957518655180985">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/jsnnsa">@jsnnsa</a> · ♥ 7.1k · <a href="https://x.com/jsnnsa/status/2128957518655180985">▶ 動画</a></sub><br>
 <sub>1,600 を超える Fable 5.2 Agent が 1 週間で作った巨大なブラウザの世界。アセットはすべてコード製で、物語を持つ場所が何百もあり、全部見るには数十時間かかるのに、数秒で読み込めます。</sub>
 </td>
 <td width="33%" valign="top">
@@ -330,20 +331,20 @@ Claude Fable 5.2 で作られた公開作品 304 件と動画デモ 175 件。�
 <sub>どんな街角も、くるくる回して歩き回れる手描きの小さな街に。OpenStreetMap の実測データに、その土地の天気と季節つき。Fable 5.2 と GPT-6.2 Astra で制作。</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://claude.ai/artifact/CTjrZXVdUgKJ6qJXrvvr28"><img src="assets/gifs/218.gif" width="100%" alt="Ancient Babylon, 600 BC"></a><br>
-<b><a href="https://claude.ai/artifact/CTjrZXVdUgKJ6qJXrvvr28">Ancient Babylon, 600 BC</a></b><br>
-<sub><a href="https://x.com/literallydenis">@literallydenis</a> · ♥ 1.2k · <a href="https://x.com/literallydenis/status/2120866958790848953">▶ 動画</a></sub><br>
-<sub>8 時間の実行中に自分で見つけた歴史資料と図面から再現したバビロン。自由に歩き回れる。</sub><br>
-<sub><a href="https://fablelist.000ooo.ooo/ja/prompts/?w=ancient-babylon-600-bc&ref=gh"><b>✨ プロンプトを入手</b></a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
 <a href="https://indiranagar-live.vercel.app"><img src="assets/gifs/024.gif" width="100%" alt="インディラナガル 1 km²"></a><br>
 <b><a href="https://indiranagar-live.vercel.app">インディラナガル 1 km²</a></b><br>
 <sub><a href="https://x.com/anshu4321">@anshu4321</a> · ♥ 1.2k · <a href="https://x.com/anshu4321/status/2119938067758772403">▶ 動画</a></sub><br>
 <sub>地図データと 1 つのプロンプトから作った、ベンガルールのライブ 3D 断面。</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ja/prompts/?w=1-km2-of-indiranagar&ref=gh"><b>✨ プロンプトを入手</b></a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://claude.ai/artifact/CTjrZXVdUgKJ6qJXrvvr28"><img src="assets/gifs/218.gif" width="100%" alt="Ancient Babylon, 600 BC"></a><br>
+<b><a href="https://claude.ai/artifact/CTjrZXVdUgKJ6qJXrvvr28">Ancient Babylon, 600 BC</a></b><br>
+<sub><a href="https://x.com/literallydenis">@literallydenis</a> · ♥ 1.2k · <a href="https://x.com/literallydenis/status/2120866958790848953">▶ 動画</a></sub><br>
+<sub>8 時間の実行中に自分で見つけた歴史資料と図面から再現したバビロン。自由に歩き回れる。</sub><br>
+<sub><a href="https://fablelist.000ooo.ooo/ja/prompts/?w=ancient-babylon-600-bc&ref=gh"><b>✨ プロンプトを入手</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://fable-rome.surge.sh/"><img src="assets/gifs/136.gif" width="100%" alt="Rome, AD 320"></a><br>
@@ -384,13 +385,13 @@ Claude Fable 5.2 で作られた公開作品 304 件と動画デモ 175 件。�
 <td width="33%" valign="top">
 <a href="https://patch.gg/play/blendi/the-blue-hour"><img src="assets/gifs/387.gif" width="100%" alt="The Blue Hour — アールデコ調の夜の街"></a><br>
 <b><a href="https://patch.gg/play/blendi/the-blue-hour">The Blue Hour — アールデコ調の夜の街</a></b><br>
-<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 664 · <a href="https://x.com/BlendiByl/status/2124439671006748853">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 665 · <a href="https://x.com/BlendiByl/status/2124439671006748853">▶ 動画</a></sub><br>
 <sub>アニメ版『バットマン』のアールデコ様式を再現した 3D シーン。すべてコードで描かれています。オープンソース。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://aureliengmz.github.io/cloud-surfing/"><img src="assets/gifs/468.gif" width="100%" alt="Cloud Surfing"></a><br>
 <b><a href="https://aureliengmz.github.io/cloud-surfing/">Cloud Surfing</a></b><br>
-<sub>🆕 · <a href="https://x.com/Aurelien_Gz">@Aurelien_Gz</a> · ♥ 557 · <a href="https://x.com/Aurelien_Gz/status/2128890930107208027">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/Aurelien_Gz">@Aurelien_Gz</a> · ♥ 558 · <a href="https://x.com/Aurelien_Gz/status/2128890930107208027">▶ 動画</a></sub><br>
 <sub>雲の海をサーフィンするオープンソースの実験作品。Fable 5.2 製で、ブラウザで動きます。</sub><br>
 <sub><a href="https://github.com/Aureliengmz/cloud-surfing">ソースコード</a></sub>
 </td>
@@ -442,7 +443,7 @@ Claude Fable 5.2 で作られた公開作品 304 件と動画デモ 175 件。�
 <td width="33%" valign="top">
 <a href="https://opengame.io/@ball-zee/a-journey"><img src="assets/gifs/441.gif" width="100%" alt="A Journey — オニール・シリンダーの中をサーフできる世界"></a><br>
 <b><a href="https://opengame.io/@ball-zee/a-journey">A Journey — オニール・シリンダーの中をサーフできる世界</a></b><br>
-<sub><a href="https://x.com/KaladinOG">@KaladinOG</a> · ♥ 249 · <a href="https://x.com/KaladinOG/status/2127480224874889592">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/KaladinOG">@KaladinOG</a> · ♥ 252 · <a href="https://x.com/KaladinOG/status/2127480224874889592">▶ 動画</a></sub><br>
 <sub>オニール・シリンダーの内側に広がる砂漠、雪原、草原を、ボードやジェットパックで探索する。three.js + WebGPU、Claude Fable 5.2 で数日かけて制作。</sub>
 </td>
 </tr>
@@ -450,7 +451,7 @@ Claude Fable 5.2 で作られた公開作品 304 件と動画デモ 175 件。�
 <td width="33%" valign="top">
 <a href="https://nkondo-ft.github.io/light-and-debris/"><img src="assets/gifs/412.gif" width="100%" alt="Light & Debris — 光で10万個以上の破片を押しのける"></a><br>
 <b><a href="https://nkondo-ft.github.io/light-and-debris/">Light & Debris — 光で10万個以上の破片を押しのける</a></b><br>
-<sub><a href="https://x.com/Nkondo_funtech">@Nkondo_funtech</a> · ♥ 237 · <a href="https://x.com/Nkondo_funtech/status/2125811742001541535">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/Nkondo_funtech">@Nkondo_funtech</a> · ♥ 236 · <a href="https://x.com/Nkondo_funtech/status/2125811742001541535">▶ 動画</a></sub><br>
 <sub>10万個以上の破片の中で光を動かすと、破片が散っていく。すべての破片の位置・速さ・回転をWebGPUの計算シェーダーでGPU上で計算しているので、物理演算はウェブページでも動くほど軽い。</sub><br>
 <sub><a href="https://github.com/nkondo-ft/light-and-debris">ソースコード</a></sub>
 </td>
@@ -574,7 +575,7 @@ Claude Fable 5.2 で作られた公開作品 304 件と動画デモ 175 件。�
 <td width="33%" valign="top">
 <a href="https://hexagonal.earth"><img src="assets/gifs/349.gif" width="100%" alt="Hexagonal Earth"></a><br>
 <b><a href="https://hexagonal.earth">Hexagonal Earth</a></b><br>
-<sub><a href="https://x.com/avsa">@avsa</a> · ♥ 757 · <a href="https://x.com/avsa/status/2123123638551392755">投稿</a></sub><br>
+<sub><a href="https://x.com/avsa">@avsa</a> · ♥ 756 · <a href="https://x.com/avsa/status/2123123638551392755">投稿</a></sub><br>
 <sub>実際の標高、海の深さ、湿度、風、河川のデータから作った、六角形でできた世界全体のジオラマ。Fable 5.2 が数百個の小さな 3D ピクセルスプラットのオブジェクトを生成し、自分でシーンに配置した。</sub>
 </td>
 <td width="33%" valign="top">
@@ -651,7 +652,7 @@ Claude Fable 5.2 で作られた公開作品 304 件と動画デモ 175 件。�
 <td width="33%" valign="top">
 <a href="https://guizang.ai"><img src="assets/gifs/469.gif" width="100%" alt="Guizang — 個人サイト"></a><br>
 <b><a href="https://guizang.ai">Guizang — 個人サイト</a></b><br>
-<sub>🆕 · <a href="https://x.com/op7418">@op7418</a> · ♥ 402 · <a href="https://x.com/op7418/status/2129473465493471252">投稿</a></sub><br>
+<sub><a href="https://x.com/op7418">@op7418</a> · ♥ 403 · <a href="https://x.com/op7418/status/2129473465493471252">投稿</a></sub><br>
 <sub>デザイナー兼クリエイターが、主に Fable 5.2、Google Neon、Opus 5.5 で個人サイトを作り直しました。素材は Jimeng CLI と Tripo CLI、データは自身の個人 Agent メモリプロジェクトから。</sub>
 </td>
 </tr>
@@ -681,7 +682,7 @@ Claude Fable 5.2 で作られた公開作品 304 件と動画デモ 175 件。�
 <td width="33%" valign="top">
 <a href="https://github.com/moritzkremb/robovac-pov"><img src="assets/gifs/334.gif" width="100%" alt="Robovac POV：ロボット掃除機目線のリアルな映像"></a><br>
 <b><a href="https://github.com/moritzkremb/robovac-pov">Robovac POV：ロボット掃除機目線のリアルな映像</a></b><br>
-<sub><a href="https://x.com/moritzkremb">@moritzkremb</a> · ♥ 465 · <a href="https://x.com/moritzkremb/status/2122702891819377117">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/moritzkremb">@moritzkremb</a> · ♥ 464 · <a href="https://x.com/moritzkremb/status/2122702891819377117">▶ 動画</a></sub><br>
 <sub>コードだけで作った 53 秒の映像。C++ で書いた世界、自作の GPU パストレーサー、フォーカスやモーションブラー、粒状感まで再現したカメラ、約 900,000 本の繊維でできたラグ、音は Python で合成。</sub>
 </td>
 </tr>
@@ -746,7 +747,7 @@ Claude Fable 5.2 で作られた公開作品 304 件と動画デモ 175 件。�
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/ink-dragon"><img src="assets/gifs/335.gif" width="100%" alt="Ink Dragon：一滴の墨が龍になる"></a><br>
 <b><a href="https://github.com/Leonxlnx/ink-dragon">Ink Dragon：一滴の墨が龍になる</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 214 · <a href="https://x.com/LexnLin/status/2122698775831671258">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 213 · <a href="https://x.com/LexnLin/status/2122698775831671258">▶ 動画</a></sub><br>
 <sub>黒い墨が一滴水に落ちて龍になる 45 秒の Blender 映像。墨のシミュレーション、ボリューム、レンダリングはすべて Python スクリプトから生成。</sub>
 </td>
 </tr>
@@ -760,7 +761,7 @@ Claude Fable 5.2 で作られた公開作品 304 件と動画デモ 175 件。�
 <td width="33%" valign="top">
 <a href="https://github.com/0xCodez/thousand-peaks"><img src="assets/gifs/282.gif" width="100%" alt="Dragon of a Thousand Peaks — 千峰の龍"></a><br>
 <b><a href="https://github.com/0xCodez/thousand-peaks">Dragon of a Thousand Peaks — 千峰の龍</a></b><br>
-<sub><a href="https://x.com/0xMovez">@0xMovez</a> · ♥ 139 · <a href="https://x.com/0xMovez/status/2121721290687983906">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/0xMovez">@0xMovez</a> · ♥ 138 · <a href="https://x.com/0xMovez/status/2121721290687983906">▶ 動画</a></sub><br>
 <sub>素材も動画モデルも使わない、純 three.js の 90 秒バトル映像。Fable 5.2 が監督として 8 つのエージェント を並列で動かし、音楽と効果音もコードで合成。</sub>
 </td>
 <td width="33%" valign="top">
@@ -774,7 +775,7 @@ Claude Fable 5.2 で作られた公開作品 304 件と動画デモ 175 件。�
 <td width="33%" valign="top">
 <a href="https://github.com/anstapnever/blackout"><img src="assets/gifs/052.gif" width="100%" alt="Blackout"></a><br>
 <b><a href="https://github.com/anstapnever/blackout">Blackout</a></b><br>
-<sub><a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 115 · <a href="https://x.com/anstapnever/status/2119915123070644263">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 116 · <a href="https://x.com/anstapnever/status/2119915123070644263">▶ 動画</a></sub><br>
 <sub>すべてコードで作った 79 秒のアニメ短編。</sub><br>
 <sub><a href="https://x.com/anstapnever/status/2119915123070644263">📝 作者公開のプロンプト（無料）</a></sub>
 </td>
@@ -984,8 +985,8 @@ Claude Fable 5.2 で作られた公開作品 304 件と動画デモ 175 件。�
 
 ## 📰 更新情報
 
+- **2026-12-10**：公開作品 +2、動画デモ +0。
 - **2026-12-09**：公開作品 +2、動画デモ +1。
 - **2026-12-08**：公開作品 +7、動画デモ +3。
 - **2026-12-07**：公開作品 +11、動画デモ +6。
-- **2026-12-04**：公開作品 +4、動画デモ +1。
 - **2026-11-10**：初版 — 公開作品 57 件 + 動画デモ 61 件（すべて GIF プレビュー付き）。

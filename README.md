@@ -5,9 +5,9 @@
 <h3>Things people built with Claude Fable 5.2 that you can actually open and play</h3>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Works](https://img.shields.io/badge/live_works-304-6b4eff)](#-games)
+[![Works](https://img.shields.io/badge/live_works-306-6b4eff)](#-games)
 [![Demos](https://img.shields.io/badge/video_demos-175-ff7a59)](#-video-only-demos)
-[![Links checked](https://img.shields.io/badge/links_checked-2026--12--09-2ea44f)](#-contributing)
+[![Links checked](https://img.shields.io/badge/links_checked-2026--12--10-2ea44f)](#-contributing)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 
 **English** · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Русский](README.ru.md)
@@ -18,11 +18,11 @@
 
 </div>
 
-Claude Fable 5.2 examples: 304 live works you can open (browser games, 3D worlds, web apps, animation) and 175 video demos, every link checked 2026-12-09. Updated daily; a ⭐ keeps it coming.
+Claude Fable 5.2 examples: 306 live works you can open (browser games, 3D worlds, web apps, animation) and 175 video demos, every link checked 2026-12-10. Updated daily; a ⭐ keeps it coming.
 
 ## 📑 Contents
 
-[⭐ Most Loved](#-most-loved) · [🆕 Recent](#-recent) · [🎮 Games](#-games) 148 · [🌍 3D Worlds & Scenes](#-3d-worlds--scenes) 65 · [🧰 Web Pages & Tools](#-web-pages--tools) 70 · [🎬 Animation & Film (with source)](#-animation--film-with-source) 21 · [📺 Video-only Demos](#-video-only-demos) 175 · [🤝 Contributing](#-contributing)
+[⭐ Most Loved](#-most-loved) · [🆕 Recent](#-recent) · [🎮 Games](#-games) 150 · [🌍 3D Worlds & Scenes](#-3d-worlds--scenes) 65 · [🧰 Web Pages & Tools](#-web-pages--tools) 70 · [🎬 Animation & Film (with source)](#-animation--film-with-source) 21 · [📺 Video-only Demos](#-video-only-demos) 175 · [🤝 Contributing](#-contributing)
 
 ## ⭐ Most Loved
 
@@ -68,7 +68,7 @@ Claude Fable 5.2 examples: 304 live works you can open (browser games, 3D worlds
 <td width="33%" valign="top">
 <a href="https://www.spawn.co/@j/orrow"><img src="assets/gifs/466.gif" width="100%" alt="Orrow — an open world built by 1,600 agents in a week"></a><br>
 <b><a href="https://www.spawn.co/@j/orrow">Orrow — an open world built by 1,600 agents in a week</a></b><br>
-<sub>🆕 · <a href="https://x.com/jsnnsa">@jsnnsa</a> · ♥ 7.1k · <a href="https://x.com/jsnnsa/status/2128957518655180985">▶ Video</a></sub><br>
+<sub><a href="https://x.com/jsnnsa">@jsnnsa</a> · ♥ 7.1k · <a href="https://x.com/jsnnsa/status/2128957518655180985">▶ Video</a></sub><br>
 <sub>A huge browser world built in one week by over 1,600 Fable 5.2 agents. Every asset is made with code, there are hundreds of places with their own stories, it takes dozens of hours to see it all, and it still loads in seconds.</sub>
 </td>
 </tr>
@@ -81,23 +81,24 @@ Posted in the last 3 days, sorted by likes.
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://kevintngo.github.io/hollowcore/"><img src="assets/gifs/467.gif" width="100%" alt="HOLLOWCORE — an anime bullet-hell shooter"></a><br>
-<b><a href="https://kevintngo.github.io/hollowcore/">HOLLOWCORE — an anime bullet-hell shooter</a></b><br>
-<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 1.1k · <a href="https://x.com/kevin_t_ngo/status/2129620714445844975">▶ Video</a></sub><br>
-<sub>An anime bullet-hell shooter with procedural levels, made with fal and Fable 5.2. Every run is different; play it in the browser.</sub><br>
-<sub><a href="https://github.com/kevintngo/hollowcore">Source</a></sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://xikhar.github.io/blight"><img src="assets/gifs/490.gif" width="100%" alt="BLIGHT — a soulslike boss fight demo"></a><br>
 <b><a href="https://xikhar.github.io/blight">BLIGHT — a soulslike boss fight demo</a></b><br>
-<sub>🆕 · <a href="https://x.com/xikhar">@xikhar</a> · ♥ 505 · <a href="https://x.com/xikhar/status/2130128573747036616">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/xikhar">@xikhar</a> · ♥ 517 · <a href="https://x.com/xikhar/status/2130128573747036616">▶ Video</a></sub><br>
 <sub>A soulslike action demo that runs in the browser on Three.js. The assets came from Tripo H3.5 and other models on fal, and Fable 5.2 rigged and animated the characters in Blender.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://kevintngo.github.io/ashgate/"><img src="assets/gifs/493.gif" width="100%" alt="Ashgate — a sci-fi turn-based RPG"></a><br>
-<b><a href="https://kevintngo.github.io/ashgate/">Ashgate — a sci-fi turn-based RPG</a></b><br>
-<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 105 · <a href="https://x.com/kevin_t_ngo/status/2130441103069634673">▶ Video</a></sub><br>
-<sub>A sci-fi turn-based RPG you can play in the browser, made with fal and Fable 5.2.</sub>
+<a href="https://kevintngo.github.io/pocketling2/"><img src="assets/gifs/497.gif" width="100%" alt="Pocketling 2 — a customizable pocket pet"></a><br>
+<b><a href="https://kevintngo.github.io/pocketling2/">Pocketling 2 — a customizable pocket pet</a></b><br>
+<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 242 · <a href="https://x.com/kevin_t_ngo/status/2130424840687636499">▶ Video</a></sub><br>
+<sub>A customizable pocket pet with a wide pixel screen, twelve action buttons and a charm chain. Made with fal, Fable 5.2 and three.js, open source.</sub><br>
+<sub><a href="https://github.com/kevintngo/pocketling2">Source</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://kevintngo.github.io/pocketling/"><img src="assets/gifs/496.gif" width="100%" alt="Pocketling — a Tamagotchi-inspired virtual pet"></a><br>
+<b><a href="https://kevintngo.github.io/pocketling/">Pocketling — a Tamagotchi-inspired virtual pet</a></b><br>
+<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 176 · <a href="https://x.com/kevin_t_ngo/status/2130233460816248933">▶ Video</a></sub><br>
+<sub>A Tamagotchi-inspired pet you raise right in the browser. Made with Fable 5.2 and three.js, open source.</sub><br>
+<sub><a href="https://github.com/kevintngo/pocketling">Source</a></sub>
 </td>
 </tr>
 </table>
@@ -264,7 +265,7 @@ Posted in the last 3 days, sorted by likes.
 <td width="33%" valign="top">
 <a href="https://kevintngo.github.io/hollowcore/"><img src="assets/gifs/467.gif" width="100%" alt="HOLLOWCORE — an anime bullet-hell shooter"></a><br>
 <b><a href="https://kevintngo.github.io/hollowcore/">HOLLOWCORE — an anime bullet-hell shooter</a></b><br>
-<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 1.1k · <a href="https://x.com/kevin_t_ngo/status/2129620714445844975">▶ Video</a></sub><br>
+<sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 1.1k · <a href="https://x.com/kevin_t_ngo/status/2129620714445844975">▶ Video</a></sub><br>
 <sub>An anime bullet-hell shooter with procedural levels, made with fal and Fable 5.2. Every run is different; play it in the browser.</sub><br>
 <sub><a href="https://github.com/kevintngo/hollowcore">Source</a></sub>
 </td>
@@ -286,7 +287,7 @@ Posted in the last 3 days, sorted by likes.
 </tr>
 </table>
 
-<p align="center"><b><a href="all/games.md">See all 148 →</a></b></p>
+<p align="center"><b><a href="all/games.md">See all 150 →</a></b></p>
 
 <div align="right"><a href="#-contents">↑ Back to contents</a></div>
 
@@ -297,7 +298,7 @@ Posted in the last 3 days, sorted by likes.
 <td width="33%" valign="top">
 <a href="https://www.spawn.co/@j/orrow"><img src="assets/gifs/466.gif" width="100%" alt="Orrow — an open world built by 1,600 agents in a week"></a><br>
 <b><a href="https://www.spawn.co/@j/orrow">Orrow — an open world built by 1,600 agents in a week</a></b><br>
-<sub>🆕 · <a href="https://x.com/jsnnsa">@jsnnsa</a> · ♥ 7.1k · <a href="https://x.com/jsnnsa/status/2128957518655180985">▶ Video</a></sub><br>
+<sub><a href="https://x.com/jsnnsa">@jsnnsa</a> · ♥ 7.1k · <a href="https://x.com/jsnnsa/status/2128957518655180985">▶ Video</a></sub><br>
 <sub>A huge browser world built in one week by over 1,600 Fable 5.2 agents. Every asset is made with code, there are hundreds of places with their own stories, it takes dozens of hours to see it all, and it still loads in seconds.</sub>
 </td>
 <td width="33%" valign="top">
@@ -330,20 +331,20 @@ Posted in the last 3 days, sorted by likes.
 <sub>Turns any street corner into a tiny hand-drawn city you can spin around and explore, measured from OpenStreetMap with local weather and seasons. Built with Fable 5.2 and GPT-6.2 Astra.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://claude.ai/artifact/CTjrZXVdUgKJ6qJXrvvr28"><img src="assets/gifs/218.gif" width="100%" alt="Ancient Babylon, 600 BC"></a><br>
-<b><a href="https://claude.ai/artifact/CTjrZXVdUgKJ6qJXrvvr28">Ancient Babylon, 600 BC</a></b><br>
-<sub><a href="https://x.com/literallydenis">@literallydenis</a> · ♥ 1.2k · <a href="https://x.com/literallydenis/status/2120866958790848953">▶ Video</a></sub><br>
-<sub>Babylon rebuilt from historical documents and plans it found itself, over an 8-hour run. Walk around freely.</sub><br>
-<sub><a href="https://fablelist.000ooo.ooo/prompts/?w=ancient-babylon-600-bc&ref=gh"><b>✨ Get the prompt</b></a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
 <a href="https://indiranagar-live.vercel.app"><img src="assets/gifs/024.gif" width="100%" alt="1 km² of Indiranagar"></a><br>
 <b><a href="https://indiranagar-live.vercel.app">1 km² of Indiranagar</a></b><br>
 <sub><a href="https://x.com/anshu4321">@anshu4321</a> · ♥ 1.2k · <a href="https://x.com/anshu4321/status/2119938067758772403">▶ Video</a></sub><br>
 <sub>A live 3D slice of Bengaluru from map data and one prompt.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/prompts/?w=1-km2-of-indiranagar&ref=gh"><b>✨ Get the prompt</b></a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://claude.ai/artifact/CTjrZXVdUgKJ6qJXrvvr28"><img src="assets/gifs/218.gif" width="100%" alt="Ancient Babylon, 600 BC"></a><br>
+<b><a href="https://claude.ai/artifact/CTjrZXVdUgKJ6qJXrvvr28">Ancient Babylon, 600 BC</a></b><br>
+<sub><a href="https://x.com/literallydenis">@literallydenis</a> · ♥ 1.2k · <a href="https://x.com/literallydenis/status/2120866958790848953">▶ Video</a></sub><br>
+<sub>Babylon rebuilt from historical documents and plans it found itself, over an 8-hour run. Walk around freely.</sub><br>
+<sub><a href="https://fablelist.000ooo.ooo/prompts/?w=ancient-babylon-600-bc&ref=gh"><b>✨ Get the prompt</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://fable-rome.surge.sh/"><img src="assets/gifs/136.gif" width="100%" alt="Rome, AD 320"></a><br>
@@ -384,13 +385,13 @@ Posted in the last 3 days, sorted by likes.
 <td width="33%" valign="top">
 <a href="https://patch.gg/play/blendi/the-blue-hour"><img src="assets/gifs/387.gif" width="100%" alt="The Blue Hour — an art deco city at night"></a><br>
 <b><a href="https://patch.gg/play/blendi/the-blue-hour">The Blue Hour — an art deco city at night</a></b><br>
-<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 664 · <a href="https://x.com/BlendiByl/status/2124439671006748853">▶ Video</a></sub><br>
+<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 665 · <a href="https://x.com/BlendiByl/status/2124439671006748853">▶ Video</a></sub><br>
 <sub>A 3D scene in the art deco style of the animated Batman series, all drawn in code. Open source.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://aureliengmz.github.io/cloud-surfing/"><img src="assets/gifs/468.gif" width="100%" alt="Cloud Surfing"></a><br>
 <b><a href="https://aureliengmz.github.io/cloud-surfing/">Cloud Surfing</a></b><br>
-<sub>🆕 · <a href="https://x.com/Aurelien_Gz">@Aurelien_Gz</a> · ♥ 557 · <a href="https://x.com/Aurelien_Gz/status/2128890930107208027">▶ Video</a></sub><br>
+<sub><a href="https://x.com/Aurelien_Gz">@Aurelien_Gz</a> · ♥ 558 · <a href="https://x.com/Aurelien_Gz/status/2128890930107208027">▶ Video</a></sub><br>
 <sub>An open-source experiment where you surf across a sea of clouds, made with Fable 5.2. Runs in the browser.</sub><br>
 <sub><a href="https://github.com/Aureliengmz/cloud-surfing">Source</a></sub>
 </td>
@@ -442,7 +443,7 @@ Posted in the last 3 days, sorted by likes.
 <td width="33%" valign="top">
 <a href="https://opengame.io/@ball-zee/a-journey"><img src="assets/gifs/441.gif" width="100%" alt="A Journey — a surfable world inside an O'Neill cylinder"></a><br>
 <b><a href="https://opengame.io/@ball-zee/a-journey">A Journey — a surfable world inside an O'Neill cylinder</a></b><br>
-<sub><a href="https://x.com/KaladinOG">@KaladinOG</a> · ♥ 249 · <a href="https://x.com/KaladinOG/status/2127480224874889592">▶ Video</a></sub><br>
+<sub><a href="https://x.com/KaladinOG">@KaladinOG</a> · ♥ 252 · <a href="https://x.com/KaladinOG/status/2127480224874889592">▶ Video</a></sub><br>
 <sub>Explore desert, snow and meadows on the inside of an O'Neill cylinder, on a board or a jetpack. three.js + WebGPU, built with Claude Fable 5.2 over a few days.</sub>
 </td>
 </tr>
@@ -450,7 +451,7 @@ Posted in the last 3 days, sorted by likes.
 <td width="33%" valign="top">
 <a href="https://nkondo-ft.github.io/light-and-debris/"><img src="assets/gifs/412.gif" width="100%" alt="Light & Debris — push 100,000+ shards around with light"></a><br>
 <b><a href="https://nkondo-ft.github.io/light-and-debris/">Light & Debris — push 100,000+ shards around with light</a></b><br>
-<sub><a href="https://x.com/Nkondo_funtech">@Nkondo_funtech</a> · ♥ 237 · <a href="https://x.com/Nkondo_funtech/status/2125811742001541535">▶ Video</a></sub><br>
+<sub><a href="https://x.com/Nkondo_funtech">@Nkondo_funtech</a> · ♥ 236 · <a href="https://x.com/Nkondo_funtech/status/2125811742001541535">▶ Video</a></sub><br>
 <sub>Move a light through more than 100,000 shards and watch them scatter. Position, speed and rotation of every shard are computed in WebGPU compute shaders on the GPU, so the physics stays light enough for a web page.</sub><br>
 <sub><a href="https://github.com/nkondo-ft/light-and-debris">Source</a></sub>
 </td>
@@ -574,7 +575,7 @@ Posted in the last 3 days, sorted by likes.
 <td width="33%" valign="top">
 <a href="https://hexagonal.earth"><img src="assets/gifs/349.gif" width="100%" alt="Hexagonal Earth"></a><br>
 <b><a href="https://hexagonal.earth">Hexagonal Earth</a></b><br>
-<sub><a href="https://x.com/avsa">@avsa</a> · ♥ 757 · <a href="https://x.com/avsa/status/2123123638551392755">Post</a></sub><br>
+<sub><a href="https://x.com/avsa">@avsa</a> · ♥ 756 · <a href="https://x.com/avsa/status/2123123638551392755">Post</a></sub><br>
 <sub>A hexagon-based diorama of the whole world built from real elevation, ocean depth, humidity, wind and river data. Fable 5.2 generated hundreds of small 3D pixel-splat objects and placed them in the scene itself.</sub>
 </td>
 <td width="33%" valign="top">
@@ -651,7 +652,7 @@ Posted in the last 3 days, sorted by likes.
 <td width="33%" valign="top">
 <a href="https://guizang.ai"><img src="assets/gifs/469.gif" width="100%" alt="Guizang — a personal website"></a><br>
 <b><a href="https://guizang.ai">Guizang — a personal website</a></b><br>
-<sub>🆕 · <a href="https://x.com/op7418">@op7418</a> · ♥ 402 · <a href="https://x.com/op7418/status/2129473465493471252">Post</a></sub><br>
+<sub><a href="https://x.com/op7418">@op7418</a> · ♥ 403 · <a href="https://x.com/op7418/status/2129473465493471252">Post</a></sub><br>
 <sub>A designer and creator rebuilt his personal site mainly with Fable 5.2, Google Neon and Opus 5.5, with assets from Jimeng CLI and Tripo CLI and data from his personal Agent memory project.</sub>
 </td>
 </tr>
@@ -681,7 +682,7 @@ Posted in the last 3 days, sorted by likes.
 <td width="33%" valign="top">
 <a href="https://github.com/moritzkremb/robovac-pov"><img src="assets/gifs/334.gif" width="100%" alt="Robovac POV: a lifelike film from a robot vacuum's view"></a><br>
 <b><a href="https://github.com/moritzkremb/robovac-pov">Robovac POV: a lifelike film from a robot vacuum's view</a></b><br>
-<sub><a href="https://x.com/moritzkremb">@moritzkremb</a> · ♥ 465 · <a href="https://x.com/moritzkremb/status/2122702891819377117">▶ Video</a></sub><br>
+<sub><a href="https://x.com/moritzkremb">@moritzkremb</a> · ♥ 464 · <a href="https://x.com/moritzkremb/status/2122702891819377117">▶ Video</a></sub><br>
 <sub>A 53-second film made only with code: a world written in C++, a custom GPU path tracer, a simulated camera with focus, motion blur and grain, a rug of about 900,000 fibres, and sound synthesized in Python.</sub>
 </td>
 </tr>
@@ -746,7 +747,7 @@ Posted in the last 3 days, sorted by likes.
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/ink-dragon"><img src="assets/gifs/335.gif" width="100%" alt="Ink Dragon: a drop of ink becomes a dragon"></a><br>
 <b><a href="https://github.com/Leonxlnx/ink-dragon">Ink Dragon: a drop of ink becomes a dragon</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 214 · <a href="https://x.com/LexnLin/status/2122698775831671258">▶ Video</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 213 · <a href="https://x.com/LexnLin/status/2122698775831671258">▶ Video</a></sub><br>
 <sub>A 45-second Blender film where a drop of black ink falls into water and turns into a dragon. The ink simulation, volumes and render are all generated from Python scripts.</sub>
 </td>
 </tr>
@@ -760,7 +761,7 @@ Posted in the last 3 days, sorted by likes.
 <td width="33%" valign="top">
 <a href="https://github.com/0xCodez/thousand-peaks"><img src="assets/gifs/282.gif" width="100%" alt="Dragon of a Thousand Peaks"></a><br>
 <b><a href="https://github.com/0xCodez/thousand-peaks">Dragon of a Thousand Peaks</a></b><br>
-<sub><a href="https://x.com/0xMovez">@0xMovez</a> · ♥ 139 · <a href="https://x.com/0xMovez/status/2121721290687983906">▶ Video</a></sub><br>
+<sub><a href="https://x.com/0xMovez">@0xMovez</a> · ♥ 138 · <a href="https://x.com/0xMovez/status/2121721290687983906">▶ Video</a></sub><br>
 <sub>A 90-second fight film in pure three.js with zero assets or video models; Fable 5.2 directed 8 parallel agents, and music and sound are synthesized in code.</sub>
 </td>
 <td width="33%" valign="top">
@@ -774,7 +775,7 @@ Posted in the last 3 days, sorted by likes.
 <td width="33%" valign="top">
 <a href="https://github.com/anstapnever/blackout"><img src="assets/gifs/052.gif" width="100%" alt="Blackout"></a><br>
 <b><a href="https://github.com/anstapnever/blackout">Blackout</a></b><br>
-<sub><a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 115 · <a href="https://x.com/anstapnever/status/2119915123070644263">▶ Video</a></sub><br>
+<sub><a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 116 · <a href="https://x.com/anstapnever/status/2119915123070644263">▶ Video</a></sub><br>
 <sub>A 79-second anime short, all code.</sub><br>
 <sub><a href="https://x.com/anstapnever/status/2119915123070644263">📝 Creator's prompt (free)</a></sub>
 </td>
@@ -984,9 +985,9 @@ All works belong to their creators. This repository only indexes them, keeping s
 
 ## 📰 News
 
+- **2026-12-10**: +2 live works and +0 video demos. 
 - **2026-12-09**: +2 live works and +1 video demos. 
 - **2026-12-08**: +7 live works and +3 video demos. 
 - **2026-12-07**: +11 live works and +6 video demos. 
-- **2026-12-04**: +4 live works and +1 video demos. 
 - **2026-11-10**: Every entry now has a GIF preview.
 - **2026-11-10**: First release — 57 live works + 61 video demos.

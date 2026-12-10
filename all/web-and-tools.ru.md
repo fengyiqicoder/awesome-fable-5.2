@@ -102,7 +102,7 @@
 <td width="33%" valign="top">
 <a href="https://hexagonal.earth"><img src="../assets/gifs/349.gif" width="100%" alt="Hexagonal Earth"></a><br>
 <b><a href="https://hexagonal.earth">Hexagonal Earth</a></b><br>
-<sub><a href="https://x.com/avsa">@avsa</a> · ♥ 757 · <a href="https://x.com/avsa/status/2123123638551392755">Пост</a></sub><br>
+<sub><a href="https://x.com/avsa">@avsa</a> · ♥ 756 · <a href="https://x.com/avsa/status/2123123638551392755">Пост</a></sub><br>
 <sub>Диорама всего мира из шестиугольников, построенная на реальных данных о высотах, глубинах океана, влажности, ветрах и реках. Fable 5.2 сгенерировал сотни маленьких 3D-объектов из пиксельных сплатов и сам расставил их в сцене.</sub>
 </td>
 <td width="33%" valign="top">
@@ -179,7 +179,7 @@
 <td width="33%" valign="top">
 <a href="https://guizang.ai"><img src="../assets/gifs/469.gif" width="100%" alt="Guizang — личный сайт"></a><br>
 <b><a href="https://guizang.ai">Guizang — личный сайт</a></b><br>
-<sub>🆕 · <a href="https://x.com/op7418">@op7418</a> · ♥ 402 · <a href="https://x.com/op7418/status/2129473465493471252">Пост</a></sub><br>
+<sub><a href="https://x.com/op7418">@op7418</a> · ♥ 403 · <a href="https://x.com/op7418/status/2129473465493471252">Пост</a></sub><br>
 <sub>Дизайнер и автор контента переделал свой личный сайт в основном с Fable 5.2, Google Neon и Opus 5.5; ассеты — из Jimeng CLI и Tripo CLI, данные — из его личного проекта памяти для Agent.</sub>
 </td>
 </tr>
@@ -215,7 +215,7 @@
 <td width="33%" valign="top">
 <a href="https://assetora.vercel.app"><img src="../assets/gifs/423.gif" width="100%" alt="Assetora — панель активов, сделанная за два дня"></a><br>
 <b><a href="https://assetora.vercel.app">Assetora — панель активов, сделанная за два дня</a></b><br>
-<sub><a href="https://x.com/marcelkargul">@marcelkargul</a> · ♥ 228 · <a href="https://x.com/marcelkargul/status/2126119817849815490">Пост</a></sub><br>
+<sub><a href="https://x.com/marcelkargul">@marcelkargul</a> · ♥ 229 · <a href="https://x.com/marcelkargul/status/2126119817849815490">Пост</a></sub><br>
 <sub>Полноценная панель управления активами, созданная на Next.js примерно за два дня с Claude Fable 5.2 и двумя дизайнерскими скиллами. В браузере сразу открывается рабочая панель.</sub>
 </td>
 <td width="33%" valign="top">
@@ -343,7 +343,7 @@
 <td width="33%" valign="top">
 <a href="http://promptronic3000.com"><img src="../assets/gifs/358.gif" width="100%" alt="Promptronic 3000"></a><br>
 <b><a href="http://promptronic3000.com">Promptronic 3000</a></b><br>
-<sub><a href="https://x.com/fabianstelzer">@fabianstelzer</a> · ♥ 54 · <a href="https://x.com/fabianstelzer/status/2123121678670520627">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/fabianstelzer">@fabianstelzer</a> · ♥ 55 · <a href="https://x.com/fabianstelzer/status/2123121678670520627">▶ Видео</a></sub><br>
 <sub>Агентный модульный синтезатор в браузере: подключите Claude или другого агента по MCP, чтобы собирать патчи и даже новые модули текстом, и делитесь ими по ссылке.</sub>
 </td>
 <td width="33%" valign="top">
@@ -364,7 +364,7 @@
 <td width="33%" valign="top">
 <a href="https://openvibes.si/robotics"><img src="../assets/gifs/483.gif" width="100%" alt="Robotics Engineering — бесплатный интерактивный курс по робототехнике"></a><br>
 <b><a href="https://openvibes.si/robotics">Robotics Engineering — бесплатный интерактивный курс по робототехнике</a></b><br>
-<sub>🆕 · <a href="https://x.com/eng_khairallah1">@eng_khairallah1</a> · ♥ 41 · <a href="https://x.com/eng_khairallah1/status/2129959413373173790">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/eng_khairallah1">@eng_khairallah1</a> · ♥ 42 · <a href="https://x.com/eng_khairallah1/status/2129959413373173790">▶ Видео</a></sub><br>
 <sub>16 глав от матриц поворота до гуманоидов, в каждой — 3D-симуляция, где всё делаешь руками: pick and place, оплавление, пайка, подключение. Все 3D-модели Fable 5.2 сгенерировала кодом. Бесплатно, без регистрации.</sub>
 </td>
 <td width="33%" valign="top">
@@ -382,23 +382,23 @@
 <sub>Поверхность из точек, которая движется в такт звуку. Сделана с Fable 5.2 и Opus 5.5, проверена GPT-6.2 Astra.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://noclipepe.com/potato"><img src="../assets/gifs/484.gif" width="100%" alt="Potato. Finally. — промо-сайт для картошки"></a><br>
+<b><a href="https://noclipepe.com/potato">Potato. Finally. — промо-сайт для картошки</a></b><br>
+<sub>🆕 · <a href="https://x.com/noclipepe">@noclipepe</a> · ♥ 27 · <a href="https://x.com/noclipepe/status/2129995094740906477">▶ Видео</a></sub><br>
+<sub>20 агентов Claude сделали промо-сайт для картошки за $999: liquid glass, 3 варианта отделки и даже Pro-версия. Fable 5.2, $46.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://shiraeisenberg.com/composed-of-nows"><img src="../assets/gifs/365.gif" width="100%" alt="Composed of Nows"></a><br>
 <b><a href="https://shiraeisenberg.com/composed-of-nows">Composed of Nows</a></b><br>
 <sub><a href="https://x.com/shiraeis">@shiraeis</a> · ♥ 25 · <a href="https://x.com/shiraeis/status/2123562764203589648">▶ Видео</a></sub><br>
 <sub>Девять интерактивных работ о том, каково это — «чувствовать» себя языковой моделью; сделаны после того, как её попросили почитать стихи. С первой попытки.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://noclipepe.com/potato"><img src="../assets/gifs/484.gif" width="100%" alt="Potato. Finally. — промо-сайт для картошки"></a><br>
-<b><a href="https://noclipepe.com/potato">Potato. Finally. — промо-сайт для картошки</a></b><br>
-<sub>🆕 · <a href="https://x.com/noclipepe">@noclipepe</a> · ♥ 24 · <a href="https://x.com/noclipepe/status/2129995094740906477">▶ Видео</a></sub><br>
-<sub>20 агентов Claude сделали промо-сайт для картошки за $999: liquid glass, 3 варианта отделки и даже Pro-версия. Fable 5.2, $46.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <a href="http://tinynorthpole.com"><img src="../assets/gifs/472.gif" width="100%" alt="Tiny North Pole — крошечная мастерская Санты"></a><br>
 <b><a href="http://tinynorthpole.com">Tiny North Pole — крошечная мастерская Санты</a></b><br>
-<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 22 · <a href="https://x.com/anmoltukrel/status/2128972522066481247">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 22 · <a href="https://x.com/anmoltukrel/status/2128972522066481247">▶ Видео</a></sub><br>
 <sub>Команда из 21 агента Fable 5.2 построила крошечную работающую мастерскую Санты: более 1600 эльфов, 48 пасхалок и 68 саней, которые нужно найти.</sub>
 </td>
 <td width="33%" valign="top">
@@ -419,7 +419,7 @@
 <td width="33%" valign="top">
 <a href="https://noclipepe.com/matrix"><img src="../assets/gifs/473.gif" width="100%" alt="Enter the Matrix — веб-камера как дождь зелёного кода"></a><br>
 <b><a href="https://noclipepe.com/matrix">Enter the Matrix — веб-камера как дождь зелёного кода</a></b><br>
-<sub>🆕 · <a href="https://x.com/noclipepe">@noclipepe</a> · ♥ 19 · <a href="https://x.com/noclipepe/status/2129191471504834626">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/noclipepe">@noclipepe</a> · ♥ 19 · <a href="https://x.com/noclipepe/status/2129191471504834626">▶ Видео</a></sub><br>
 <sub>Превращает веб-камеру или любое видео в 3D-дождь кода из «Матрицы», сохраняя узнаваемыми лица, куртки и руки. Fable 5.2 сделал это за 25 минут; всё работает в браузере.</sub><br>
 <sub><a href="https://github.com/noclipepe/enter-the-matrix">Исходный код</a></sub>
 </td>

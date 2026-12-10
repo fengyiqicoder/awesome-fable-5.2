@@ -102,7 +102,7 @@
 <td width="33%" valign="top">
 <a href="https://hexagonal.earth"><img src="../assets/gifs/349.gif" width="100%" alt="Hexagonal Earth"></a><br>
 <b><a href="https://hexagonal.earth">Hexagonal Earth</a></b><br>
-<sub><a href="https://x.com/avsa">@avsa</a> · ♥ 757 · <a href="https://x.com/avsa/status/2123123638551392755">原文</a></sub><br>
+<sub><a href="https://x.com/avsa">@avsa</a> · ♥ 756 · <a href="https://x.com/avsa/status/2123123638551392755">原文</a></sub><br>
 <sub>用真實的海拔、海洋深度、濕度、風和河流資料搭出的六邊形世界微縮模型。Fable 5.2 生成了數百個小型 3D 像素點雲物件，並自己把它們擺進場景。</sub>
 </td>
 <td width="33%" valign="top">
@@ -179,7 +179,7 @@
 <td width="33%" valign="top">
 <a href="https://guizang.ai"><img src="../assets/gifs/469.gif" width="100%" alt="Guizang — 個人網站"></a><br>
 <b><a href="https://guizang.ai">Guizang — 個人網站</a></b><br>
-<sub>🆕 · <a href="https://x.com/op7418">@op7418</a> · ♥ 402 · <a href="https://x.com/op7418/status/2129473465493471252">原文</a></sub><br>
+<sub><a href="https://x.com/op7418">@op7418</a> · ♥ 403 · <a href="https://x.com/op7418/status/2129473465493471252">原文</a></sub><br>
 <sub>一位設計師兼創作者重做了自己的個人網站，主要用 Fable 5.2、Google Neon 和 Opus 5.5，素材來自即夢 CLI 和 Tripo CLI，資料來自他的個人 Agent 記憶專案。</sub>
 </td>
 </tr>
@@ -215,7 +215,7 @@
 <td width="33%" valign="top">
 <a href="https://assetora.vercel.app"><img src="../assets/gifs/423.gif" width="100%" alt="Assetora — 兩天做出的資產儀表板"></a><br>
 <b><a href="https://assetora.vercel.app">Assetora — 兩天做出的資產儀表板</a></b><br>
-<sub><a href="https://x.com/marcelkargul">@marcelkargul</a> · ♥ 228 · <a href="https://x.com/marcelkargul/status/2126119817849815490">原文</a></sub><br>
+<sub><a href="https://x.com/marcelkargul">@marcelkargul</a> · ♥ 229 · <a href="https://x.com/marcelkargul/status/2126119817849815490">原文</a></sub><br>
 <sub>用 Claude Fable 5.2 搭配兩個設計導向的 Skill、約兩天在 Next.js 裡做出的完整資產管理儀表板。在瀏覽器裡打開就是可用的儀表板。</sub>
 </td>
 <td width="33%" valign="top">
@@ -343,7 +343,7 @@
 <td width="33%" valign="top">
 <a href="http://promptronic3000.com"><img src="../assets/gifs/358.gif" width="100%" alt="Promptronic 3000 Agent 模組合成器"></a><br>
 <b><a href="http://promptronic3000.com">Promptronic 3000 Agent 模組合成器</a></b><br>
-<sub><a href="https://x.com/fabianstelzer">@fabianstelzer</a> · ♥ 54 · <a href="https://x.com/fabianstelzer/status/2123121678670520627">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/fabianstelzer">@fabianstelzer</a> · ♥ 55 · <a href="https://x.com/fabianstelzer/status/2123121678670520627">▶ 影片</a></sub><br>
 <sub>網頁上的 Agent 模組合成器：透過 MCP 接上 Claude 或其他 Agent，用一句話連出音色，甚至現寫新模組，再用網址分享。</sub>
 </td>
 <td width="33%" valign="top">
@@ -364,7 +364,7 @@
 <td width="33%" valign="top">
 <a href="https://openvibes.si/robotics"><img src="../assets/gifs/483.gif" width="100%" alt="Robotics Engineering — 免費的互動式機器人工程課"></a><br>
 <b><a href="https://openvibes.si/robotics">Robotics Engineering — 免費的互動式機器人工程課</a></b><br>
-<sub>🆕 · <a href="https://x.com/eng_khairallah1">@eng_khairallah1</a> · ♥ 41 · <a href="https://x.com/eng_khairallah1/status/2129959413373173790">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/eng_khairallah1">@eng_khairallah1</a> · ♥ 42 · <a href="https://x.com/eng_khairallah1/status/2129959413373173790">▶ 影片</a></sub><br>
 <sub>16 章從旋轉矩陣講到人形機器人，每章都有可以動手的 3D 模擬：取放、迴焊、焊接、插線。所有 3D 模型都是 Fable 5.2 用程式碼生成的。免費，不用註冊。</sub>
 </td>
 <td width="33%" valign="top">
@@ -382,23 +382,23 @@
 <sub>一片由點組成、會隨聲音起伏的曲面。用 Fable 5.2 和 Opus 5.5 製作，由 GPT-6.2 Astra 複查。</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://noclipepe.com/potato"><img src="../assets/gifs/484.gif" width="100%" alt="Potato. Finally. — 為一顆馬鈴薯做的發表網站"></a><br>
+<b><a href="https://noclipepe.com/potato">Potato. Finally. — 為一顆馬鈴薯做的發表網站</a></b><br>
+<sub>🆕 · <a href="https://x.com/noclipepe">@noclipepe</a> · ♥ 27 · <a href="https://x.com/noclipepe/status/2129995094740906477">▶ 影片</a></sub><br>
+<sub>20 個 Claude Agent 為一顆 $999 的馬鈴薯做了發表網站：液態玻璃、3 種外觀，還有 Pro 版。Fable 5.2，$46。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://shiraeisenberg.com/composed-of-nows"><img src="../assets/gifs/365.gif" width="100%" alt="Composed of Nows"></a><br>
 <b><a href="https://shiraeisenberg.com/composed-of-nows">Composed of Nows</a></b><br>
 <sub><a href="https://x.com/shiraeis">@shiraeis</a> · ♥ 25 · <a href="https://x.com/shiraeis/status/2123562764203589648">▶ 影片</a></sub><br>
 <sub>先請它讀詩，再做出九件互動作品，講身為語言模型是什麼「感覺」。一次完成。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://noclipepe.com/potato"><img src="../assets/gifs/484.gif" width="100%" alt="Potato. Finally. — 為一顆馬鈴薯做的發表網站"></a><br>
-<b><a href="https://noclipepe.com/potato">Potato. Finally. — 為一顆馬鈴薯做的發表網站</a></b><br>
-<sub>🆕 · <a href="https://x.com/noclipepe">@noclipepe</a> · ♥ 24 · <a href="https://x.com/noclipepe/status/2129995094740906477">▶ 影片</a></sub><br>
-<sub>20 個 Claude Agent 為一顆 $999 的馬鈴薯做了發表網站：液態玻璃、3 種外觀，還有 Pro 版。Fable 5.2，$46。</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <a href="http://tinynorthpole.com"><img src="../assets/gifs/472.gif" width="100%" alt="Tiny North Pole — 迷你聖誕老人工坊"></a><br>
 <b><a href="http://tinynorthpole.com">Tiny North Pole — 迷你聖誕老人工坊</a></b><br>
-<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 22 · <a href="https://x.com/anmoltukrel/status/2128972522066481247">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 22 · <a href="https://x.com/anmoltukrel/status/2128972522066481247">▶ 影片</a></sub><br>
 <sub>21 個 Fable 5.2 Agent 組成的團隊打造了一座能運作的迷你聖誕老人工坊，有 1,600 多個小精靈、48 個彩蛋和 68 架雪橇等你找。</sub>
 </td>
 <td width="33%" valign="top">
@@ -419,7 +419,7 @@
 <td width="33%" valign="top">
 <a href="https://noclipepe.com/matrix"><img src="../assets/gifs/473.gif" width="100%" alt="Enter the Matrix — 把網路攝影機變成綠色程式碼雨"></a><br>
 <b><a href="https://noclipepe.com/matrix">Enter the Matrix — 把網路攝影機變成綠色程式碼雨</a></b><br>
-<sub>🆕 · <a href="https://x.com/noclipepe">@noclipepe</a> · ♥ 19 · <a href="https://x.com/noclipepe/status/2129191471504834626">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/noclipepe">@noclipepe</a> · ♥ 19 · <a href="https://x.com/noclipepe/status/2129191471504834626">▶ 影片</a></sub><br>
 <sub>把網路攝影機或任何影片變成 3D 駭客任務程式碼雨，臉、夾克和手都還認得出來。Fable 5.2 花 25 分鐘做成，全部在瀏覽器裡執行。</sub><br>
 <sub><a href="https://github.com/noclipepe/enter-the-matrix">原始碼</a></sub>
 </td>

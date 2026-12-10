@@ -102,7 +102,7 @@
 <td width="33%" valign="top">
 <a href="https://hexagonal.earth"><img src="../assets/gifs/349.gif" width="100%" alt="Hexagonal Earth"></a><br>
 <b><a href="https://hexagonal.earth">Hexagonal Earth</a></b><br>
-<sub><a href="https://x.com/avsa">@avsa</a> · ♥ 757 · <a href="https://x.com/avsa/status/2123123638551392755">投稿</a></sub><br>
+<sub><a href="https://x.com/avsa">@avsa</a> · ♥ 756 · <a href="https://x.com/avsa/status/2123123638551392755">投稿</a></sub><br>
 <sub>実際の標高、海の深さ、湿度、風、河川のデータから作った、六角形でできた世界全体のジオラマ。Fable 5.2 が数百個の小さな 3D ピクセルスプラットのオブジェクトを生成し、自分でシーンに配置した。</sub>
 </td>
 <td width="33%" valign="top">
@@ -179,7 +179,7 @@
 <td width="33%" valign="top">
 <a href="https://guizang.ai"><img src="../assets/gifs/469.gif" width="100%" alt="Guizang — 個人サイト"></a><br>
 <b><a href="https://guizang.ai">Guizang — 個人サイト</a></b><br>
-<sub>🆕 · <a href="https://x.com/op7418">@op7418</a> · ♥ 402 · <a href="https://x.com/op7418/status/2129473465493471252">投稿</a></sub><br>
+<sub><a href="https://x.com/op7418">@op7418</a> · ♥ 403 · <a href="https://x.com/op7418/status/2129473465493471252">投稿</a></sub><br>
 <sub>デザイナー兼クリエイターが、主に Fable 5.2、Google Neon、Opus 5.5 で個人サイトを作り直しました。素材は Jimeng CLI と Tripo CLI、データは自身の個人 Agent メモリプロジェクトから。</sub>
 </td>
 </tr>
@@ -215,7 +215,7 @@
 <td width="33%" valign="top">
 <a href="https://assetora.vercel.app"><img src="../assets/gifs/423.gif" width="100%" alt="Assetora — 2 日で作った資産ダッシュボード"></a><br>
 <b><a href="https://assetora.vercel.app">Assetora — 2 日で作った資産ダッシュボード</a></b><br>
-<sub><a href="https://x.com/marcelkargul">@marcelkargul</a> · ♥ 228 · <a href="https://x.com/marcelkargul/status/2126119817849815490">投稿</a></sub><br>
+<sub><a href="https://x.com/marcelkargul">@marcelkargul</a> · ♥ 229 · <a href="https://x.com/marcelkargul/status/2126119817849815490">投稿</a></sub><br>
 <sub>Claude Fable 5.2 と 2 つのデザイン系スキルを使い、約 2 日で Next.js で作り上げた本格的な資産管理ダッシュボード。ブラウザで開くとそのまま使えるダッシュボードが表示される。</sub>
 </td>
 <td width="33%" valign="top">
@@ -343,7 +343,7 @@
 <td width="33%" valign="top">
 <a href="http://promptronic3000.com"><img src="../assets/gifs/358.gif" width="100%" alt="Promptronic 3000"></a><br>
 <b><a href="http://promptronic3000.com">Promptronic 3000</a></b><br>
-<sub><a href="https://x.com/fabianstelzer">@fabianstelzer</a> · ♥ 54 · <a href="https://x.com/fabianstelzer/status/2123121678670520627">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/fabianstelzer">@fabianstelzer</a> · ♥ 55 · <a href="https://x.com/fabianstelzer/status/2123121678670520627">▶ 動画</a></sub><br>
 <sub>Web 上のエージェント型モジュラーシンセ。MCP で Claude などの Agent をつなぎ、パッチや新しいモジュールまで言葉で作らせ、URL で共有できる。</sub>
 </td>
 <td width="33%" valign="top">
@@ -364,7 +364,7 @@
 <td width="33%" valign="top">
 <a href="https://openvibes.si/robotics"><img src="../assets/gifs/483.gif" width="100%" alt="Robotics Engineering — 無料のインタラクティブなロボット工学講座"></a><br>
 <b><a href="https://openvibes.si/robotics">Robotics Engineering — 無料のインタラクティブなロボット工学講座</a></b><br>
-<sub>🆕 · <a href="https://x.com/eng_khairallah1">@eng_khairallah1</a> · ♥ 41 · <a href="https://x.com/eng_khairallah1/status/2129959413373173790">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/eng_khairallah1">@eng_khairallah1</a> · ♥ 42 · <a href="https://x.com/eng_khairallah1/status/2129959413373173790">▶ 動画</a></sub><br>
 <sub>回転行列からヒューマノイドまで全16章。各章にピック＆プレース、リフロー、はんだ付け、配線を実際に試せる3Dシミュレーション付き。3Dモデルはすべて Fable 5.2 がコードで生成。無料、登録不要。</sub>
 </td>
 <td width="33%" valign="top">
@@ -382,23 +382,23 @@
 <sub>音に合わせて動く、点でできた曲面。Fable 5.2 と Opus 5.5 で作り、GPT-6.2 Astra がレビュー。</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://noclipepe.com/potato"><img src="../assets/gifs/484.gif" width="100%" alt="Potato. Finally. — ジャガイモのためのローンチサイト"></a><br>
+<b><a href="https://noclipepe.com/potato">Potato. Finally. — ジャガイモのためのローンチサイト</a></b><br>
+<sub>🆕 · <a href="https://x.com/noclipepe">@noclipepe</a> · ♥ 27 · <a href="https://x.com/noclipepe/status/2129995094740906477">▶ 動画</a></sub><br>
+<sub>20体の Claude エージェントが $999 のジャガイモのローンチサイトを制作。リキッドグラス、3種類の仕上げ、Pro 版まである。Fable 5.2、$46。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://shiraeisenberg.com/composed-of-nows"><img src="../assets/gifs/365.gif" width="100%" alt="Composed of Nows"></a><br>
 <b><a href="https://shiraeisenberg.com/composed-of-nows">Composed of Nows</a></b><br>
 <sub><a href="https://x.com/shiraeis">@shiraeis</a> · ♥ 25 · <a href="https://x.com/shiraeis/status/2123562764203589648">▶ 動画</a></sub><br>
 <sub>詩を読ませたあと、言語モデルであるとはどんな「感じ」かを描くインタラクティブ作品を 9 点作らせた。一発で完成。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://noclipepe.com/potato"><img src="../assets/gifs/484.gif" width="100%" alt="Potato. Finally. — ジャガイモのためのローンチサイト"></a><br>
-<b><a href="https://noclipepe.com/potato">Potato. Finally. — ジャガイモのためのローンチサイト</a></b><br>
-<sub>🆕 · <a href="https://x.com/noclipepe">@noclipepe</a> · ♥ 24 · <a href="https://x.com/noclipepe/status/2129995094740906477">▶ 動画</a></sub><br>
-<sub>20体の Claude エージェントが $999 のジャガイモのローンチサイトを制作。リキッドグラス、3種類の仕上げ、Pro 版まである。Fable 5.2、$46。</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <a href="http://tinynorthpole.com"><img src="../assets/gifs/472.gif" width="100%" alt="Tiny North Pole — 小さなサンタの工房"></a><br>
 <b><a href="http://tinynorthpole.com">Tiny North Pole — 小さなサンタの工房</a></b><br>
-<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 22 · <a href="https://x.com/anmoltukrel/status/2128972522066481247">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 22 · <a href="https://x.com/anmoltukrel/status/2128972522066481247">▶ 動画</a></sub><br>
 <sub>21 の Fable 5.2 Agent のチームが、ちゃんと動く小さなサンタの工房を作りました。1,600 人以上のエルフ、48 個の隠し要素、探せるソリが 68 台。</sub>
 </td>
 <td width="33%" valign="top">
@@ -419,7 +419,7 @@
 <td width="33%" valign="top">
 <a href="https://noclipepe.com/matrix"><img src="../assets/gifs/473.gif" width="100%" alt="Enter the Matrix — Web カメラが緑のコードの雨に"></a><br>
 <b><a href="https://noclipepe.com/matrix">Enter the Matrix — Web カメラが緑のコードの雨に</a></b><br>
-<sub>🆕 · <a href="https://x.com/noclipepe">@noclipepe</a> · ♥ 19 · <a href="https://x.com/noclipepe/status/2129191471504834626">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/noclipepe">@noclipepe</a> · ♥ 19 · <a href="https://x.com/noclipepe/status/2129191471504834626">▶ 動画</a></sub><br>
 <sub>Web カメラや任意の動画を 3D のマトリックス風コードの雨に変換。顔やジャケット、手もちゃんと判別できます。Fable 5.2 が 25 分で作り、すべてブラウザ内で動きます。</sub><br>
 <sub><a href="https://github.com/noclipepe/enter-the-matrix">ソースコード</a></sub>
 </td>

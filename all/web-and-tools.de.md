@@ -102,7 +102,7 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://hexagonal.earth"><img src="../assets/gifs/349.gif" width="100%" alt="Hexagonal Earth"></a><br>
 <b><a href="https://hexagonal.earth">Hexagonal Earth</a></b><br>
-<sub><a href="https://x.com/avsa">@avsa</a> · ♥ 757 · <a href="https://x.com/avsa/status/2123123638551392755">Post</a></sub><br>
+<sub><a href="https://x.com/avsa">@avsa</a> · ♥ 756 · <a href="https://x.com/avsa/status/2123123638551392755">Post</a></sub><br>
 <sub>Ein Diorama der ganzen Welt aus Sechsecken, gebaut aus echten Daten zu Höhe, Meerestiefe, Luftfeuchtigkeit, Wind und Flüssen. Fable 5.2 hat Hunderte kleiner 3D-Pixel-Splat-Objekte erzeugt und selbst in der Szene platziert.</sub>
 </td>
 <td width="33%" valign="top">
@@ -179,7 +179,7 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://guizang.ai"><img src="../assets/gifs/469.gif" width="100%" alt="Guizang — eine persönliche Website"></a><br>
 <b><a href="https://guizang.ai">Guizang — eine persönliche Website</a></b><br>
-<sub>🆕 · <a href="https://x.com/op7418">@op7418</a> · ♥ 402 · <a href="https://x.com/op7418/status/2129473465493471252">Post</a></sub><br>
+<sub><a href="https://x.com/op7418">@op7418</a> · ♥ 403 · <a href="https://x.com/op7418/status/2129473465493471252">Post</a></sub><br>
 <sub>Ein Designer und Creator hat seine persönliche Website hauptsächlich mit Fable 5.2, Google Neon und Opus 5.5 neu gebaut, mit Assets aus Jimeng CLI und Tripo CLI und Daten aus seinem persönlichen Agent-Gedächtnisprojekt.</sub>
 </td>
 </tr>
@@ -215,7 +215,7 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://assetora.vercel.app"><img src="../assets/gifs/423.gif" width="100%" alt="Assetora — ein in zwei Tagen gebautes Asset-Dashboard"></a><br>
 <b><a href="https://assetora.vercel.app">Assetora — ein in zwei Tagen gebautes Asset-Dashboard</a></b><br>
-<sub><a href="https://x.com/marcelkargul">@marcelkargul</a> · ♥ 228 · <a href="https://x.com/marcelkargul/status/2126119817849815490">Post</a></sub><br>
+<sub><a href="https://x.com/marcelkargul">@marcelkargul</a> · ♥ 229 · <a href="https://x.com/marcelkargul/status/2126119817849815490">Post</a></sub><br>
 <sub>Ein vollständiges Dashboard zur Vermögensverwaltung, in etwa zwei Tagen mit Next.js, Claude Fable 5.2 und zwei designorientierten Skills gebaut. Im Browser öffnet es sich direkt als funktionierendes Dashboard.</sub>
 </td>
 <td width="33%" valign="top">
@@ -343,7 +343,7 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="http://promptronic3000.com"><img src="../assets/gifs/358.gif" width="100%" alt="Promptronic 3000"></a><br>
 <b><a href="http://promptronic3000.com">Promptronic 3000</a></b><br>
-<sub><a href="https://x.com/fabianstelzer">@fabianstelzer</a> · ♥ 54 · <a href="https://x.com/fabianstelzer/status/2123121678670520627">▶ Video</a></sub><br>
+<sub><a href="https://x.com/fabianstelzer">@fabianstelzer</a> · ♥ 55 · <a href="https://x.com/fabianstelzer/status/2123121678670520627">▶ Video</a></sub><br>
 <sub>Ein agentischer Modular-Synthesizer im Web: Claude oder einen anderen Agenten per MCP anbinden, Patches oder sogar neue Module per Text bauen lassen und per URL teilen.</sub>
 </td>
 <td width="33%" valign="top">
@@ -364,7 +364,7 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://openvibes.si/robotics"><img src="../assets/gifs/483.gif" width="100%" alt="Robotics Engineering — ein kostenloser interaktiver Robotik-Kurs"></a><br>
 <b><a href="https://openvibes.si/robotics">Robotics Engineering — ein kostenloser interaktiver Robotik-Kurs</a></b><br>
-<sub>🆕 · <a href="https://x.com/eng_khairallah1">@eng_khairallah1</a> · ♥ 41 · <a href="https://x.com/eng_khairallah1/status/2129959413373173790">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/eng_khairallah1">@eng_khairallah1</a> · ♥ 42 · <a href="https://x.com/eng_khairallah1/status/2129959413373173790">▶ Video</a></sub><br>
 <sub>16 Kapitel von Rotationsmatrizen bis zu Humanoiden, jedes mit einer 3D-Simulation zum Ausprobieren: Pick and Place, Reflow, Löten, Einstecken. Fable 5.2 hat jedes 3D-Modell per Code erzeugt. Kostenlos, ohne Anmeldung.</sub>
 </td>
 <td width="33%" valign="top">
@@ -382,23 +382,23 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub>Eine Fläche aus Punkten, die sich zum Klang bewegt. Gebaut mit Fable 5.2 und Opus 5.5, geprüft von GPT-6.2 Astra.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://noclipepe.com/potato"><img src="../assets/gifs/484.gif" width="100%" alt="Potato. Finally. — eine Launch-Seite für eine Kartoffel"></a><br>
+<b><a href="https://noclipepe.com/potato">Potato. Finally. — eine Launch-Seite für eine Kartoffel</a></b><br>
+<sub>🆕 · <a href="https://x.com/noclipepe">@noclipepe</a> · ♥ 27 · <a href="https://x.com/noclipepe/status/2129995094740906477">▶ Video</a></sub><br>
+<sub>20 Claude-Agenten haben eine Launch-Seite für eine Kartoffel für $999 gebaut: Liquid Glass, 3 Oberflächen, sogar eine Pro-Version. Fable 5.2, $46.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://shiraeisenberg.com/composed-of-nows"><img src="../assets/gifs/365.gif" width="100%" alt="Composed of Nows"></a><br>
 <b><a href="https://shiraeisenberg.com/composed-of-nows">Composed of Nows</a></b><br>
 <sub><a href="https://x.com/shiraeis">@shiraeis</a> · ♥ 25 · <a href="https://x.com/shiraeis/status/2123562764203589648">▶ Video</a></sub><br>
 <sub>Neun interaktive Arbeiten darüber, wie es sich „anfühlt“, ein Sprachmodell zu sein, entstanden, nachdem es Gedichte lesen sollte. Im ersten Anlauf.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://noclipepe.com/potato"><img src="../assets/gifs/484.gif" width="100%" alt="Potato. Finally. — eine Launch-Seite für eine Kartoffel"></a><br>
-<b><a href="https://noclipepe.com/potato">Potato. Finally. — eine Launch-Seite für eine Kartoffel</a></b><br>
-<sub>🆕 · <a href="https://x.com/noclipepe">@noclipepe</a> · ♥ 24 · <a href="https://x.com/noclipepe/status/2129995094740906477">▶ Video</a></sub><br>
-<sub>20 Claude-Agenten haben eine Launch-Seite für eine Kartoffel für $999 gebaut: Liquid Glass, 3 Oberflächen, sogar eine Pro-Version. Fable 5.2, $46.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <a href="http://tinynorthpole.com"><img src="../assets/gifs/472.gif" width="100%" alt="Tiny North Pole — eine winzige Weihnachtsmann-Werkstatt"></a><br>
 <b><a href="http://tinynorthpole.com">Tiny North Pole — eine winzige Weihnachtsmann-Werkstatt</a></b><br>
-<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 22 · <a href="https://x.com/anmoltukrel/status/2128972522066481247">▶ Video</a></sub><br>
+<sub><a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 22 · <a href="https://x.com/anmoltukrel/status/2128972522066481247">▶ Video</a></sub><br>
 <sub>Ein Team aus 21 Fable-5.2-Agents hat eine winzige, funktionierende Weihnachtsmann-Werkstatt gebaut, mit über 1.600 Elfen, 48 Easter Eggs und 68 Schlitten zum Finden.</sub>
 </td>
 <td width="33%" valign="top">
@@ -419,7 +419,7 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://noclipepe.com/matrix"><img src="../assets/gifs/473.gif" width="100%" alt="Enter the Matrix — deine Webcam als grüner Code-Regen"></a><br>
 <b><a href="https://noclipepe.com/matrix">Enter the Matrix — deine Webcam als grüner Code-Regen</a></b><br>
-<sub>🆕 · <a href="https://x.com/noclipepe">@noclipepe</a> · ♥ 19 · <a href="https://x.com/noclipepe/status/2129191471504834626">▶ Video</a></sub><br>
+<sub><a href="https://x.com/noclipepe">@noclipepe</a> · ♥ 19 · <a href="https://x.com/noclipepe/status/2129191471504834626">▶ Video</a></sub><br>
 <sub>Verwandelt deine Webcam oder jedes Video in 3D-Matrix-Code-Regen, wobei Gesichter, Jacken und Hände erkennbar bleiben. Fable 5.2 hat es in 25 Minuten gebaut; alles läuft im Browser.</sub><br>
 <sub><a href="https://github.com/noclipepe/enter-the-matrix">Quellcode</a></sub>
 </td>

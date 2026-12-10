@@ -102,7 +102,7 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="https://hexagonal.earth"><img src="../assets/gifs/349.gif" width="100%" alt="Hexagonal Earth"></a><br>
 <b><a href="https://hexagonal.earth">Hexagonal Earth</a></b><br>
-<sub><a href="https://x.com/avsa">@avsa</a> · ♥ 757 · <a href="https://x.com/avsa/status/2123123638551392755">Post</a></sub><br>
+<sub><a href="https://x.com/avsa">@avsa</a> · ♥ 756 · <a href="https://x.com/avsa/status/2123123638551392755">Post</a></sub><br>
 <sub>Um diorama do mundo inteiro feito de hexágonos, construído com dados reais de elevação, profundidade do oceano, umidade, vento e rios. O Fable 5.2 gerou centenas de pequenos objetos 3D de splats de pixels e os posicionou na cena por conta própria.</sub>
 </td>
 <td width="33%" valign="top">
@@ -179,7 +179,7 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="https://guizang.ai"><img src="../assets/gifs/469.gif" width="100%" alt="Guizang — um site pessoal"></a><br>
 <b><a href="https://guizang.ai">Guizang — um site pessoal</a></b><br>
-<sub>🆕 · <a href="https://x.com/op7418">@op7418</a> · ♥ 402 · <a href="https://x.com/op7418/status/2129473465493471252">Post</a></sub><br>
+<sub><a href="https://x.com/op7418">@op7418</a> · ♥ 403 · <a href="https://x.com/op7418/status/2129473465493471252">Post</a></sub><br>
 <sub>Um designer e criador refez seu site pessoal principalmente com Fable 5.2, Google Neon e Opus 5.5, com assets do Jimeng CLI e do Tripo CLI e dados do seu projeto pessoal de memória para Agent.</sub>
 </td>
 </tr>
@@ -215,7 +215,7 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="https://assetora.vercel.app"><img src="../assets/gifs/423.gif" width="100%" alt="Assetora — um painel de ativos feito em dois dias"></a><br>
 <b><a href="https://assetora.vercel.app">Assetora — um painel de ativos feito em dois dias</a></b><br>
-<sub><a href="https://x.com/marcelkargul">@marcelkargul</a> · ♥ 228 · <a href="https://x.com/marcelkargul/status/2126119817849815490">Post</a></sub><br>
+<sub><a href="https://x.com/marcelkargul">@marcelkargul</a> · ♥ 229 · <a href="https://x.com/marcelkargul/status/2126119817849815490">Post</a></sub><br>
 <sub>Um painel completo de gestão de ativos criado em Next.js em cerca de dois dias com o Claude Fable 5.2 e duas skills voltadas ao design. Ao abrir no navegador, mostra direto um painel funcional.</sub>
 </td>
 <td width="33%" valign="top">
@@ -343,7 +343,7 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="http://promptronic3000.com"><img src="../assets/gifs/358.gif" width="100%" alt="Promptronic 3000"></a><br>
 <b><a href="http://promptronic3000.com">Promptronic 3000</a></b><br>
-<sub><a href="https://x.com/fabianstelzer">@fabianstelzer</a> · ♥ 54 · <a href="https://x.com/fabianstelzer/status/2123121678670520627">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/fabianstelzer">@fabianstelzer</a> · ♥ 55 · <a href="https://x.com/fabianstelzer/status/2123121678670520627">▶ Vídeo</a></sub><br>
 <sub>Um sintetizador modular com agentes na web: conecte o Claude ou outro agente via MCP para criar patches ou até módulos novos com texto, e compartilhe por URL.</sub>
 </td>
 <td width="33%" valign="top">
@@ -364,7 +364,7 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="https://openvibes.si/robotics"><img src="../assets/gifs/483.gif" width="100%" alt="Robotics Engineering — um curso interativo e gratuito de robótica"></a><br>
 <b><a href="https://openvibes.si/robotics">Robotics Engineering — um curso interativo e gratuito de robótica</a></b><br>
-<sub>🆕 · <a href="https://x.com/eng_khairallah1">@eng_khairallah1</a> · ♥ 41 · <a href="https://x.com/eng_khairallah1/status/2129959413373173790">▶ Vídeo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/eng_khairallah1">@eng_khairallah1</a> · ♥ 42 · <a href="https://x.com/eng_khairallah1/status/2129959413373173790">▶ Vídeo</a></sub><br>
 <sub>16 capítulos, das matrizes de rotação aos humanoides, cada um com uma simulação 3D prática: pick and place, reflow, soldagem, conexão. O Fable 5.2 gerou todos os modelos 3D em código. Grátis, sem cadastro.</sub>
 </td>
 <td width="33%" valign="top">
@@ -382,23 +382,23 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Uma superfície feita de pontos que se move com o som. Feita com Fable 5.2 e Opus 5.5, revisada pelo GPT-6.2 Astra.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://noclipepe.com/potato"><img src="../assets/gifs/484.gif" width="100%" alt="Potato. Finally. — um site de lançamento para uma batata"></a><br>
+<b><a href="https://noclipepe.com/potato">Potato. Finally. — um site de lançamento para uma batata</a></b><br>
+<sub>🆕 · <a href="https://x.com/noclipepe">@noclipepe</a> · ♥ 27 · <a href="https://x.com/noclipepe/status/2129995094740906477">▶ Vídeo</a></sub><br>
+<sub>20 agentes do Claude criaram o site de lançamento de uma batata de $999: liquid glass, 3 acabamentos e até uma versão Pro. Fable 5.2, $46.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://shiraeisenberg.com/composed-of-nows"><img src="../assets/gifs/365.gif" width="100%" alt="Composed of Nows"></a><br>
 <b><a href="https://shiraeisenberg.com/composed-of-nows">Composed of Nows</a></b><br>
 <sub><a href="https://x.com/shiraeis">@shiraeis</a> · ♥ 25 · <a href="https://x.com/shiraeis/status/2123562764203589648">▶ Vídeo</a></sub><br>
 <sub>Nove peças interativas sobre como é a "sensação" de ser um modelo de linguagem, feitas depois de pedir que ele lesse poesia. De primeira.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://noclipepe.com/potato"><img src="../assets/gifs/484.gif" width="100%" alt="Potato. Finally. — um site de lançamento para uma batata"></a><br>
-<b><a href="https://noclipepe.com/potato">Potato. Finally. — um site de lançamento para uma batata</a></b><br>
-<sub>🆕 · <a href="https://x.com/noclipepe">@noclipepe</a> · ♥ 24 · <a href="https://x.com/noclipepe/status/2129995094740906477">▶ Vídeo</a></sub><br>
-<sub>20 agentes do Claude criaram o site de lançamento de uma batata de $999: liquid glass, 3 acabamentos e até uma versão Pro. Fable 5.2, $46.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <a href="http://tinynorthpole.com"><img src="../assets/gifs/472.gif" width="100%" alt="Tiny North Pole — uma minúscula oficina do Papai Noel"></a><br>
 <b><a href="http://tinynorthpole.com">Tiny North Pole — uma minúscula oficina do Papai Noel</a></b><br>
-<sub>🆕 · <a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 22 · <a href="https://x.com/anmoltukrel/status/2128972522066481247">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/anmoltukrel">@anmoltukrel</a> · ♥ 22 · <a href="https://x.com/anmoltukrel/status/2128972522066481247">▶ Vídeo</a></sub><br>
 <sub>Uma equipe de 21 agentes do Fable 5.2 construiu uma minúscula oficina do Papai Noel funcionando, com mais de 1.600 elfos, 48 easter eggs e 68 trenós para encontrar.</sub>
 </td>
 <td width="33%" valign="top">
@@ -419,7 +419,7 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="https://noclipepe.com/matrix"><img src="../assets/gifs/473.gif" width="100%" alt="Enter the Matrix — sua webcam como chuva de código verde"></a><br>
 <b><a href="https://noclipepe.com/matrix">Enter the Matrix — sua webcam como chuva de código verde</a></b><br>
-<sub>🆕 · <a href="https://x.com/noclipepe">@noclipepe</a> · ♥ 19 · <a href="https://x.com/noclipepe/status/2129191471504834626">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/noclipepe">@noclipepe</a> · ♥ 19 · <a href="https://x.com/noclipepe/status/2129191471504834626">▶ Vídeo</a></sub><br>
 <sub>Transforma sua webcam ou qualquer vídeo em chuva de código do Matrix em 3D, mantendo rostos, jaquetas e mãos reconhecíveis. O Fable 5.2 fez em 25 minutos; tudo roda no navegador.</sub><br>
 <sub><a href="https://github.com/noclipepe/enter-the-matrix">Código-fonte</a></sub>
 </td>

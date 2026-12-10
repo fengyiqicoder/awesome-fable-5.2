@@ -9,7 +9,7 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://www.spawn.co/@j/orrow"><img src="../assets/gifs/466.gif" width="100%" alt="Orrow — un monde ouvert bâti par 1 600 agents en une semaine"></a><br>
 <b><a href="https://www.spawn.co/@j/orrow">Orrow — un monde ouvert bâti par 1 600 agents en une semaine</a></b><br>
-<sub>🆕 · <a href="https://x.com/jsnnsa">@jsnnsa</a> · ♥ 7.1k · <a href="https://x.com/jsnnsa/status/2128957518655180985">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/jsnnsa">@jsnnsa</a> · ♥ 7.1k · <a href="https://x.com/jsnnsa/status/2128957518655180985">▶ Vidéo</a></sub><br>
 <sub>Un immense monde dans le navigateur construit en une semaine par plus de 1 600 agents Fable 5.2. Tous les assets sont faits en code, il y a des centaines de lieux avec leur propre histoire, il faut des dizaines d'heures pour tout voir, et pourtant ça se charge en quelques secondes.</sub>
 </td>
 <td width="33%" valign="top">
@@ -42,20 +42,20 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub>Transforme n'importe quel coin de rue en petite ville dessinée à la main qu'on peut faire tourner et explorer, mesurée d'après OpenStreetMap, avec la météo et les saisons du lieu. Réalisé avec Fable 5.2 et GPT-6.2 Astra.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://claude.ai/artifact/CTjrZXVdUgKJ6qJXrvvr28"><img src="../assets/gifs/218.gif" width="100%" alt="Ancient Babylon, 600 BC"></a><br>
-<b><a href="https://claude.ai/artifact/CTjrZXVdUgKJ6qJXrvvr28">Ancient Babylon, 600 BC</a></b><br>
-<sub><a href="https://x.com/literallydenis">@literallydenis</a> · ♥ 1.2k · <a href="https://x.com/literallydenis/status/2120866958790848953">▶ Vidéo</a></sub><br>
-<sub>Babylone reconstruite à partir de documents historiques et de plans qu'il a trouvés lui-même, en 8 heures d'exécution. Promenez-vous librement.</sub><br>
-<sub><a href="https://fablelist.000ooo.ooo/fr/prompts/?w=ancient-babylon-600-bc&ref=gh"><b>✨ Obtenir le prompt</b></a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
 <a href="https://indiranagar-live.vercel.app"><img src="../assets/gifs/024.gif" width="100%" alt="1 km² d'Indiranagar"></a><br>
 <b><a href="https://indiranagar-live.vercel.app">1 km² d'Indiranagar</a></b><br>
 <sub><a href="https://x.com/anshu4321">@anshu4321</a> · ♥ 1.2k · <a href="https://x.com/anshu4321/status/2119938067758772403">▶ Vidéo</a></sub><br>
 <sub>Une tranche 3D vivante de Bangalore à partir de données cartographiques et d'un prompt.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/fr/prompts/?w=1-km2-of-indiranagar&ref=gh"><b>✨ Obtenir le prompt</b></a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://claude.ai/artifact/CTjrZXVdUgKJ6qJXrvvr28"><img src="../assets/gifs/218.gif" width="100%" alt="Ancient Babylon, 600 BC"></a><br>
+<b><a href="https://claude.ai/artifact/CTjrZXVdUgKJ6qJXrvvr28">Ancient Babylon, 600 BC</a></b><br>
+<sub><a href="https://x.com/literallydenis">@literallydenis</a> · ♥ 1.2k · <a href="https://x.com/literallydenis/status/2120866958790848953">▶ Vidéo</a></sub><br>
+<sub>Babylone reconstruite à partir de documents historiques et de plans qu'il a trouvés lui-même, en 8 heures d'exécution. Promenez-vous librement.</sub><br>
+<sub><a href="https://fablelist.000ooo.ooo/fr/prompts/?w=ancient-babylon-600-bc&ref=gh"><b>✨ Obtenir le prompt</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://fable-rome.surge.sh/"><img src="../assets/gifs/136.gif" width="100%" alt="Rome, AD 320"></a><br>
@@ -96,13 +96,13 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://patch.gg/play/blendi/the-blue-hour"><img src="../assets/gifs/387.gif" width="100%" alt="The Blue Hour — une ville Art déco la nuit"></a><br>
 <b><a href="https://patch.gg/play/blendi/the-blue-hour">The Blue Hour — une ville Art déco la nuit</a></b><br>
-<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 664 · <a href="https://x.com/BlendiByl/status/2124439671006748853">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 665 · <a href="https://x.com/BlendiByl/status/2124439671006748853">▶ Vidéo</a></sub><br>
 <sub>Une scène 3D dans le style Art déco de la série animée Batman, entièrement dessinée en code. Open source.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://aureliengmz.github.io/cloud-surfing/"><img src="../assets/gifs/468.gif" width="100%" alt="Cloud Surfing"></a><br>
 <b><a href="https://aureliengmz.github.io/cloud-surfing/">Cloud Surfing</a></b><br>
-<sub>🆕 · <a href="https://x.com/Aurelien_Gz">@Aurelien_Gz</a> · ♥ 557 · <a href="https://x.com/Aurelien_Gz/status/2128890930107208027">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/Aurelien_Gz">@Aurelien_Gz</a> · ♥ 558 · <a href="https://x.com/Aurelien_Gz/status/2128890930107208027">▶ Vidéo</a></sub><br>
 <sub>Une expérience open source où l'on surfe sur une mer de nuages, faite avec Fable 5.2. Tourne dans le navigateur.</sub><br>
 <sub><a href="https://github.com/Aureliengmz/cloud-surfing">Code source</a></sub>
 </td>
@@ -154,7 +154,7 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://opengame.io/@ball-zee/a-journey"><img src="../assets/gifs/441.gif" width="100%" alt="A Journey — un monde à surfer à l'intérieur d'un cylindre d'O'Neill"></a><br>
 <b><a href="https://opengame.io/@ball-zee/a-journey">A Journey — un monde à surfer à l'intérieur d'un cylindre d'O'Neill</a></b><br>
-<sub><a href="https://x.com/KaladinOG">@KaladinOG</a> · ♥ 249 · <a href="https://x.com/KaladinOG/status/2127480224874889592">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/KaladinOG">@KaladinOG</a> · ♥ 252 · <a href="https://x.com/KaladinOG/status/2127480224874889592">▶ Vidéo</a></sub><br>
 <sub>Explorez désert, neige et prairies sur la paroi intérieure d'un cylindre d'O'Neill, en planche ou en jetpack. three.js + WebGPU, réalisé avec Claude Fable 5.2 en quelques jours.</sub>
 </td>
 </tr>
@@ -162,7 +162,7 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://nkondo-ft.github.io/light-and-debris/"><img src="../assets/gifs/412.gif" width="100%" alt="Light & Debris — écartez plus de 100 000 éclats avec la lumière"></a><br>
 <b><a href="https://nkondo-ft.github.io/light-and-debris/">Light & Debris — écartez plus de 100 000 éclats avec la lumière</a></b><br>
-<sub><a href="https://x.com/Nkondo_funtech">@Nkondo_funtech</a> · ♥ 237 · <a href="https://x.com/Nkondo_funtech/status/2125811742001541535">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/Nkondo_funtech">@Nkondo_funtech</a> · ♥ 236 · <a href="https://x.com/Nkondo_funtech/status/2125811742001541535">▶ Vidéo</a></sub><br>
 <sub>Déplacez une lumière parmi plus de 100 000 éclats et regardez-les se disperser. La position, la vitesse et la rotation de chaque éclat sont calculées sur le GPU par des compute shaders WebGPU, ce qui rend la physique assez légère pour une page web.</sub><br>
 <sub><a href="https://github.com/nkondo-ft/light-and-debris">Code source</a></sub>
 </td>
@@ -207,14 +207,14 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://starknightt.github.io/sky-islands"><img src="../assets/gifs/411.gif" width="100%" alt="Sky Islands — volez entre des îles flottantes au-dessus d'une mer de nuages"></a><br>
 <b><a href="https://starknightt.github.io/sky-islands">Sky Islands — volez entre des îles flottantes au-dessus d'une mer de nuages</a></b><br>
-<sub><a href="https://x.com/prasenx">@prasenx</a> · ♥ 172 · <a href="https://x.com/prasenx/status/2125637810011201981">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/prasenx">@prasenx</a> · ♥ 171 · <a href="https://x.com/prasenx/status/2125637810011201981">▶ Vidéo</a></sub><br>
 <sub>Des îles flottantes, des cascades et une mer de nuages à survoler librement. Le tout tient dans un seul fichier HTML de moins de 100 Ko.</sub><br>
 <sub><a href="https://github.com/StarKnightt/sky-islands">Code source</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/SamG-Coder/SmartCore"><img src="../assets/gifs/470.gif" width="100%" alt="SmartCore — une pelouse et des nuages volumétriques à partir de photos"></a><br>
 <b><a href="https://github.com/SamG-Coder/SmartCore">SmartCore — une pelouse et des nuages volumétriques à partir de photos</a></b><br>
-<sub>🆕 · <a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 171 · <a href="https://x.com/SamGCoder/status/2129507103144652938">Publication</a></sub><br>
+<sub><a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 171 · <a href="https://x.com/SamGCoder/status/2129507103144652938">Publication</a></sub><br>
 <sub>L'auteur a photographié le ciel et l'herbe, puis a demandé à Fable 5.2 de les rendre de façon procédurale en C# et Vulkan : une pelouse qui pousse brin par brin sous des nuages volumétriques. Code source complet inclus.</sub>
 </td>
 <td width="33%" valign="top">
@@ -229,7 +229,7 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://nkondo-ft.github.io/photoreal-room-web/"><img src="../assets/gifs/480.gif" width="100%" alt="Photoreal Room — une pièce photoréaliste à parcourir dans le navigateur"></a><br>
 <b><a href="https://nkondo-ft.github.io/photoreal-room-web/">Photoreal Room — une pièce photoréaliste à parcourir dans le navigateur</a></b><br>
-<sub>🆕 · <a href="https://x.com/Nkondo_funtech">@Nkondo_funtech</a> · ♥ 151 · <a href="https://x.com/Nkondo_funtech/status/2128708118771286180">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/Nkondo_funtech">@Nkondo_funtech</a> · ♥ 151 · <a href="https://x.com/Nkondo_funtech/status/2128708118771286180">▶ Vidéo</a></sub><br>
 <sub>Une pièce photoréaliste créée dans Blender et portée dans le navigateur, où l'on peut s'y promener. Fable 5.2 a été utilisé pour le travail.</sub>
 </td>
 <td width="33%" valign="top">
@@ -442,7 +442,7 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://thunder.3ditions.com"><img src="../assets/gifs/475.gif" width="100%" alt="Thunder Passage — un bateau sur un océan déchaîné"></a><br>
 <b><a href="https://thunder.3ditions.com">Thunder Passage — un bateau sur un océan déchaîné</a></b><br>
-<sub>🆕 · <a href="https://x.com/chetanankola">@chetanankola</a> · ♥ 7 · <a href="https://x.com/chetanankola/status/2129381175655530823">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/chetanankola">@chetanankola</a> · ♥ 7 · <a href="https://x.com/chetanankola/status/2129381175655530823">▶ Vidéo</a></sub><br>
 <sub>Un bateau qui traverse un océan sous l'orage, rendu en temps réel avec three.js WebGPU (il existe aussi une version Unreal WASM). Fait avec Fable 5.2 et GPT 6.2 Astra.</sub>
 </td>
 </tr>

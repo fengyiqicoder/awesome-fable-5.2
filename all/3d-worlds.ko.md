@@ -9,7 +9,7 @@
 <td width="33%" valign="top">
 <a href="https://www.spawn.co/@j/orrow"><img src="../assets/gifs/466.gif" width="100%" alt="Orrow — Agent 1,600개가 일주일 만에 만든 오픈 월드"></a><br>
 <b><a href="https://www.spawn.co/@j/orrow">Orrow — Agent 1,600개가 일주일 만에 만든 오픈 월드</a></b><br>
-<sub>🆕 · <a href="https://x.com/jsnnsa">@jsnnsa</a> · ♥ 7.1k · <a href="https://x.com/jsnnsa/status/2128957518655180985">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/jsnnsa">@jsnnsa</a> · ♥ 7.1k · <a href="https://x.com/jsnnsa/status/2128957518655180985">▶ 영상</a></sub><br>
 <sub>1,600개가 넘는 Fable 5.2 Agent가 일주일 만에 만든 거대한 브라우저 세계. 모든 에셋이 코드로 만들어졌고, 저마다 이야기가 있는 장소가 수백 곳이라 다 보려면 수십 시간이 걸리지만 몇 초 만에 로딩됩니다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -42,20 +42,20 @@
 <sub>어떤 길모퉁이든 빙빙 돌려 보며 둘러볼 수 있는 손그림 미니 도시로 바꿔 준다. OpenStreetMap 실측 데이터에 그 지역의 날씨와 계절까지 담았다. Fable 5.2와 GPT-6.2 Astra로 제작.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://claude.ai/artifact/CTjrZXVdUgKJ6qJXrvvr28"><img src="../assets/gifs/218.gif" width="100%" alt="Ancient Babylon, 600 BC"></a><br>
-<b><a href="https://claude.ai/artifact/CTjrZXVdUgKJ6qJXrvvr28">Ancient Babylon, 600 BC</a></b><br>
-<sub><a href="https://x.com/literallydenis">@literallydenis</a> · ♥ 1.2k · <a href="https://x.com/literallydenis/status/2120866958790848953">▶ 영상</a></sub><br>
-<sub>8시간 실행 동안 직접 찾은 역사 문서와 설계도로 복원한 바빌론. 자유롭게 돌아다녀 보세요.</sub><br>
-<sub><a href="https://fablelist.000ooo.ooo/ko/prompts/?w=ancient-babylon-600-bc&ref=gh"><b>✨ 프롬프트 받기</b></a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
 <a href="https://indiranagar-live.vercel.app"><img src="../assets/gifs/024.gif" width="100%" alt="인디라나가르 1 km²"></a><br>
 <b><a href="https://indiranagar-live.vercel.app">인디라나가르 1 km²</a></b><br>
 <sub><a href="https://x.com/anshu4321">@anshu4321</a> · ♥ 1.2k · <a href="https://x.com/anshu4321/status/2119938067758772403">▶ 영상</a></sub><br>
 <sub>지도 데이터와 프롬프트 하나로 만든 벵갈루루의 실시간 3D 한 조각.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ko/prompts/?w=1-km2-of-indiranagar&ref=gh"><b>✨ 프롬프트 받기</b></a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://claude.ai/artifact/CTjrZXVdUgKJ6qJXrvvr28"><img src="../assets/gifs/218.gif" width="100%" alt="Ancient Babylon, 600 BC"></a><br>
+<b><a href="https://claude.ai/artifact/CTjrZXVdUgKJ6qJXrvvr28">Ancient Babylon, 600 BC</a></b><br>
+<sub><a href="https://x.com/literallydenis">@literallydenis</a> · ♥ 1.2k · <a href="https://x.com/literallydenis/status/2120866958790848953">▶ 영상</a></sub><br>
+<sub>8시간 실행 동안 직접 찾은 역사 문서와 설계도로 복원한 바빌론. 자유롭게 돌아다녀 보세요.</sub><br>
+<sub><a href="https://fablelist.000ooo.ooo/ko/prompts/?w=ancient-babylon-600-bc&ref=gh"><b>✨ 프롬프트 받기</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://fable-rome.surge.sh/"><img src="../assets/gifs/136.gif" width="100%" alt="Rome, AD 320"></a><br>
@@ -96,13 +96,13 @@
 <td width="33%" valign="top">
 <a href="https://patch.gg/play/blendi/the-blue-hour"><img src="../assets/gifs/387.gif" width="100%" alt="The Blue Hour — 아르데코풍 밤의 도시"></a><br>
 <b><a href="https://patch.gg/play/blendi/the-blue-hour">The Blue Hour — 아르데코풍 밤의 도시</a></b><br>
-<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 664 · <a href="https://x.com/BlendiByl/status/2124439671006748853">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 665 · <a href="https://x.com/BlendiByl/status/2124439671006748853">▶ 영상</a></sub><br>
 <sub>애니메이션 '배트맨' 시리즈의 아르데코 스타일을 살린 3D 장면으로, 전부 코드로 그렸습니다. 오픈 소스.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://aureliengmz.github.io/cloud-surfing/"><img src="../assets/gifs/468.gif" width="100%" alt="Cloud Surfing"></a><br>
 <b><a href="https://aureliengmz.github.io/cloud-surfing/">Cloud Surfing</a></b><br>
-<sub>🆕 · <a href="https://x.com/Aurelien_Gz">@Aurelien_Gz</a> · ♥ 557 · <a href="https://x.com/Aurelien_Gz/status/2128890930107208027">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/Aurelien_Gz">@Aurelien_Gz</a> · ♥ 558 · <a href="https://x.com/Aurelien_Gz/status/2128890930107208027">▶ 영상</a></sub><br>
 <sub>구름바다 위를 서핑하는 오픈소스 실험작. Fable 5.2로 만들었고 브라우저에서 실행됩니다.</sub><br>
 <sub><a href="https://github.com/Aureliengmz/cloud-surfing">소스 코드</a></sub>
 </td>
@@ -154,7 +154,7 @@
 <td width="33%" valign="top">
 <a href="https://opengame.io/@ball-zee/a-journey"><img src="../assets/gifs/441.gif" width="100%" alt="A Journey — 오닐 실린더 안에서 서핑하는 세계"></a><br>
 <b><a href="https://opengame.io/@ball-zee/a-journey">A Journey — 오닐 실린더 안에서 서핑하는 세계</a></b><br>
-<sub><a href="https://x.com/KaladinOG">@KaladinOG</a> · ♥ 249 · <a href="https://x.com/KaladinOG/status/2127480224874889592">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/KaladinOG">@KaladinOG</a> · ♥ 252 · <a href="https://x.com/KaladinOG/status/2127480224874889592">▶ 영상</a></sub><br>
 <sub>오닐 실린더 안쪽의 사막, 설원, 초원을 보드나 제트팩으로 탐험한다. three.js + WebGPU, Claude Fable 5.2로 며칠에 걸쳐 제작.</sub>
 </td>
 </tr>
@@ -162,7 +162,7 @@
 <td width="33%" valign="top">
 <a href="https://nkondo-ft.github.io/light-and-debris/"><img src="../assets/gifs/412.gif" width="100%" alt="Light & Debris — 빛으로 10만 개가 넘는 파편 밀어내기"></a><br>
 <b><a href="https://nkondo-ft.github.io/light-and-debris/">Light & Debris — 빛으로 10만 개가 넘는 파편 밀어내기</a></b><br>
-<sub><a href="https://x.com/Nkondo_funtech">@Nkondo_funtech</a> · ♥ 237 · <a href="https://x.com/Nkondo_funtech/status/2125811742001541535">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/Nkondo_funtech">@Nkondo_funtech</a> · ♥ 236 · <a href="https://x.com/Nkondo_funtech/status/2125811742001541535">▶ 영상</a></sub><br>
 <sub>10만 개가 넘는 파편 사이로 빛을 움직이면 파편이 흩어진다. 모든 파편의 위치, 속도, 회전을 WebGPU 컴퓨트 셰이더로 GPU에서 계산해서, 물리 연산이 웹 페이지에서도 돌아갈 만큼 가볍다.</sub><br>
 <sub><a href="https://github.com/nkondo-ft/light-and-debris">소스 코드</a></sub>
 </td>
@@ -207,14 +207,14 @@
 <td width="33%" valign="top">
 <a href="https://starknightt.github.io/sky-islands"><img src="../assets/gifs/411.gif" width="100%" alt="Sky Islands — 구름바다 위 떠 있는 섬들을 날아다니기"></a><br>
 <b><a href="https://starknightt.github.io/sky-islands">Sky Islands — 구름바다 위 떠 있는 섬들을 날아다니기</a></b><br>
-<sub><a href="https://x.com/prasenx">@prasenx</a> · ♥ 172 · <a href="https://x.com/prasenx/status/2125637810011201981">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/prasenx">@prasenx</a> · ♥ 171 · <a href="https://x.com/prasenx/status/2125637810011201981">▶ 영상</a></sub><br>
 <sub>떠 있는 섬과 폭포, 구름바다 사이를 직접 날아다닐 수 있다. 전체가 100 KB도 안 되는 HTML 파일 하나다.</sub><br>
 <sub><a href="https://github.com/StarKnightt/sky-islands">소스 코드</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/SamG-Coder/SmartCore"><img src="../assets/gifs/470.gif" width="100%" alt="SmartCore — 사진으로 만든 잔디밭과 볼류메트릭 구름"></a><br>
 <b><a href="https://github.com/SamG-Coder/SmartCore">SmartCore — 사진으로 만든 잔디밭과 볼류메트릭 구름</a></b><br>
-<sub>🆕 · <a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 171 · <a href="https://x.com/SamGCoder/status/2129507103144652938">게시물</a></sub><br>
+<sub><a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 171 · <a href="https://x.com/SamGCoder/status/2129507103144652938">게시물</a></sub><br>
 <sub>작가가 찍은 하늘과 잔디 사진을 바탕으로 Fable 5.2가 C#과 Vulkan으로 절차적 렌더링을 했어요. 한 올씩 자라난 잔디 위로 볼류메트릭 구름이 떠 있습니다. 전체 소스 포함.</sub>
 </td>
 <td width="33%" valign="top">
@@ -229,7 +229,7 @@
 <td width="33%" valign="top">
 <a href="https://nkondo-ft.github.io/photoreal-room-web/"><img src="../assets/gifs/480.gif" width="100%" alt="Photoreal Room — 브라우저에서 걸어 다닐 수 있는 실사풍 방"></a><br>
 <b><a href="https://nkondo-ft.github.io/photoreal-room-web/">Photoreal Room — 브라우저에서 걸어 다닐 수 있는 실사풍 방</a></b><br>
-<sub>🆕 · <a href="https://x.com/Nkondo_funtech">@Nkondo_funtech</a> · ♥ 151 · <a href="https://x.com/Nkondo_funtech/status/2128708118771286180">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/Nkondo_funtech">@Nkondo_funtech</a> · ♥ 151 · <a href="https://x.com/Nkondo_funtech/status/2128708118771286180">▶ 영상</a></sub><br>
 <sub>Blender로 만든 실사풍 방을 브라우저로 옮겨 직접 걸어 다닐 수 있게 했다. 작업에 Fable 5.2를 사용했다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -442,7 +442,7 @@
 <td width="33%" valign="top">
 <a href="https://thunder.3ditions.com"><img src="../assets/gifs/475.gif" width="100%" alt="Thunder Passage — 폭풍우 바다 위의 작은 배"></a><br>
 <b><a href="https://thunder.3ditions.com">Thunder Passage — 폭풍우 바다 위의 작은 배</a></b><br>
-<sub>🆕 · <a href="https://x.com/chetanankola">@chetanankola</a> · ♥ 7 · <a href="https://x.com/chetanankola/status/2129381175655530823">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/chetanankola">@chetanankola</a> · ♥ 7 · <a href="https://x.com/chetanankola/status/2129381175655530823">▶ 영상</a></sub><br>
 <sub>뇌우 치는 바다를 건너는 배를 three.js WebGPU로 실시간 렌더링(Unreal WASM 버전도 있음). Fable 5.2와 GPT 6.2 Astra로 제작.</sub>
 </td>
 </tr>

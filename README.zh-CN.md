@@ -5,9 +5,9 @@
 <h3>用 Claude Fable 5.2 做出来、能直接打开玩的东西</h3>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Works](https://img.shields.io/badge/可打开作品-304-6b4eff)](#-游戏)
+[![Works](https://img.shields.io/badge/可打开作品-306-6b4eff)](#-游戏)
 [![Demos](https://img.shields.io/badge/视频演示-175-ff7a59)](#-只有视频)
-[![Links checked](https://img.shields.io/badge/链接实测-2026--12--09-2ea44f)](#-投稿)
+[![Links checked](https://img.shields.io/badge/链接实测-2026--12--10-2ea44f)](#-投稿)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 
 [English](README.md) · **简体中文** · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Русский](README.ru.md)
@@ -18,11 +18,11 @@
 
 </div>
 
-Claude Fable 5.2 作品合集：304 个能直接打开的作品（网页游戏、3D 场景、网页工具、动画）+ 175 个视频演示，链接 2026-12-09 实测过。每天更新，觉得有用就点个 ⭐。
+Claude Fable 5.2 作品合集：306 个能直接打开的作品（网页游戏、3D 场景、网页工具、动画）+ 175 个视频演示，链接 2026-12-10 实测过。每天更新，觉得有用就点个 ⭐。
 
 ## 📑 目录
 
-[⭐ 最受欢迎](#-最受欢迎) · [🆕 最新](#-最新) · [🎮 游戏](#-游戏) 148 · [🌍 3D 世界与场景](#-3d-世界与场景) 65 · [🧰 网页与工具](#-网页与工具) 70 · [🎬 动画与短片（附源码）](#-动画与短片附源码) 21 · [📺 只有视频](#-只有视频) 175 · [🤝 投稿](#-投稿)
+[⭐ 最受欢迎](#-最受欢迎) · [🆕 最新](#-最新) · [🎮 游戏](#-游戏) 150 · [🌍 3D 世界与场景](#-3d-世界与场景) 65 · [🧰 网页与工具](#-网页与工具) 70 · [🎬 动画与短片（附源码）](#-动画与短片附源码) 21 · [📺 只有视频](#-只有视频) 175 · [🤝 投稿](#-投稿)
 
 ## ⭐ 最受欢迎
 
@@ -68,7 +68,7 @@ Claude Fable 5.2 作品合集：304 个能直接打开的作品（网页游戏�
 <td width="33%" valign="top">
 <a href="https://www.spawn.co/@j/orrow"><img src="assets/gifs/466.gif" width="100%" alt="Orrow 1600 个 Agent 一周建成的浏览器开放世界"></a><br>
 <b><a href="https://www.spawn.co/@j/orrow">Orrow 1600 个 Agent 一周建成的浏览器开放世界</a></b><br>
-<sub>🆕 · <a href="https://x.com/jsnnsa">@jsnnsa</a> · ♥ 7.1k · <a href="https://x.com/jsnnsa/status/2128957518655180985">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/jsnnsa">@jsnnsa</a> · ♥ 7.1k · <a href="https://x.com/jsnnsa/status/2128957518655180985">▶ 视频</a></sub><br>
 <sub>一周里 1600 多个 Fable 5.2 Agent 一起建的超大开放世界：所有素材都用代码生成，几百个各有故事的地点，全看完要几十个小时，浏览器里几秒就加载好；作者规划每个地点、亲自逛完再口述修改意见</sub>
 </td>
 </tr>
@@ -81,23 +81,24 @@ Claude Fable 5.2 作品合集：304 个能直接打开的作品（网页游戏�
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://kevintngo.github.io/hollowcore/"><img src="assets/gifs/467.gif" width="100%" alt="HOLLOWCORE 程序化关卡的动漫弹幕射击"></a><br>
-<b><a href="https://kevintngo.github.io/hollowcore/">HOLLOWCORE 程序化关卡的动漫弹幕射击</a></b><br>
-<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 1.1k · <a href="https://x.com/kevin_t_ngo/status/2129620714445844975">▶ 视频</a></sub><br>
-<sub>用 fal 和 Fable 5.2 做的动漫风弹幕射击，关卡程序化生成，每局都不一样，浏览器直接玩</sub><br>
-<sub><a href="https://github.com/kevintngo/hollowcore">源码</a></sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://xikhar.github.io/blight"><img src="assets/gifs/490.gif" width="100%" alt="BLIGHT 魂系 Boss 战试玩"></a><br>
 <b><a href="https://xikhar.github.io/blight">BLIGHT 魂系 Boss 战试玩</a></b><br>
-<sub>🆕 · <a href="https://x.com/xikhar">@xikhar</a> · ♥ 505 · <a href="https://x.com/xikhar/status/2130128573747036616">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/xikhar">@xikhar</a> · ♥ 517 · <a href="https://x.com/xikhar/status/2130128573747036616">▶ 视频</a></sub><br>
 <sub>浏览器里用 Three.js 跑的魂系动作游戏试玩：素材用 Tripo H3.5 等模型生成，角色的骨骼绑定和动画是 Fable 5.2 在 Blender 里做的</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://kevintngo.github.io/ashgate/"><img src="assets/gifs/493.gif" width="100%" alt="Ashgate 科幻回合制 RPG"></a><br>
-<b><a href="https://kevintngo.github.io/ashgate/">Ashgate 科幻回合制 RPG</a></b><br>
-<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 105 · <a href="https://x.com/kevin_t_ngo/status/2130441103069634673">▶ 视频</a></sub><br>
-<sub>浏览器里直接玩的科幻回合制 RPG，用 fal 和 Fable 5.2 做的</sub>
+<a href="https://kevintngo.github.io/pocketling2/"><img src="assets/gifs/497.gif" width="100%" alt="Pocketling 2 可定制口袋宠物机"></a><br>
+<b><a href="https://kevintngo.github.io/pocketling2/">Pocketling 2 可定制口袋宠物机</a></b><br>
+<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 242 · <a href="https://x.com/kevin_t_ngo/status/2130424840687636499">▶ 视频</a></sub><br>
+<sub>可以自己定制的口袋宠物机：宽幅像素屏、十二个动作按键，还挂着一串挂饰；用 fal、Fable 5.2 和 three.js 做的，已开源</sub><br>
+<sub><a href="https://github.com/kevintngo/pocketling2">源码</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://kevintngo.github.io/pocketling/"><img src="assets/gifs/496.gif" width="100%" alt="Pocketling 电子宠物"></a><br>
+<b><a href="https://kevintngo.github.io/pocketling/">Pocketling 电子宠物</a></b><br>
+<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 176 · <a href="https://x.com/kevin_t_ngo/status/2130233460816248933">▶ 视频</a></sub><br>
+<sub>致敬拓麻歌子的电子宠物，浏览器里直接养；用 Fable 5.2 和 three.js 做的，已开源</sub><br>
+<sub><a href="https://github.com/kevintngo/pocketling">源码</a></sub>
 </td>
 </tr>
 </table>
@@ -264,7 +265,7 @@ Claude Fable 5.2 作品合集：304 个能直接打开的作品（网页游戏�
 <td width="33%" valign="top">
 <a href="https://kevintngo.github.io/hollowcore/"><img src="assets/gifs/467.gif" width="100%" alt="HOLLOWCORE 程序化关卡的动漫弹幕射击"></a><br>
 <b><a href="https://kevintngo.github.io/hollowcore/">HOLLOWCORE 程序化关卡的动漫弹幕射击</a></b><br>
-<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 1.1k · <a href="https://x.com/kevin_t_ngo/status/2129620714445844975">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 1.1k · <a href="https://x.com/kevin_t_ngo/status/2129620714445844975">▶ 视频</a></sub><br>
 <sub>用 fal 和 Fable 5.2 做的动漫风弹幕射击，关卡程序化生成，每局都不一样，浏览器直接玩</sub><br>
 <sub><a href="https://github.com/kevintngo/hollowcore">源码</a></sub>
 </td>
@@ -286,7 +287,7 @@ Claude Fable 5.2 作品合集：304 个能直接打开的作品（网页游戏�
 </tr>
 </table>
 
-<p align="center"><b><a href="all/games.zh-CN.md">查看全部 148 个 →</a></b></p>
+<p align="center"><b><a href="all/games.zh-CN.md">查看全部 150 个 →</a></b></p>
 
 <div align="right"><a href="#-目录">↑ 回到目录</a></div>
 
@@ -297,7 +298,7 @@ Claude Fable 5.2 作品合集：304 个能直接打开的作品（网页游戏�
 <td width="33%" valign="top">
 <a href="https://www.spawn.co/@j/orrow"><img src="assets/gifs/466.gif" width="100%" alt="Orrow 1600 个 Agent 一周建成的浏览器开放世界"></a><br>
 <b><a href="https://www.spawn.co/@j/orrow">Orrow 1600 个 Agent 一周建成的浏览器开放世界</a></b><br>
-<sub>🆕 · <a href="https://x.com/jsnnsa">@jsnnsa</a> · ♥ 7.1k · <a href="https://x.com/jsnnsa/status/2128957518655180985">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/jsnnsa">@jsnnsa</a> · ♥ 7.1k · <a href="https://x.com/jsnnsa/status/2128957518655180985">▶ 视频</a></sub><br>
 <sub>一周里 1600 多个 Fable 5.2 Agent 一起建的超大开放世界：所有素材都用代码生成，几百个各有故事的地点，全看完要几十个小时，浏览器里几秒就加载好；作者规划每个地点、亲自逛完再口述修改意见</sub>
 </td>
 <td width="33%" valign="top">
@@ -330,20 +331,20 @@ Claude Fable 5.2 作品合集：304 个能直接打开的作品（网页游戏�
 <sub>把任意一个街角变成能转着看的手绘小城：按 OpenStreetMap 实测，带当地的天气和四季，有阿姆斯特丹、上海、京都、新加坡等；Fable 5.2 和 GPT-6.2 Astra 一起做</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://claude.ai/artifact/CTjrZXVdUgKJ6qJXrvvr28"><img src="assets/gifs/218.gif" width="100%" alt="Ancient Babylon 古巴比伦城"></a><br>
-<b><a href="https://claude.ai/artifact/CTjrZXVdUgKJ6qJXrvvr28">Ancient Babylon 古巴比伦城</a></b><br>
-<sub><a href="https://x.com/literallydenis">@literallydenis</a> · ♥ 1.2k · <a href="https://x.com/literallydenis/status/2120866958790848953">▶ 视频</a></sub><br>
-<sub>公元前 600 年的巴比伦，它自己查史料和建筑图纸，跑了 8 小时，能自由逛</sub><br>
-<sub><a href="https://fablelist.000ooo.ooo/zh/prompts/?w=ancient-babylon-600-bc&ref=gh"><b>✨ 获取提示词</b></a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
 <a href="https://indiranagar-live.vercel.app"><img src="assets/gifs/024.gif" width="100%" alt="印度班加罗尔 Indiranagar 1 平方公里"></a><br>
 <b><a href="https://indiranagar-live.vercel.app">印度班加罗尔 Indiranagar 1 平方公里</a></b><br>
 <sub><a href="https://x.com/anshu4321">@anshu4321</a> · ♥ 1.2k · <a href="https://x.com/anshu4321/status/2119938067758772403">▶ 视频</a></sub><br>
 <sub>用他们的地图数据 + 一条提示词</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/zh/prompts/?w=1-km2-of-indiranagar&ref=gh"><b>✨ 获取提示词</b></a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://claude.ai/artifact/CTjrZXVdUgKJ6qJXrvvr28"><img src="assets/gifs/218.gif" width="100%" alt="Ancient Babylon 古巴比伦城"></a><br>
+<b><a href="https://claude.ai/artifact/CTjrZXVdUgKJ6qJXrvvr28">Ancient Babylon 古巴比伦城</a></b><br>
+<sub><a href="https://x.com/literallydenis">@literallydenis</a> · ♥ 1.2k · <a href="https://x.com/literallydenis/status/2120866958790848953">▶ 视频</a></sub><br>
+<sub>公元前 600 年的巴比伦，它自己查史料和建筑图纸，跑了 8 小时，能自由逛</sub><br>
+<sub><a href="https://fablelist.000ooo.ooo/zh/prompts/?w=ancient-babylon-600-bc&ref=gh"><b>✨ 获取提示词</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://fable-rome.surge.sh/"><img src="assets/gifs/136.gif" width="100%" alt="Rome, AD 320 古罗马"></a><br>
@@ -384,13 +385,13 @@ Claude Fable 5.2 作品合集：304 个能直接打开的作品（网页游戏�
 <td width="33%" valign="top">
 <a href="https://patch.gg/play/blendi/the-blue-hour"><img src="assets/gifs/387.gif" width="100%" alt="The Blue Hour 装饰艺术风的夜色城市"></a><br>
 <b><a href="https://patch.gg/play/blendi/the-blue-hour">The Blue Hour 装饰艺术风的夜色城市</a></b><br>
-<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 664 · <a href="https://x.com/BlendiByl/status/2124439671006748853">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 665 · <a href="https://x.com/BlendiByl/status/2124439671006748853">▶ 视频</a></sub><br>
 <sub>照着《蝙蝠侠》动画版的装饰艺术风格做的 3D 场景，全部由代码画出；开源</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://aureliengmz.github.io/cloud-surfing/"><img src="assets/gifs/468.gif" width="100%" alt="Cloud Surfing 在云海上冲浪"></a><br>
 <b><a href="https://aureliengmz.github.io/cloud-surfing/">Cloud Surfing 在云海上冲浪</a></b><br>
-<sub>🆕 · <a href="https://x.com/Aurelien_Gz">@Aurelien_Gz</a> · ♥ 557 · <a href="https://x.com/Aurelien_Gz/status/2128890930107208027">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/Aurelien_Gz">@Aurelien_Gz</a> · ♥ 558 · <a href="https://x.com/Aurelien_Gz/status/2128890930107208027">▶ 视频</a></sub><br>
 <sub>用 Fable 5.2 做的云上冲浪实验，浏览器里能玩，已开源</sub><br>
 <sub><a href="https://github.com/Aureliengmz/cloud-surfing">源码</a></sub>
 </td>
@@ -442,7 +443,7 @@ Claude Fable 5.2 作品合集：304 个能直接打开的作品（网页游戏�
 <td width="33%" valign="top">
 <a href="https://opengame.io/@ball-zee/a-journey"><img src="assets/gifs/441.gif" width="100%" alt="A Journey 奥尼尔圆筒里的冲浪世界"></a><br>
 <b><a href="https://opengame.io/@ball-zee/a-journey">A Journey 奥尼尔圆筒里的冲浪世界</a></b><br>
-<sub><a href="https://x.com/KaladinOG">@KaladinOG</a> · ♥ 249 · <a href="https://x.com/KaladinOG/status/2127480224874889592">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/KaladinOG">@KaladinOG</a> · ♥ 252 · <a href="https://x.com/KaladinOG/status/2127480224874889592">▶ 视频</a></sub><br>
 <sub>在奥尼尔圆筒太空殖民地内壁上滑行探索：沙漠、雪地和草甸，可以踩滑板也可以背喷气背包；three.js + WebGPU，几天里用 Fable 5.2 做的</sub>
 </td>
 </tr>
@@ -450,7 +451,7 @@ Claude Fable 5.2 作品合集：304 个能直接打开的作品（网页游戏�
 <td width="33%" valign="top">
 <a href="https://nkondo-ft.github.io/light-and-debris/"><img src="assets/gifs/412.gif" width="100%" alt="Light & Debris 光与碎片"></a><br>
 <b><a href="https://nkondo-ft.github.io/light-and-debris/">Light & Debris 光与碎片</a></b><br>
-<sub><a href="https://x.com/Nkondo_funtech">@Nkondo_funtech</a> · ♥ 237 · <a href="https://x.com/Nkondo_funtech/status/2125811742001541535">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/Nkondo_funtech">@Nkondo_funtech</a> · ♥ 236 · <a href="https://x.com/Nkondo_funtech/status/2125811742001541535">▶ 视频</a></sub><br>
 <sub>用光标的光推开十几万块碎片；每块碎片的位置、速度和旋转都交给 WebGPU 计算着色器在显卡上算，不占 CPU，网页里也跑得动</sub><br>
 <sub><a href="https://github.com/nkondo-ft/light-and-debris">源码</a></sub>
 </td>
@@ -574,7 +575,7 @@ Claude Fable 5.2 作品合集：304 个能直接打开的作品（网页游戏�
 <td width="33%" valign="top">
 <a href="https://hexagonal.earth"><img src="assets/gifs/349.gif" width="100%" alt="Hexagonal Earth 六边形拼成的地球沙盘"></a><br>
 <b><a href="https://hexagonal.earth">Hexagonal Earth 六边形拼成的地球沙盘</a></b><br>
-<sub><a href="https://x.com/avsa">@avsa</a> · ♥ 757 · <a href="https://x.com/avsa/status/2123123638551392755">原帖</a></sub><br>
+<sub><a href="https://x.com/avsa">@avsa</a> · ♥ 756 · <a href="https://x.com/avsa/status/2123123638551392755">原帖</a></sub><br>
 <sub>用海拔、洋深、湿度、风、河流等真实数据搭出的六边形世界地图；上面几百种小物件是 Fable 5.2 一个个生成的 3D 像素点云，再由它自己摆进场景</sub>
 </td>
 <td width="33%" valign="top">
@@ -651,7 +652,7 @@ Claude Fable 5.2 作品合集：304 个能直接打开的作品（网页游戏�
 <td width="33%" valign="top">
 <a href="https://guizang.ai"><img src="assets/gifs/469.gif" width="100%" alt="歸藏 Guizang 个人网站"></a><br>
 <b><a href="https://guizang.ai">歸藏 Guizang 个人网站</a></b><br>
-<sub>🆕 · <a href="https://x.com/op7418">@op7418</a> · ♥ 402 · <a href="https://x.com/op7418/status/2129473465493471252">原帖</a></sub><br>
+<sub><a href="https://x.com/op7418">@op7418</a> · ♥ 403 · <a href="https://x.com/op7418/status/2129473465493471252">原帖</a></sub><br>
 <sub>歸藏重做的个人网站，主要用 Fable 5.2、Google Neon 和 Opus 5.5 做，素材用即梦 CLI 和 Tripo CLI 生成，信息和数据来自他的个人 Agent 记忆项目</sub>
 </td>
 </tr>
@@ -681,7 +682,7 @@ Claude Fable 5.2 作品合集：304 个能直接打开的作品（网页游戏�
 <td width="33%" valign="top">
 <a href="https://github.com/moritzkremb/robovac-pov"><img src="assets/gifs/334.gif" width="100%" alt="Robovac POV 扫地机器人视角短片"></a><br>
 <b><a href="https://github.com/moritzkremb/robovac-pov">Robovac POV 扫地机器人视角短片</a></b><br>
-<sub><a href="https://x.com/moritzkremb">@moritzkremb</a> · ♥ 465 · <a href="https://x.com/moritzkremb/status/2122702891819377117">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/moritzkremb">@moritzkremb</a> · ♥ 464 · <a href="https://x.com/moritzkremb/status/2122702891819377117">▶ 视频</a></sub><br>
 <sub>53 秒扫地机器人第一视角的写实短片，全用代码生成：C++ 写的场景和 GPU 路径追踪器，模拟镜头、对焦、运动模糊和颗粒，地毯约 90 万根纤维，声音用 Python 合成</sub>
 </td>
 </tr>
@@ -746,7 +747,7 @@ Claude Fable 5.2 作品合集：304 个能直接打开的作品（网页游戏�
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/ink-dragon"><img src="assets/gifs/335.gif" width="100%" alt="Ink Dragon 一滴墨化成龙"></a><br>
 <b><a href="https://github.com/Leonxlnx/ink-dragon">Ink Dragon 一滴墨化成龙</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 214 · <a href="https://x.com/LexnLin/status/2122698775831671258">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 213 · <a href="https://x.com/LexnLin/status/2122698775831671258">▶ 视频</a></sub><br>
 <sub>45 秒 Blender 短片：一滴墨落进水里化成一条龙；墨水模拟、体积和渲染全由 Python 脚本生成</sub>
 </td>
 </tr>
@@ -760,7 +761,7 @@ Claude Fable 5.2 作品合集：304 个能直接打开的作品（网页游戏�
 <td width="33%" valign="top">
 <a href="https://github.com/0xCodez/thousand-peaks"><img src="assets/gifs/282.gif" width="100%" alt="Dragon of a Thousand Peaks 千峰之龙"></a><br>
 <b><a href="https://github.com/0xCodez/thousand-peaks">Dragon of a Thousand Peaks 千峰之龙</a></b><br>
-<sub><a href="https://x.com/0xMovez">@0xMovez</a> · ♥ 139 · <a href="https://x.com/0xMovez/status/2121721290687983906">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/0xMovez">@0xMovez</a> · ♥ 138 · <a href="https://x.com/0xMovez/status/2121721290687983906">▶ 视频</a></sub><br>
 <sub>90 秒纯 three.js 打斗短片，无素材无视频模型；Fable 当导演带 8 个并行 Agent，音乐音效也是代码合成</sub>
 </td>
 <td width="33%" valign="top">
@@ -774,7 +775,7 @@ Claude Fable 5.2 作品合集：304 个能直接打开的作品（网页游戏�
 <td width="33%" valign="top">
 <a href="https://github.com/anstapnever/blackout"><img src="assets/gifs/052.gif" width="100%" alt="Blackout 79 秒动漫"></a><br>
 <b><a href="https://github.com/anstapnever/blackout">Blackout 79 秒动漫</a></b><br>
-<sub><a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 115 · <a href="https://x.com/anstapnever/status/2119915123070644263">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 116 · <a href="https://x.com/anstapnever/status/2119915123070644263">▶ 视频</a></sub><br>
 <br>
 <sub><a href="https://x.com/anstapnever/status/2119915123070644263">📝 作者公开的提示词（免费）</a></sub>
 </td>
@@ -984,9 +985,9 @@ Claude Fable 5.2 作品合集：304 个能直接打开的作品（网页游戏�
 
 ## 📰 更新
 
+- **2026-12-10**：新增 2 个可打开作品和 0 个视频演示。
 - **2026-12-09**：新增 2 个可打开作品和 1 个视频演示。
 - **2026-12-08**：新增 7 个可打开作品和 3 个视频演示。
 - **2026-12-07**：新增 11 个可打开作品和 6 个视频演示。
-- **2026-12-04**：新增 4 个可打开作品和 1 个视频演示。
 - **2026-11-10**：每个作品都加上了动图预览。
 - **2026-11-10**：首版，57 个可打开作品 + 61 个视频演示。
