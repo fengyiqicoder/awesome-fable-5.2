@@ -1,4 +1,4 @@
-# 🎮 Jogos · todos os 150
+# 🎮 Jogos · todos os 152
 
 [← Voltar à lista](../README.pt-BR.md) · [English](games.md) · [简体中文](games.zh-CN.md) · [繁體中文](games.zh-TW.md) · [日本語](games.ja.md) · [한국어](games.ko.md) · [Español](games.es.md) · **Português** · [Français](games.fr.md) · [Deutsch](games.de.md) · [Русский](games.ru.md)
 
@@ -209,7 +209,7 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="https://patch.gg/play/blendi/solar"><img src="../assets/gifs/323.gif" width="100%" alt="Solar: um sistema solar minúsculo para sair voando"></a><br>
 <b><a href="https://patch.gg/play/blendi/solar">Solar: um sistema solar minúsculo para sair voando</a></b><br>
-<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 802 · <a href="https://x.com/BlendiByl/status/2122673770607591855">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 801 · <a href="https://x.com/BlendiByl/status/2122673770607591855">▶ Vídeo</a></sub><br>
 <sub>Inspirado em Outer Wilds: órbitas e gravidade reais, voos contínuos entre planetas e cada mundo desenhado em código. Código aberto.</sub>
 </td>
 <td width="33%" valign="top">
@@ -232,7 +232,7 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="https://www.spawn.co/@mattshumer/voxel-engine"><img src="../assets/gifs/004.gif" width="100%" alt="Voxel Engine"></a><br>
 <b><a href="https://www.spawn.co/@mattshumer/voxel-engine">Voxel Engine</a></b><br>
-<sub><a href="https://x.com/mattshumer_">@mattshumer_</a> · ♥ 746 · <a href="https://x.com/mattshumer_/status/2119870965106483384">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/mattshumer_">@mattshumer_</a> · ♥ 745 · <a href="https://x.com/mattshumer_/status/2119870965106483384">▶ Vídeo</a></sub><br>
 <sub>Feito a partir de um único prompt. Com som.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/pt/prompts/?w=voxel-engine&ref=gh"><b>✨ Pegue o prompt</b></a></sub>
 </td>
@@ -245,7 +245,7 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="https://aphelion.pplx.app"><img src="../assets/gifs/439.gif" width="100%" alt="Aphelion Station — um shooter de arena inspirado em Quake 3"></a><br>
 <b><a href="https://aphelion.pplx.app">Aphelion Station — um shooter de arena inspirado em Quake 3</a></b><br>
-<sub><a href="https://x.com/AravSrinivas">@AravSrinivas</a> · ♥ 700 · <a href="https://x.com/AravSrinivas/status/2127435993674641499">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/AravSrinivas">@AravSrinivas</a> · ♥ 699 · <a href="https://x.com/AravSrinivas/status/2127435993674641499">▶ Vídeo</a></sub><br>
 <sub>Um shooter de arena no navegador: enfrente guardas armados por uma estação espacial até os conveses abertos, com quatro armas de energia. Disparos de plasma, feixe de trilho, rastros de foguete, raios em arco e marcas de queimadura que brilham são todos shaders em tempo real. Feito no Perplexity em modo multiagente, com Fable 5.2 como orquestrador e subagentes Gemini Neon, por cerca de $1240.</sub>
 </td>
 </tr>
@@ -253,7 +253,7 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="https://patch.gg/blendi/patchwork-quilt"><img src="../assets/gifs/190.gif" width="100%" alt="Patchwork Quilt"></a><br>
 <b><a href="https://patch.gg/blendi/patchwork-quilt">Patchwork Quilt</a></b><br>
-<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 668 · <a href="https://x.com/BlendiByl/status/2120746541636047347">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 669 · <a href="https://x.com/BlendiByl/status/2120746541636047347">▶ Vídeo</a></sub><br>
 <sub>Um trecho de jogo em estilo patchwork e stop-motion. O mapa inteiro é código. Código aberto.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/pt/prompts/?w=patchwork-quilt&ref=gh"><b>✨ Pegue o prompt</b></a></sub>
 </td>
@@ -281,7 +281,7 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="https://xikhar.github.io/blight"><img src="../assets/gifs/490.gif" width="100%" alt="BLIGHT — demo de luta contra chefe no estilo soulslike"></a><br>
 <b><a href="https://xikhar.github.io/blight">BLIGHT — demo de luta contra chefe no estilo soulslike</a></b><br>
-<sub><a href="https://x.com/xikhar">@xikhar</a> · ♥ 524 · <a href="https://x.com/xikhar/status/2130128573747036616">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/xikhar">@xikhar</a> · ♥ 526 · <a href="https://x.com/xikhar/status/2130128573747036616">▶ Vídeo</a></sub><br>
 <sub>Uma demo de ação soulslike que roda no navegador com Three.js. Os assets vieram do Tripo H3.5 e de outros modelos no fal, e o Fable 5.2 fez o rigging e a animação dos personagens no Blender.</sub>
 </td>
 <td width="33%" valign="top">
@@ -302,7 +302,7 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="https://tesana.com/game/getting-there"><img src="../assets/gifs/442.gif" width="100%" alt="Getting There — um jogo de livro ilustrado sobre uma criança, um cachorro e um longo caminho para casa"></a><br>
 <b><a href="https://tesana.com/game/getting-there">Getting There — um jogo de livro ilustrado sobre uma criança, um cachorro e um longo caminho para casa</a></b><br>
-<sub><a href="https://x.com/Rubzem">@Rubzem</a> · ♥ 482 · <a href="https://x.com/Rubzem/status/2127489547328233732">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/Rubzem">@Rubzem</a> · ♥ 484 · <a href="https://x.com/Rubzem/status/2127489547328233732">▶ Vídeo</a></sub><br>
 <sub>Um jogo 2D tranquilo com cara de pintado à mão, feito do zero em 5 horas. Os 11 capítulos novos incluem Machu Picchu, o Taj Mahal, a Grande Muralha, as pirâmides, o Rio, uma floresta de borboletas e uma feira de Natal. Tudo o que você vê e ouve foi feito com IA.</sub>
 </td>
 <td width="33%" valign="top">
@@ -361,14 +361,14 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="https://unsung-vale.vercel.app/"><img src="../assets/gifs/262.gif" width="100%" alt="Unsung Vale — RPG de mundo aberto"></a><br>
 <b><a href="https://unsung-vale.vercel.app/">Unsung Vale — RPG de mundo aberto</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 304 · <a href="https://x.com/LexnLin/status/2121253191748669705">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 303 · <a href="https://x.com/LexnLin/status/2121253191748669705">▶ Vídeo</a></sub><br>
 <sub>Uma demo de RPG de mundo aberto em terceira pessoa. Sem assets: tudo na tela é feito com código.</sub><br>
 <sub><a href="https://github.com/Leonxlnx/unsung-vale">Código-fonte</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://dread-and-district.netlify.app"><img src="../assets/gifs/130.gif" width="100%" alt="Dread & District"></a><br>
 <b><a href="https://dread-and-district.netlify.app">Dread & District</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 300 · <a href="https://x.com/emollick/status/2120248525254742318">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 301 · <a href="https://x.com/emollick/status/2120248525254742318">▶ Vídeo</a></sub><br>
 <sub>Um simulador de transporte de fantasia "com coração": um parágrafo vago, e depois vários agentes discutindo arte, lore e piadas. A boa logística vence o mal.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/pt/prompts/?w=dread-district&ref=gh"><b>✨ Pegue o prompt</b></a></sub>
 </td>
@@ -384,7 +384,7 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="https://voidlight-vfx.vercel.app"><img src="../assets/gifs/450.gif" width="100%" alt="Voidlight VFX — uma demo jogável de efeitos de habilidades"></a><br>
 <b><a href="https://voidlight-vfx.vercel.app">Voidlight VFX — uma demo jogável de efeitos de habilidades</a></b><br>
-<sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 294 · <a href="https://x.com/kevin_t_ngo/status/2127801225836130765">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 295 · <a href="https://x.com/kevin_t_ngo/status/2127801225836130765">▶ Vídeo</a></sub><br>
 <sub>Escolha um personagem como Selvage, Star Knight ou Vesper e teste os efeitos das habilidades no navegador. Feito com Fable 5.2 e fal MCP.</sub>
 </td>
 <td width="33%" valign="top">
@@ -411,7 +411,7 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="https://kevintngo.github.io/pocketling2/"><img src="../assets/gifs/497.gif" width="100%" alt="Pocketling 2 — um bichinho de bolso personalizável"></a><br>
 <b><a href="https://kevintngo.github.io/pocketling2/">Pocketling 2 — um bichinho de bolso personalizável</a></b><br>
-<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 255 · <a href="https://x.com/kevin_t_ngo/status/2130424840687636499">▶ Vídeo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 257 · <a href="https://x.com/kevin_t_ngo/status/2130424840687636499">▶ Vídeo</a></sub><br>
 <sub>Um bichinho de bolso personalizável com tela larga de pixels, doze botões de ação e uma corrente de pingentes. Feito com fal, Fable 5.2 e three.js, de código aberto.</sub><br>
 <sub><a href="https://github.com/kevintngo/pocketling2">Código-fonte</a></sub>
 </td>
@@ -516,14 +516,14 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="https://www.playreelbound.com/"><img src="../assets/gifs/458.gif" width="100%" alt="Reelbound — um RPG de ação para jogar no navegador"></a><br>
 <b><a href="https://www.playreelbound.com/">Reelbound — um RPG de ação para jogar no navegador</a></b><br>
-<sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 147 · <a href="https://x.com/kevin_t_ngo/status/2128354817794064456">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 148 · <a href="https://x.com/kevin_t_ngo/status/2128354817794064456">▶ Vídeo</a></sub><br>
 <sub>Um RPG de ação que duas pessoas fizeram em quatro dias com fal, Fable 5.2 e Unreal Engine 5.9, jogável no navegador do computador. Uma página à parte registra como ele foi feito.</sub><br>
 <sub><a href="https://reelbound-game.vercel.app/">Como foi feito</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://turbo-tails.vercel.app"><img src="../assets/gifs/009.gif" width="100%" alt="Turbo Tails"></a><br>
 <b><a href="https://turbo-tails.vercel.app">Turbo Tails</a></b><br>
-<sub><a href="https://x.com/petergyang">@petergyang</a> · ♥ 144 · <a href="https://x.com/petergyang/status/2119901658394358005">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/petergyang">@petergyang</a> · ♥ 145 · <a href="https://x.com/petergyang/status/2119901658394358005">▶ Vídeo</a></sub><br>
 <sub>Jogo de kart 3D: 6 pilotos, derrapagem, rampas, itens, solo e multiplayer.</sub><br>
 <sub><a href="https://youtu.be/SsSKJA0EHD4">Comparison video</a></sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/pt/prompts/?w=turbo-tails&ref=gh"><b>✨ Pegue o prompt</b></a></sub>
@@ -539,7 +539,7 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="https://kevintngo.github.io/ashgate/"><img src="../assets/gifs/493.gif" width="100%" alt="Ashgate — um RPG de ficção científica por turnos"></a><br>
 <b><a href="https://kevintngo.github.io/ashgate/">Ashgate — um RPG de ficção científica por turnos</a></b><br>
-<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 135 · <a href="https://x.com/kevin_t_ngo/status/2130441103069634673">▶ Vídeo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 136 · <a href="https://x.com/kevin_t_ngo/status/2130441103069634673">▶ Vídeo</a></sub><br>
 <sub>Um RPG de ficção científica por turnos para jogar no navegador, feito com fal e Fable 5.2.</sub>
 </td>
 <td width="33%" valign="top">
@@ -780,6 +780,12 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="http://lumbre-game.vercel.app"><img src="../assets/gifs/501.gif" width="100%" alt="Lumbre — um side-scroller lento e chuvoso em WebGL puro"></a><br>
+<b><a href="http://lumbre-game.vercel.app">Lumbre — um side-scroller lento e chuvoso em WebGL puro</a></b><br>
+<sub>🆕 · <a href="https://x.com/agrande">@agrande</a> · ♥ 41 · <a href="https://x.com/agrande/status/2131077790426611978">▶ Vídeo</a></sub><br>
+<sub>Um jogo de rolagem lateral tranquilo para jogar no navegador. Sem motor de jogo e sem arquivos de imagem: cada pixel é desenhado por código em WebGL puro, a chuva é sintetizada ao vivo e o jogo inteiro é um único arquivo HTML de 521 KB. Fable 5.2 escreveu todo o código; fal fez a arte de referência e a música.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://remix.gg/g/survivors"><img src="../assets/gifs/223.gif" width="100%" alt="Survivors"></a><br>
 <b><a href="https://remix.gg/g/survivors">Survivors</a></b><br>
 <sub><a href="https://x.com/BLACKST0CK">@BLACKST0CK</a> · ♥ 40 · <a href="https://x.com/BLACKST0CK/status/2120329788896498123">▶ Vídeo</a></sub><br>
@@ -793,14 +799,14 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Um joguinho de asa-delta: pegue as térmicas e alcance o alvo.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/pt/prompts/?w=thermal&ref=gh"><b>✨ Pegue o prompt</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://opengame.io/@fate/pot-hat-penguin-the-runaway-egg"><img src="../assets/gifs/471.gif" width="100%" alt="Pot-Hat Penguin — um plataforma aconchegante de rolagem lateral"></a><br>
 <b><a href="https://opengame.io/@fate/pot-hat-penguin-the-runaway-egg">Pot-Hat Penguin — um plataforma aconchegante de rolagem lateral</a></b><br>
 <sub><a href="https://x.com/0xRishi">@0xRishi</a> · ♥ 37 · <a href="https://x.com/0xRishi/status/2128974363798237467">▶ Vídeo</a></sub><br>
 <sub>Neon e Fable 5.2 transformaram uma animação de kevin_t_ngo em um jogo de plataforma aconchegante de rolagem lateral feito com PixiJS. Dá para jogar no navegador.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://www.aigameshare.com/games/animal-card-battle-game?play=1&mode=fullscreen"><img src="../assets/gifs/224.gif" width="100%" alt="Thimble Knights"></a><br>
 <b><a href="https://www.aigameshare.com/games/animal-card-battle-game?play=1&mode=fullscreen">Thimble Knights</a></b><br>
@@ -815,6 +821,8 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Um arquivo HTML: 20 carros em pixel art num circuito de rua de 22 curvas, com janela de apostas antes de cada corrida (dinheiro de mentira).</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/pt/prompts/?w=harbor-lights-grand-prix&ref=gh"><b>✨ Pegue o prompt</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://blog.silencestar.com/posts/tilt-labyrinth/play/"><img src="../assets/gifs/018.gif" width="100%" alt="Tilt Labyrinth"></a><br>
 <b><a href="https://blog.silencestar.com/posts/tilt-labyrinth/play/">Tilt Labyrinth</a></b><br>
@@ -822,8 +830,6 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Um labirinto de bola de madeira em 2.000 linhas de three.js. O Fable otimizou sozinho de 55 ms para 9 ms por quadro.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/pt/prompts/?w=tilt-labyrinth&ref=gh"><b>✨ Pegue o prompt</b></a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/QvSjL7Hexf3nKdUP9Zerr7"><img src="../assets/gifs/184.gif" width="100%" alt="Jogo de luta (roda em celulares)"></a><br>
 <b><a href="https://claude.ai/artifact/QvSjL7Hexf3nKdUP9Zerr7">Jogo de luta (roda em celulares)</a></b><br>
@@ -837,6 +843,8 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub><a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 31 · <a href="https://x.com/SamGCoder/status/2121513178303811931">▶ Vídeo</a></sub><br>
 <sub>Off-road no interior australiano com o motor Rust + WebGPU do próprio autor: lama, travessia de riachos, escalada em pedras, bloqueio de diferencial, pressão dos pneus e clima dinâmico.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://the-vast-horizon.vercel.app"><img src="../assets/gifs/228.gif" width="100%" alt="The Vast Horizon"></a><br>
 <b><a href="https://the-vast-horizon.vercel.app">The Vast Horizon</a></b><br>
@@ -844,8 +852,6 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Um jogo de surfe multiplayer em um lago compartilhado; digite uma palavra e o mundo muda.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/pt/prompts/?w=the-vast-horizon&ref=gh"><b>✨ Pegue o prompt</b></a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://mikenevermiss.github.io/midnight-grid/"><img src="../assets/gifs/293.gif" width="100%" alt="Midnight Grid"></a><br>
 <b><a href="https://mikenevermiss.github.io/midnight-grid/">Midnight Grid</a></b><br>
@@ -858,6 +864,8 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub><a href="https://x.com/AIandDesign">@AIandDesign</a> · ♥ 28 · <a href="https://x.com/AIandDesign/status/2122108555356778615">Post</a></sub><br>
 <sub>Um jogo de prática e reforço de matemática para o ensino fundamental (K-5) inspirado em Pokémon. Código aberto sob MIT; jogue online ou rode localmente.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://remix.gg/g/hoppy-meadow"><img src="../assets/gifs/226.gif" width="100%" alt="Hoppy Meadow"></a><br>
 <b><a href="https://remix.gg/g/hoppy-meadow">Hoppy Meadow</a></b><br>
@@ -865,8 +873,6 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Parece um simples jogo de plataforma, até você chegar ao mastro da bandeira.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/pt/prompts/?w=hoppy-meadow&ref=gh"><b>✨ Pegue o prompt</b></a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://remix.gg/g/brix-84"><img src="../assets/gifs/230.gif" width="100%" alt="BRIX '84"></a><br>
 <b><a href="https://remix.gg/g/brix-84">BRIX '84</a></b><br>
@@ -880,6 +886,8 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub><a href="https://x.com/Pumpnasterr">@Pumpnasterr</a> · ♥ 25 · <a href="https://x.com/Pumpnasterr/status/2124565052766216236">▶ Vídeo</a></sub><br>
 <sub>Um jogo de tiro em primeira pessoa em que você monta um tubarão-branco: atire das costas dele, morda, arpoe os inimigos e mergulhe para se esconder. Roda no navegador.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/FpdQ81sJs1KiV1a6JCY4jj"><img src="../assets/gifs/188.gif" width="100%" alt="Aventura de kart em mundo aberto"></a><br>
 <b><a href="https://claude.ai/artifact/FpdQ81sJs1KiV1a6JCY4jj">Aventura de kart em mundo aberto</a></b><br>
@@ -887,8 +895,6 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Uma tentativa só em três horas; a missão principal leva cerca de meia hora.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/pt/prompts/?w=open-world-kart-adventure&ref=gh"><b>✨ Pegue o prompt</b></a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://www.spawn.co/@babushkaenjoyer/babushka"><img src="../assets/gifs/485.gif" width="100%" alt="Babushka — um shooter MMO em uma cidade congelada"></a><br>
 <b><a href="https://www.spawn.co/@babushkaenjoyer/babushka">Babushka — um shooter MMO em uma cidade congelada</a></b><br>
@@ -902,6 +908,8 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Pule da Lua para a Terra. Você só pula.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/pt/prompts/?w=giant-leap&ref=gh"><b>✨ Pegue o prompt</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://qiaomu.t5t6.com/irondusk-yard-7/"><img src="../assets/gifs/187.gif" width="100%" alt="IRONDUSK — Yard 7"></a><br>
 <b><a href="https://qiaomu.t5t6.com/irondusk-yard-7/">IRONDUSK — Yard 7</a></b><br>
@@ -910,8 +918,6 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub><a href="https://qiaomu.t5t6.com/3d/">3D brick breaker</a></sub><br>
 <sub><a href="https://x.com/vista8/status/2120383046239285264">📝 Prompt do criador (grátis)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://cozybakery.vercel.app"><img src="../assets/gifs/231.gif" width="100%" alt="Cozy Bakery"></a><br>
 <b><a href="https://cozybakery.vercel.app">Cozy Bakery</a></b><br>
@@ -926,14 +932,14 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Um jogo de corrida de drift no navegador com ranking mundial, feito a partir de uma pasta vazia em 72 horas.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/pt/prompts/?w=nightclub-drift-speed&ref=gh"><b>✨ Pegue o prompt</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://noclipepe.pages.dev/pattinson-verse/"><img src="../assets/gifs/382.gif" width="100%" alt="Pattinson-Verse"></a><br>
 <b><a href="https://noclipepe.pages.dev/pattinson-verse/">Pattinson-Verse</a></b><br>
 <sub><a href="https://x.com/noclipepe">@noclipepe</a> · ♥ 17 · <a href="https://x.com/noclipepe/status/2124204825294295250">▶ Vídeo</a></sub><br>
 <sub>Um beat 'em up de fliperama que junta os papéis de Robert Pattinson em um só jogo: James Bond, Batman, Hogwarts, Twilight e Dune. Feito com GPT-6.2 Astra e Fable 5.2.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="http://poke-jam.vercel.app"><img src="../assets/gifs/267.gif" width="100%" alt="Poke Dodge"></a><br>
 <b><a href="http://poke-jam.vercel.app">Poke Dodge</a></b><br>
@@ -946,6 +952,8 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub><a href="https://x.com/trevin">@trevin</a> · ♥ 15 · <a href="https://x.com/trevin/status/2126817332450427105">▶ Vídeo</a></sub><br>
 <sub>Um jogo de voo com avião de papel em estilo papercraft, feito com three.js e a skill Papercraft, iterado com Neon e Fable 5.2. Pode ser instalado como PWA e funciona offline.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://tetriss22.github.io/dead-summer/"><img src="../assets/gifs/433.gif" width="100%" alt="DEAD SUMMER — um jogo de zumbis em mundo aberto"></a><br>
 <b><a href="https://tetriss22.github.io/dead-summer/">DEAD SUMMER — um jogo de zumbis em mundo aberto</a></b><br>
@@ -953,8 +961,6 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Um jogo de zumbis para navegador feito em 3 horas: um mundo aberto com posto de gasolina, loja, farmácia, metrô e campos de trigo, telhados que se levantam quando você entra, ciclo de dia e noite, uma lanterna de cabeça que devora pilhas e uma picape dirigível. Versão de teste inicial.</sub><br>
 <sub><a href="https://github.com/Tetriss22/dead-summer">Código-fonte</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://cryptowluha.github.io/summer-rewritten/"><img src="../assets/gifs/463.gif" width="100%" alt="SUMMER, REWRITTEN — uma visual novel anime em pixel art"></a><br>
 <b><a href="https://cryptowluha.github.io/summer-rewritten/">SUMMER, REWRITTEN — uma visual novel anime em pixel art</a></b><br>
@@ -969,6 +975,14 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Um runner no estilo Subway Surfers refeito com Fable 5.2 e com código aberto. Envie a imagem de qualquer personagem e jogue com ele; os personagens são Gaussian splats com rig criados a partir de uma única imagem com o Viggle PINOC.</sub><br>
 <sub><a href="https://github.com/nanha0130/maple-run-fable">Código-fonte</a></sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://meshy.land/s/DBSgC7"><img src="../assets/gifs/502.gif" width="100%" alt="BRICK SIEGE — jogo 3D de destruição de fortalezas de tijolos"></a><br>
+<b><a href="https://meshy.land/s/DBSgC7">BRICK SIEGE — jogo 3D de destruição de fortalezas de tijolos</a></b><br>
+<sub>🆕 · <a href="https://x.com/junchengyan">@junchengyan</a> · ♥ 14 · <a href="https://x.com/junchengyan/status/2130607786925117822">▶ Vídeo</a></sub><br>
+<sub>Um jogo 3D de destruição de tijolos no estilo Angry Birds: destrua fortalezas de tijolos com estilingue, catapulta e canhão e derrube todos os guardas. Código de Fable 5.2 e GPT 6 Astra na plataforma Meshy Agent, com arte das fases gerada proceduralmente.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://fighting-game-ignition.saito-931.workers.dev"><img src="../assets/gifs/234.gif" width="100%" alt="Jogo de luta IGNITION"></a><br>
 <b><a href="https://fighting-game-ignition.saito-931.workers.dev">Jogo de luta IGNITION</a></b><br>
@@ -976,14 +990,14 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Um jogo de luta 2D com vozes e sons gerados, registros de partidas e replays.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/pt/prompts/?w=ignition-fighting-game&ref=gh"><b>✨ Pegue o prompt</b></a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://shinygen.ai/godot_html/lighthouse_storm.html"><img src="../assets/gifs/460.gif" width="100%" alt="Last Light — um jogo Godot em um único arquivo HTML"></a><br>
 <b><a href="https://shinygen.ai/godot_html/lighthouse_storm.html">Last Light — um jogo Godot em um único arquivo HTML</a></b><br>
 <sub><a href="https://x.com/davidpwalter">@davidpwalter</a> · ♥ 13 · <a href="https://x.com/davidpwalter/status/2127466185021411421">▶ Vídeo</a></sub><br>
 <sub>Um jogo Godot dentro de um único arquivo HTML: renderização em WebGPU com fallback para WebGL, cerca de 10MB de download e o gdscript escrito direto na página. O Fable 5.2 escreveu o arquivo de cerca de 1.300 linhas.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://silicon-seduction.vercel.app/"><img src="../assets/gifs/019.gif" width="100%" alt="Silicon Seduction"></a><br>
 <b><a href="https://silicon-seduction.vercel.app/">Silicon Seduction</a></b><br>
@@ -998,8 +1012,6 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Seja um deus e guie os pontinhos até a luz.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/pt/prompts/?w=handful-island-god&ref=gh"><b>✨ Pegue o prompt</b></a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://wavedash.com/games/reef-dive"><img src="../assets/gifs/252.gif" width="100%" alt="Reef Dive"></a><br>
 <b><a href="https://wavedash.com/games/reef-dive">Reef Dive</a></b><br>
@@ -1007,6 +1019,8 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Um jogo de mergulho em three.js que o autor entregou ao Fable 5.2 por um dia para que parecesse um jogo muito maior.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/pt/prompts/?w=reef-dive&ref=gh"><b>✨ Pegue o prompt</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://snowrealm.yivano.com"><img src="../assets/gifs/486.gif" width="100%" alt="Snow Realm — uma cidadezinha de Natal em 3D"></a><br>
 <b><a href="https://snowrealm.yivano.com">Snow Realm — uma cidadezinha de Natal em 3D</a></b><br>
@@ -1019,14 +1033,14 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub><a href="https://x.com/Aashish_Tiwari_">@Aashish_Tiwari_</a> · ♥ 10 · <a href="https://x.com/Aashish_Tiwari_/status/2120963463610880150">▶ Vídeo</a></sub><br>
 <sub>Pedale por cidades de Castelo e sol, de Klee, e Terraço do café à noite, de Van Gogh; a música também foi feita pelo Fable 5.2.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://napolehim.com"><img src="../assets/gifs/360.gif" width="100%" alt="Napoleon x Locke"></a><br>
 <b><a href="https://napolehim.com">Napoleon x Locke</a></b><br>
 <sub><a href="https://x.com/lockeorca">@lockeorca</a> · ♥ 9 · <a href="https://x.com/lockeorca/status/2123044026152890803">▶ Vídeo</a></sub><br>
 <sub>Monte o cavalo alado de Napoleão pelo Egito, Itália, Paris e Santa Helena. Conquiste a coroa, pilote o roadster e estoure os balões.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://room13.srv1903550.hstgr.cloud"><img src="../assets/gifs/367.gif" width="100%" alt="Room 13"></a><br>
 <b><a href="https://room13.srv1903550.hstgr.cloud">Room 13</a></b><br>
@@ -1039,8 +1053,6 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub><a href="https://x.com/devteamdrew">@devteamdrew</a> · ♥ 9 · <a href="https://x.com/devteamdrew/status/2128545012103418067">▶ Vídeo</a></sub><br>
 <sub>Marque 10 cidades e países no mapa todo dia, até 10.000 pontos. Feito com Fable 5.2 e hospedado na Netlify.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://www.aigameshare.com/games/great-wave-off-kanagawa?play=1&mode=fullscreen"><img src="../assets/gifs/235.gif" width="100%" alt="Great Wave"></a><br>
 <b><a href="https://www.aigameshare.com/games/great-wave-off-kanagawa?play=1&mode=fullscreen">Great Wave</a></b><br>
@@ -1048,6 +1060,8 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Surfe na Grande Onda de Hokusai, reme além dos deuses do vento e do trovão rumo ao Monte Fuji.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/pt/prompts/?w=great-wave&ref=gh"><b>✨ Pegue o prompt</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://bistroschool.app/"><img src="../assets/gifs/375.gif" width="100%" alt="Bistro School"></a><br>
 <b><a href="https://bistroschool.app/">Bistro School</a></b><br>
@@ -1060,8 +1074,6 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub><a href="https://x.com/Raynos">@Raynos</a> · ♥ 7 · <a href="https://x.com/Raynos/status/2126017168613466409">▶ Vídeo</a></sub><br>
 <sub>Um MMO novo que o Fable 5.2 gerou de uma só vez em cerca de 18 horas, com 70 subagentes e aproximadamente 60 horas de agente do Fable mais 40 do Opus. Roda no navegador.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/DLnFodkTwvawCNwurDmSZK?sk=5N6PtC07f1niB7h3I6clZQ"><img src="../assets/gifs/016.gif" width="100%" alt="Roost"></a><br>
 <b><a href="https://claude.ai/artifact/DLnFodkTwvawCNwurDmSZK?sk=5N6PtC07f1niB7h3I6clZQ">Roost</a></b><br>
@@ -1069,6 +1081,8 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Corrida 3D de moto de trilha em um só chat: 5 prompts, 15 minutos, 3 pistas, rivais com IA, nitro, câmera no guidão.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/pt/prompts/?w=roost&ref=gh"><b>✨ Pegue o prompt</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://jello.sixfingerpunch.com/"><img src="../assets/gifs/345.gif" width="100%" alt="Hello Jello — física de gelatina para arrastar"></a><br>
 <b><a href="https://jello.sixfingerpunch.com/">Hello Jello — física de gelatina para arrastar</a></b><br>
@@ -1082,8 +1096,6 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Um jogo completo de cockpit da Terra à Lua em um prompt: 1 h 18 min, cerca de US$ 30. Três níveis de dificuldade, medidores ao vivo, controle de missão no rádio; todo som feito em código.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/pt/prompts/?w=go-for-launch&ref=gh"><b>✨ Pegue o prompt</b></a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/1QGGhB68jMCjjjeeKtKNUo"><img src="../assets/gifs/021.gif" width="100%" alt="Jogo de luta com quatro personagens"></a><br>
 <b><a href="https://claude.ai/artifact/1QGGhB68jMCjjjeeKtKNUo">Jogo de luta com quatro personagens</a></b><br>
@@ -1091,6 +1103,8 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Fable 5.2 + ElevenLabs MCP para 39 clipes de voz e som, incluindo um locutor criado por ele. Desktop + teclado.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/pt/prompts/?w=four-character-fighting-game&ref=gh"><b>✨ Pegue o prompt</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://infall-game.vercel.app"><img src="../assets/gifs/268.gif" width="100%" alt="INFALL — você é o buraco negro"></a><br>
 <b><a href="https://infall-game.vercel.app">INFALL — você é o buraco negro</a></b><br>

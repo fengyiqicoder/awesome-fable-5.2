@@ -1,4 +1,4 @@
-# 🎮 ゲーム · 全 150 件
+# 🎮 ゲーム · 全 152 件
 
 [← メインリストに戻る](../README.ja.md) · [English](games.md) · [简体中文](games.zh-CN.md) · [繁體中文](games.zh-TW.md) · **日本語** · [한국어](games.ko.md) · [Español](games.es.md) · [Português](games.pt-BR.md) · [Français](games.fr.md) · [Deutsch](games.de.md) · [Русский](games.ru.md)
 
@@ -209,7 +209,7 @@
 <td width="33%" valign="top">
 <a href="https://patch.gg/play/blendi/solar"><img src="../assets/gifs/323.gif" width="100%" alt="Solar — 自由に飛び回れる小さな太陽系"></a><br>
 <b><a href="https://patch.gg/play/blendi/solar">Solar — 自由に飛び回れる小さな太陽系</a></b><br>
-<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 802 · <a href="https://x.com/BlendiByl/status/2122673770607591855">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 801 · <a href="https://x.com/BlendiByl/status/2122673770607591855">▶ 動画</a></sub><br>
 <sub>Outer Wilds にインスパイア：本物の軌道と重力、惑星間を途切れずに飛行でき、すべての世界がコードで描かれています。オープンソース。</sub>
 </td>
 <td width="33%" valign="top">
@@ -232,7 +232,7 @@
 <td width="33%" valign="top">
 <a href="https://www.spawn.co/@mattshumer/voxel-engine"><img src="../assets/gifs/004.gif" width="100%" alt="Voxel Engine"></a><br>
 <b><a href="https://www.spawn.co/@mattshumer/voxel-engine">Voxel Engine</a></b><br>
-<sub><a href="https://x.com/mattshumer_">@mattshumer_</a> · ♥ 746 · <a href="https://x.com/mattshumer_/status/2119870965106483384">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/mattshumer_">@mattshumer_</a> · ♥ 745 · <a href="https://x.com/mattshumer_/status/2119870965106483384">▶ 動画</a></sub><br>
 <sub>たった 1 つのプロンプトで構築。音を出してどうぞ。</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ja/prompts/?w=voxel-engine&ref=gh"><b>✨ プロンプトを入手</b></a></sub>
 </td>
@@ -245,7 +245,7 @@
 <td width="33%" valign="top">
 <a href="https://aphelion.pplx.app"><img src="../assets/gifs/439.gif" width="100%" alt="Aphelion Station — Quake 3 風のアリーナシューター"></a><br>
 <b><a href="https://aphelion.pplx.app">Aphelion Station — Quake 3 風のアリーナシューター</a></b><br>
-<sub><a href="https://x.com/AravSrinivas">@AravSrinivas</a> · ♥ 700 · <a href="https://x.com/AravSrinivas/status/2127435993674641499">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/AravSrinivas">@AravSrinivas</a> · ♥ 699 · <a href="https://x.com/AravSrinivas/status/2127435993674641499">▶ 動画</a></sub><br>
 <sub>ブラウザで遊べるアリーナシューター。宇宙ステーションの中で武装した警備兵と戦い、開けたデッキへ出ていく。エネルギー武器は 4 種類。プラズマ弾、レールビーム、ロケットの軌跡、アーク放電、光る焦げ跡はすべてリアルタイムシェーダー。Perplexity のマルチエージェントモードで、Fable 5.2 がオーケストレーター、Gemini Neon がサブエージェントとして制作。費用は約 $1240。</sub>
 </td>
 </tr>
@@ -253,7 +253,7 @@
 <td width="33%" valign="top">
 <a href="https://patch.gg/blendi/patchwork-quilt"><img src="../assets/gifs/190.gif" width="100%" alt="Patchwork Quilt"></a><br>
 <b><a href="https://patch.gg/blendi/patchwork-quilt">Patchwork Quilt</a></b><br>
-<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 668 · <a href="https://x.com/BlendiByl/status/2120746541636047347">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 669 · <a href="https://x.com/BlendiByl/status/2120746541636047347">▶ 動画</a></sub><br>
 <sub>パッチワークでストップモーション風のゲームの一場面。マップ全体がコード。オープンソース。</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ja/prompts/?w=patchwork-quilt&ref=gh"><b>✨ プロンプトを入手</b></a></sub>
 </td>
@@ -281,7 +281,7 @@
 <td width="33%" valign="top">
 <a href="https://xikhar.github.io/blight"><img src="../assets/gifs/490.gif" width="100%" alt="BLIGHT — ソウルライクのボス戦デモ"></a><br>
 <b><a href="https://xikhar.github.io/blight">BLIGHT — ソウルライクのボス戦デモ</a></b><br>
-<sub><a href="https://x.com/xikhar">@xikhar</a> · ♥ 524 · <a href="https://x.com/xikhar/status/2130128573747036616">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/xikhar">@xikhar</a> · ♥ 526 · <a href="https://x.com/xikhar/status/2130128573747036616">▶ 動画</a></sub><br>
 <sub>ブラウザ上で Three.js で動くソウルライクのアクションデモ。アセットは fal 上の Tripo H3.5 などのモデルで生成し、キャラクターのリギングとアニメーションは Fable 5.2 が Blender で行った。</sub>
 </td>
 <td width="33%" valign="top">
@@ -302,7 +302,7 @@
 <td width="33%" valign="top">
 <a href="https://tesana.com/game/getting-there"><img src="../assets/gifs/442.gif" width="100%" alt="Getting There — 子どもと犬と長い帰り道の絵本ゲーム"></a><br>
 <b><a href="https://tesana.com/game/getting-there">Getting There — 子どもと犬と長い帰り道の絵本ゲーム</a></b><br>
-<sub><a href="https://x.com/Rubzem">@Rubzem</a> · ♥ 482 · <a href="https://x.com/Rubzem/status/2127489547328233732">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/Rubzem">@Rubzem</a> · ♥ 484 · <a href="https://x.com/Rubzem/status/2127489547328233732">▶ 動画</a></sub><br>
 <sub>手描き風の穏やかな 2D ゲーム。ゼロから 5 時間で制作。新しい 11 章にはマチュピチュ、タージ・マハル、万里の長城、ピラミッド、リオ、蝶の森、クリスマスマーケットなどが登場。見えるもの聞こえるものはすべて AI 製。</sub>
 </td>
 <td width="33%" valign="top">
@@ -361,14 +361,14 @@
 <td width="33%" valign="top">
 <a href="https://unsung-vale.vercel.app/"><img src="../assets/gifs/262.gif" width="100%" alt="Unsung Vale — オープンワールド RPG"></a><br>
 <b><a href="https://unsung-vale.vercel.app/">Unsung Vale — オープンワールド RPG</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 304 · <a href="https://x.com/LexnLin/status/2121253191748669705">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 303 · <a href="https://x.com/LexnLin/status/2121253191748669705">▶ 動画</a></sub><br>
 <sub>三人称オープンワールド RPG のデモ。アセットなし：画面上のすべてがコード製。</sub><br>
 <sub><a href="https://github.com/Leonxlnx/unsung-vale">ソースコード</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://dread-and-district.netlify.app"><img src="../assets/gifs/130.gif" width="100%" alt="Dread & District"></a><br>
 <b><a href="https://dread-and-district.netlify.app">Dread & District</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 300 · <a href="https://x.com/emollick/status/2120248525254742318">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 301 · <a href="https://x.com/emollick/status/2120248525254742318">▶ 動画</a></sub><br>
 <sub>「心のこもった」ファンタジー輸送シム：あいまいな一段落の指示から、Agent たちがアート・世界観・ギャグを議論。優れた物流が悪に勝つ。</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ja/prompts/?w=dread-district&ref=gh"><b>✨ プロンプトを入手</b></a></sub>
 </td>
@@ -384,7 +384,7 @@
 <td width="33%" valign="top">
 <a href="https://voidlight-vfx.vercel.app"><img src="../assets/gifs/450.gif" width="100%" alt="Voidlight VFX — 遊べるスキルエフェクトのデモ"></a><br>
 <b><a href="https://voidlight-vfx.vercel.app">Voidlight VFX — 遊べるスキルエフェクトのデモ</a></b><br>
-<sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 294 · <a href="https://x.com/kevin_t_ngo/status/2127801225836130765">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 295 · <a href="https://x.com/kevin_t_ngo/status/2127801225836130765">▶ 動画</a></sub><br>
 <sub>Selvage、Star Knight、Vesper などのキャラクターを選んで、ブラウザでスキルのエフェクトを試せます。Fable 5.2 と fal MCP で制作。</sub>
 </td>
 <td width="33%" valign="top">
@@ -411,7 +411,7 @@
 <td width="33%" valign="top">
 <a href="https://kevintngo.github.io/pocketling2/"><img src="../assets/gifs/497.gif" width="100%" alt="Pocketling 2 — カスタマイズできるポケットペット"></a><br>
 <b><a href="https://kevintngo.github.io/pocketling2/">Pocketling 2 — カスタマイズできるポケットペット</a></b><br>
-<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 255 · <a href="https://x.com/kevin_t_ngo/status/2130424840687636499">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 257 · <a href="https://x.com/kevin_t_ngo/status/2130424840687636499">▶ 動画</a></sub><br>
 <sub>ワイドなピクセル画面、12 個のアクションボタン、チャームチェーンを備えた、カスタマイズできるポケットペット。fal、Fable 5.2、three.js で制作、オープンソース。</sub><br>
 <sub><a href="https://github.com/kevintngo/pocketling2">ソースコード</a></sub>
 </td>
@@ -516,14 +516,14 @@
 <td width="33%" valign="top">
 <a href="https://www.playreelbound.com/"><img src="../assets/gifs/458.gif" width="100%" alt="Reelbound — ブラウザで遊べるアクションRPG"></a><br>
 <b><a href="https://www.playreelbound.com/">Reelbound — ブラウザで遊べるアクションRPG</a></b><br>
-<sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 147 · <a href="https://x.com/kevin_t_ngo/status/2128354817794064456">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 148 · <a href="https://x.com/kevin_t_ngo/status/2128354817794064456">▶ 動画</a></sub><br>
 <sub>2人が fal、Fable 5.2、Unreal Engine 5.9 を使って4日で作ったアクションRPG。PCのブラウザで遊べます。制作の記録をまとめた別ページもあります。</sub><br>
 <sub><a href="https://reelbound-game.vercel.app/">制作過程</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://turbo-tails.vercel.app"><img src="../assets/gifs/009.gif" width="100%" alt="Turbo Tails"></a><br>
 <b><a href="https://turbo-tails.vercel.app">Turbo Tails</a></b><br>
-<sub><a href="https://x.com/petergyang">@petergyang</a> · ♥ 144 · <a href="https://x.com/petergyang/status/2119901658394358005">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/petergyang">@petergyang</a> · ♥ 145 · <a href="https://x.com/petergyang/status/2119901658394358005">▶ 動画</a></sub><br>
 <sub>3D カートレース：6 人のレーサー、ドリフト、ジャンプ台、アイテム、シングル／マルチ対応。</sub><br>
 <sub><a href="https://youtu.be/SsSKJA0EHD4">Comparison video</a></sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ja/prompts/?w=turbo-tails&ref=gh"><b>✨ プロンプトを入手</b></a></sub>
@@ -539,7 +539,7 @@
 <td width="33%" valign="top">
 <a href="https://kevintngo.github.io/ashgate/"><img src="../assets/gifs/493.gif" width="100%" alt="Ashgate — SFターン制RPG"></a><br>
 <b><a href="https://kevintngo.github.io/ashgate/">Ashgate — SFターン制RPG</a></b><br>
-<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 135 · <a href="https://x.com/kevin_t_ngo/status/2130441103069634673">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 136 · <a href="https://x.com/kevin_t_ngo/status/2130441103069634673">▶ 動画</a></sub><br>
 <sub>ブラウザで遊べるSFターン制RPG。fal と Fable 5.2 で制作。</sub>
 </td>
 <td width="33%" valign="top">
@@ -780,6 +780,12 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="http://lumbre-game.vercel.app"><img src="../assets/gifs/501.gif" width="100%" alt="Lumbre — 素の WebGL で描かれた雨のスロー横スクロール"></a><br>
+<b><a href="http://lumbre-game.vercel.app">Lumbre — 素の WebGL で描かれた雨のスロー横スクロール</a></b><br>
+<sub>🆕 · <a href="https://x.com/agrande">@agrande</a> · ♥ 41 · <a href="https://x.com/agrande/status/2131077790426611978">▶ 動画</a></sub><br>
+<sub>ブラウザで遊べるゆったりした横スクロールゲーム。ゲームエンジンも画像ファイルもなく、すべてのピクセルを素の WebGL のコードで描画し、雨音はリアルタイム合成。ゲーム全体が 521 KB の HTML ファイル 1 つです。コードはすべて Fable 5.2 が書き、参考アートと音楽は fal で作られました。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://remix.gg/g/survivors"><img src="../assets/gifs/223.gif" width="100%" alt="Survivors"></a><br>
 <b><a href="https://remix.gg/g/survivors">Survivors</a></b><br>
 <sub><a href="https://x.com/BLACKST0CK">@BLACKST0CK</a> · ♥ 40 · <a href="https://x.com/BLACKST0CK/status/2120329788896498123">▶ 動画</a></sub><br>
@@ -793,14 +799,14 @@
 <sub>小さなハンググライダーゲーム：上昇気流に乗って目標を目指す。</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ja/prompts/?w=thermal&ref=gh"><b>✨ プロンプトを入手</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://opengame.io/@fate/pot-hat-penguin-the-runaway-egg"><img src="../assets/gifs/471.gif" width="100%" alt="Pot-Hat Penguin — ほっこり横スクロールアクション"></a><br>
 <b><a href="https://opengame.io/@fate/pot-hat-penguin-the-runaway-egg">Pot-Hat Penguin — ほっこり横スクロールアクション</a></b><br>
 <sub><a href="https://x.com/0xRishi">@0xRishi</a> · ♥ 37 · <a href="https://x.com/0xRishi/status/2128974363798237467">▶ 動画</a></sub><br>
 <sub>Neon と Fable 5.2 が kevin_t_ngo のアニメーションを、PixiJS 製のほっこりした横スクロールのプラットフォーマーに。ブラウザで遊べます。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://www.aigameshare.com/games/animal-card-battle-game?play=1&mode=fullscreen"><img src="../assets/gifs/224.gif" width="100%" alt="Thimble Knights"></a><br>
 <b><a href="https://www.aigameshare.com/games/animal-card-battle-game?play=1&mode=fullscreen">Thimble Knights</a></b><br>
@@ -815,6 +821,8 @@
 <sub>HTML ファイル 1 つ：22 コーナーの市街地サーキットを 20 台のピクセルカーが走り、各レース前に賭けの窓口がある（遊び用のお金）。</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ja/prompts/?w=harbor-lights-grand-prix&ref=gh"><b>✨ プロンプトを入手</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://blog.silencestar.com/posts/tilt-labyrinth/play/"><img src="../assets/gifs/018.gif" width="100%" alt="Tilt Labyrinth"></a><br>
 <b><a href="https://blog.silencestar.com/posts/tilt-labyrinth/play/">Tilt Labyrinth</a></b><br>
@@ -822,8 +830,6 @@
 <sub>three.js 2,000 行の木製ボール迷路。Fable が自らプロファイリングし、1 フレーム 55 ms から 9 ms に高速化。</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ja/prompts/?w=tilt-labyrinth&ref=gh"><b>✨ プロンプトを入手</b></a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/QvSjL7Hexf3nKdUP9Zerr7"><img src="../assets/gifs/184.gif" width="100%" alt="格闘ゲーム（スマホで遊べる）"></a><br>
 <b><a href="https://claude.ai/artifact/QvSjL7Hexf3nKdUP9Zerr7">格闘ゲーム（スマホで遊べる）</a></b><br>
@@ -837,6 +843,8 @@
 <sub><a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 31 · <a href="https://x.com/SamGCoder/status/2121513178303811931">▶ 動画</a></sub><br>
 <sub>作者自作の Rust + WebGPU エンジンでオーストラリアの原野をオフロード走行。泥、渡河、ロッククローリング、デフロック、タイヤ空気圧、動的な天候まで。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://the-vast-horizon.vercel.app"><img src="../assets/gifs/228.gif" width="100%" alt="The Vast Horizon"></a><br>
 <b><a href="https://the-vast-horizon.vercel.app">The Vast Horizon</a></b><br>
@@ -844,8 +852,6 @@
 <sub>共有の湖で遊ぶマルチプレイのサーフィンゲーム。言葉を入力すると世界が変わる。</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ja/prompts/?w=the-vast-horizon&ref=gh"><b>✨ プロンプトを入手</b></a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://mikenevermiss.github.io/midnight-grid/"><img src="../assets/gifs/293.gif" width="100%" alt="Midnight Grid"></a><br>
 <b><a href="https://mikenevermiss.github.io/midnight-grid/">Midnight Grid</a></b><br>
@@ -858,6 +864,8 @@
 <sub><a href="https://x.com/AIandDesign">@AIandDesign</a> · ♥ 28 · <a href="https://x.com/AIandDesign/status/2122108555356778615">投稿</a></sub><br>
 <sub>ポケモン風の小学生（K-5）向け算数練習・学習ゲーム。MIT でオープンソース、オンラインでもローカルでも遊べる。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://remix.gg/g/hoppy-meadow"><img src="../assets/gifs/226.gif" width="100%" alt="Hoppy Meadow"></a><br>
 <b><a href="https://remix.gg/g/hoppy-meadow">Hoppy Meadow</a></b><br>
@@ -865,8 +873,6 @@
 <sub>シンプルなプラットフォーマーに見えるが、旗竿にたどり着くまでは。</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ja/prompts/?w=hoppy-meadow&ref=gh"><b>✨ プロンプトを入手</b></a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://remix.gg/g/brix-84"><img src="../assets/gifs/230.gif" width="100%" alt="BRIX '84"></a><br>
 <b><a href="https://remix.gg/g/brix-84">BRIX '84</a></b><br>
@@ -880,6 +886,8 @@
 <sub><a href="https://x.com/Pumpnasterr">@Pumpnasterr</a> · ♥ 25 · <a href="https://x.com/Pumpnasterr/status/2124565052766216236">▶ 動画</a></sub><br>
 <sub>ホホジロザメに乗って戦う一人称シューティング。背中から撃ち、噛みつき、銛で敵を仕留め、潜って身を隠せます。ブラウザで遊べます。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/FpdQ81sJs1KiV1a6JCY4jj"><img src="../assets/gifs/188.gif" width="100%" alt="オープンワールドのカート冒険"></a><br>
 <b><a href="https://claude.ai/artifact/FpdQ81sJs1KiV1a6JCY4jj">オープンワールドのカート冒険</a></b><br>
@@ -887,8 +895,6 @@
 <sub>3 時間でワンショット。メインクエストは約 30 分。</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ja/prompts/?w=open-world-kart-adventure&ref=gh"><b>✨ プロンプトを入手</b></a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://www.spawn.co/@babushkaenjoyer/babushka"><img src="../assets/gifs/485.gif" width="100%" alt="Babushka — 凍てつく街の MMO シューター"></a><br>
 <b><a href="https://www.spawn.co/@babushkaenjoyer/babushka">Babushka — 凍てつく街の MMO シューター</a></b><br>
@@ -902,6 +908,8 @@
 <sub>月から地球へジャンプ。ただジャンプするだけ。</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ja/prompts/?w=giant-leap&ref=gh"><b>✨ プロンプトを入手</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://qiaomu.t5t6.com/irondusk-yard-7/"><img src="../assets/gifs/187.gif" width="100%" alt="IRONDUSK — Yard 7"></a><br>
 <b><a href="https://qiaomu.t5t6.com/irondusk-yard-7/">IRONDUSK — Yard 7</a></b><br>
@@ -910,8 +918,6 @@
 <sub><a href="https://qiaomu.t5t6.com/3d/">3D brick breaker</a></sub><br>
 <sub><a href="https://x.com/vista8/status/2120383046239285264">📝 作者公開のプロンプト（無料）</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://cozybakery.vercel.app"><img src="../assets/gifs/231.gif" width="100%" alt="Cozy Bakery"></a><br>
 <b><a href="https://cozybakery.vercel.app">Cozy Bakery</a></b><br>
@@ -926,14 +932,14 @@
 <sub>世界ランキング付きのブラウザドリフトレースゲーム。空のフォルダから 72 時間で制作。</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ja/prompts/?w=nightclub-drift-speed&ref=gh"><b>✨ プロンプトを入手</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://noclipepe.pages.dev/pattinson-verse/"><img src="../assets/gifs/382.gif" width="100%" alt="Pattinson-Verse"></a><br>
 <b><a href="https://noclipepe.pages.dev/pattinson-verse/">Pattinson-Verse</a></b><br>
 <sub><a href="https://x.com/noclipepe">@noclipepe</a> · ♥ 17 · <a href="https://x.com/noclipepe/status/2124204825294295250">▶ 動画</a></sub><br>
 <sub>Robert Pattinson の役柄を 1 本にまとめたアーケード風ベルトスクロールアクション。James Bond、Batman、Hogwarts、Twilight、Dune。GPT-6.2 Astra と Fable 5.2 で制作。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="http://poke-jam.vercel.app"><img src="../assets/gifs/267.gif" width="100%" alt="Poke Dodge"></a><br>
 <b><a href="http://poke-jam.vercel.app">Poke Dodge</a></b><br>
@@ -946,6 +952,8 @@
 <sub><a href="https://x.com/trevin">@trevin</a> · ♥ 15 · <a href="https://x.com/trevin/status/2126817332450427105">▶ 動画</a></sub><br>
 <sub>three.js と Papercraft スキルで作ったペーパークラフト風の紙飛行機ゲーム。Neon と Fable 5.2 で改良を重ねた。PWA としてインストールでき、オフラインでも動く。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://tetriss22.github.io/dead-summer/"><img src="../assets/gifs/433.gif" width="100%" alt="DEAD SUMMER — オープンワールドのゾンビゲーム"></a><br>
 <b><a href="https://tetriss22.github.io/dead-summer/">DEAD SUMMER — オープンワールドのゾンビゲーム</a></b><br>
@@ -953,8 +961,6 @@
 <sub>3 時間で作ったブラウザのゾンビゲーム。ガソリンスタンド、店、薬局、地下鉄、麦畑のあるオープンワールドで、建物に入ると屋根が外れ、昼夜サイクル、電池を食うヘッドランプ、運転できるピックアップもある。初期テスト版。</sub><br>
 <sub><a href="https://github.com/Tetriss22/dead-summer">ソースコード</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://cryptowluha.github.io/summer-rewritten/"><img src="../assets/gifs/463.gif" width="100%" alt="SUMMER, REWRITTEN — ドット絵アニメ風ビジュアルノベル"></a><br>
 <b><a href="https://cryptowluha.github.io/summer-rewritten/">SUMMER, REWRITTEN — ドット絵アニメ風ビジュアルノベル</a></b><br>
@@ -969,6 +975,14 @@
 <sub>Subway Surfers 風のランゲームを Fable 5.2 で作り直してオープンソース化。好きなキャラクター画像をアップロードすれば、そのキャラで遊べる。キャラクターは Viggle PINOC で 1 枚の画像から生成したリグ付きガウシアンスプラット。</sub><br>
 <sub><a href="https://github.com/nanha0130/maple-run-fable">ソースコード</a></sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://meshy.land/s/DBSgC7"><img src="../assets/gifs/502.gif" width="100%" alt="BRICK SIEGE — 3D ブロック要塞破壊ゲーム"></a><br>
+<b><a href="https://meshy.land/s/DBSgC7">BRICK SIEGE — 3D ブロック要塞破壊ゲーム</a></b><br>
+<sub>🆕 · <a href="https://x.com/junchengyan">@junchengyan</a> · ♥ 14 · <a href="https://x.com/junchengyan/status/2130607786925117822">▶ 動画</a></sub><br>
+<sub>Angry Birds のように遊べる 3D ブロック破壊ゲーム。パチンコ、カタパルト、大砲でブロックの要塞を壊し、守備兵を全員倒します。コードは Fable 5.2 と GPT 6 Astra、Meshy Agent プラットフォーム上で制作。ステージのアートはプロシージャル生成です。</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://fighting-game-ignition.saito-931.workers.dev"><img src="../assets/gifs/234.gif" width="100%" alt="IGNITION 格闘ゲーム"></a><br>
 <b><a href="https://fighting-game-ignition.saito-931.workers.dev">IGNITION 格闘ゲーム</a></b><br>
@@ -976,14 +990,14 @@
 <sub>生成されたボイスとサウンド、プレイログとリプレイ付きの 2D 格闘ゲーム。</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ja/prompts/?w=ignition-fighting-game&ref=gh"><b>✨ プロンプトを入手</b></a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://shinygen.ai/godot_html/lighthouse_storm.html"><img src="../assets/gifs/460.gif" width="100%" alt="Last Light — HTMLファイル1つに入った Godot ゲーム"></a><br>
 <b><a href="https://shinygen.ai/godot_html/lighthouse_storm.html">Last Light — HTMLファイル1つに入った Godot ゲーム</a></b><br>
 <sub><a href="https://x.com/davidpwalter">@davidpwalter</a> · ♥ 13 · <a href="https://x.com/davidpwalter/status/2127466185021411421">▶ 動画</a></sub><br>
 <sub>Godot のゲームを1つの HTML ファイルに詰め込んだ作品。WebGPU 描画で WebGL へのフォールバック付き、ダウンロードは約10MB、gdscript はページ内に直接書かれています。約1,300行のファイルを Fable 5.2 が書きました。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://silicon-seduction.vercel.app/"><img src="../assets/gifs/019.gif" width="100%" alt="Silicon Seduction"></a><br>
 <b><a href="https://silicon-seduction.vercel.app/">Silicon Seduction</a></b><br>
@@ -998,8 +1012,6 @@
 <sub>神となって、小さな点たちを光へ導こう。</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ja/prompts/?w=handful-island-god&ref=gh"><b>✨ プロンプトを入手</b></a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://wavedash.com/games/reef-dive"><img src="../assets/gifs/252.gif" width="100%" alt="Reef Dive"></a><br>
 <b><a href="https://wavedash.com/games/reef-dive">Reef Dive</a></b><br>
@@ -1007,6 +1019,8 @@
 <sub>作者が three.js のダイビングゲームを Fable 5.2 に 1 日預け、はるかに大きなゲームのような手触りにしてもらった。</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ja/prompts/?w=reef-dive&ref=gh"><b>✨ プロンプトを入手</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://snowrealm.yivano.com"><img src="../assets/gifs/486.gif" width="100%" alt="Snow Realm — 3D のクリスマスタウン"></a><br>
 <b><a href="https://snowrealm.yivano.com">Snow Realm — 3D のクリスマスタウン</a></b><br>
@@ -1019,14 +1033,14 @@
 <sub><a href="https://x.com/Aashish_Tiwari_">@Aashish_Tiwari_</a> · ♥ 10 · <a href="https://x.com/Aashish_Tiwari_/status/2120963463610880150">▶ 動画</a></sub><br>
 <sub>クレー『城と太陽』やゴッホ『夜のカフェテラス』の街を自転車で駆け抜ける。音楽も Fable 5.2 が作った。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://napolehim.com"><img src="../assets/gifs/360.gif" width="100%" alt="Napoleon x Locke"></a><br>
 <b><a href="https://napolehim.com">Napoleon x Locke</a></b><br>
 <sub><a href="https://x.com/lockeorca">@lockeorca</a> · ♥ 9 · <a href="https://x.com/lockeorca/status/2123044026152890803">▶ 動画</a></sub><br>
 <sub>ナポレオンの翼のある馬に乗って、エジプト、イタリア、パリ、セントヘレナ島を駆け抜ける。王冠を奪い、ロードスターを飛ばし、風船を割ろう。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://room13.srv1903550.hstgr.cloud"><img src="../assets/gifs/367.gif" width="100%" alt="Room 13"></a><br>
 <b><a href="https://room13.srv1903550.hstgr.cloud">Room 13</a></b><br>
@@ -1039,8 +1053,6 @@
 <sub><a href="https://x.com/devteamdrew">@devteamdrew</a> · ♥ 9 · <a href="https://x.com/devteamdrew/status/2128545012103418067">▶ 動画</a></sub><br>
 <sub>毎日 10 の都市と国を地図上にピン留めして、最高 10,000 点。Fable 5.2 で作り、Netlify で公開。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://www.aigameshare.com/games/great-wave-off-kanagawa?play=1&mode=fullscreen"><img src="../assets/gifs/235.gif" width="100%" alt="Great Wave"></a><br>
 <b><a href="https://www.aigameshare.com/games/great-wave-off-kanagawa?play=1&mode=fullscreen">Great Wave</a></b><br>
@@ -1048,6 +1060,8 @@
 <sub>北斎の『神奈川沖浪裏』にサーフィンで飛び込み、風神・雷神の脇を漕ぎ抜けて富士山へ。</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ja/prompts/?w=great-wave&ref=gh"><b>✨ プロンプトを入手</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://bistroschool.app/"><img src="../assets/gifs/375.gif" width="100%" alt="Bistro School"></a><br>
 <b><a href="https://bistroschool.app/">Bistro School</a></b><br>
@@ -1060,8 +1074,6 @@
 <sub><a href="https://x.com/Raynos">@Raynos</a> · ♥ 7 · <a href="https://x.com/Raynos/status/2126017168613466409">▶ 動画</a></sub><br>
 <sub>Fable 5.2がワンショットで作り上げた新作MMO。約18時間、70体のサブエージェント、Fable約60時間とOpus約40時間のエージェント稼働で完成。ブラウザで直接遊べる。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/DLnFodkTwvawCNwurDmSZK?sk=5N6PtC07f1niB7h3I6clZQ"><img src="../assets/gifs/016.gif" width="100%" alt="Roost"></a><br>
 <b><a href="https://claude.ai/artifact/DLnFodkTwvawCNwurDmSZK?sk=5N6PtC07f1niB7h3I6clZQ">Roost</a></b><br>
@@ -1069,6 +1081,8 @@
 <sub>1 回のチャットで作った 3D ダートバイクレース：5 プロンプト、15 分、3 コース、AI のライバル、ニトロ、ハンドル視点。</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ja/prompts/?w=roost&ref=gh"><b>✨ プロンプトを入手</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://jello.sixfingerpunch.com/"><img src="../assets/gifs/345.gif" width="100%" alt="Hello Jello — ドラッグで遊べるゼリー物理"></a><br>
 <b><a href="https://jello.sixfingerpunch.com/">Hello Jello — ドラッグで遊べるゼリー物理</a></b><br>
@@ -1082,8 +1096,6 @@
 <sub>地球から月までのコックピットゲームを 1 プロンプトで：1 時間 18 分、約 $30。3 段階の難易度、ライブ計器、無線の管制、すべての音はコード製。</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ja/prompts/?w=go-for-launch&ref=gh"><b>✨ プロンプトを入手</b></a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/1QGGhB68jMCjjjeeKtKNUo"><img src="../assets/gifs/021.gif" width="100%" alt="4 キャラの格闘ゲーム"></a><br>
 <b><a href="https://claude.ai/artifact/1QGGhB68jMCjjjeeKtKNUo">4 キャラの格闘ゲーム</a></b><br>
@@ -1091,6 +1103,8 @@
 <sub>Fable 5.2 と ElevenLabs MCP で、自ら設計したアナウンサーを含む 39 のボイス・効果音を制作。デスクトップ＋キーボード。</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ja/prompts/?w=four-character-fighting-game&ref=gh"><b>✨ プロンプトを入手</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://infall-game.vercel.app"><img src="../assets/gifs/268.gif" width="100%" alt="INFALL — あなたがブラックホール"></a><br>
 <b><a href="https://infall-game.vercel.app">INFALL — あなたがブラックホール</a></b><br>
