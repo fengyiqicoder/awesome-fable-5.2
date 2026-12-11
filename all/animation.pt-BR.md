@@ -22,7 +22,7 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="https://github.com/trebell16/Deathnote-OP-Fable-5.2"><img src="../assets/gifs/498.gif" width="100%" alt="A abertura de Death Note recriada quadro a quadro só com código"></a><br>
 <b><a href="https://github.com/trebell16/Deathnote-OP-Fable-5.2">A abertura de Death Note recriada quadro a quadro só com código</a></b><br>
-<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 860 · <a href="https://x.com/chetaslua/status/2130932870697165115">▶ Vídeo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 1.3k · <a href="https://x.com/chetaslua/status/2130932870697165115">▶ Vídeo</a></sub><br>
 <sub>A primeira abertura de Death Note, 80 segundos e 4.809 quadros, desenhada inteiramente em Python (Skia, NumPy, SciPy) e compilada com FFmpeg, sem recursos externos. O repositório informa um custo de produção de cerca de $5,000.</sub>
 </td>
 </tr>

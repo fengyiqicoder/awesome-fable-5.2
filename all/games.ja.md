@@ -194,7 +194,7 @@
 <td width="33%" valign="top">
 <a href="https://thaxnay.com/ramayana/"><img src="../assets/gifs/389.gif" width="100%" alt="Ramayana: The Sacred Fires"></a><br>
 <b><a href="https://thaxnay.com/ramayana/">Ramayana: The Sacred Fires</a></b><br>
-<sub><a href="https://x.com/Thaxnay">@Thaxnay</a> · ♥ 982 · <a href="https://x.com/Thaxnay/status/2124574054296219939">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/Thaxnay">@Thaxnay</a> · ♥ 981 · <a href="https://x.com/Thaxnay/status/2124574054296219939">▶ 動画</a></sub><br>
 <sub>ラーマとなって広い谷を旅し、聖仙たちを守り、隠された秘密を探す三人称アクションアドベンチャー。PCでもスマホでもブラウザで遊べます。</sub>
 </td>
 <td width="33%" valign="top">
@@ -215,7 +215,7 @@
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/MXxb36zKgN261ckbGhmNin"><img src="../assets/gifs/002.gif" width="100%" alt="Three Games（Saltline · The Clockmaker's Heart · Tidewright）"></a><br>
 <b><a href="https://claude.ai/artifact/MXxb36zKgN261ckbGhmNin">Three Games（Saltline · The Clockmaker's Heart · Tidewright）</a></b><br>
-<sub><a href="https://x.com/felixrieseberg">@felixrieseberg</a> · ♥ 798 · <a href="https://x.com/vineerpasam/status/2119955306096857145">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/felixrieseberg">@felixrieseberg</a> · ♥ 799 · <a href="https://x.com/vineerpasam/status/2119955306096857145">▶ 動画</a></sub><br>
 <sub>Felix Rieseberg 名義：「すべて Claude Fable 5.2 で作ったゲーム。初稿、人間のフィードバックなし。」公開初日に最も共有されたリンク。</sub><br>
 <sub><a href="https://claude.ai/artifact/6MjtQjf4ee1ZZjEpafaEpa">The Clockmaker's Heart</a> · <a href="https://claude.ai/artifact/JTgyEMn7sn1q2riWrMb7D4">Tidewright</a></sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ja/prompts/?w=three-games-saltline-the-clockmaker-s-heart-tidewright&ref=gh"><b>✨ プロンプトを入手</b></a></sub>
@@ -253,14 +253,14 @@
 <td width="33%" valign="top">
 <a href="https://patch.gg/blendi/patchwork-quilt"><img src="../assets/gifs/190.gif" width="100%" alt="Patchwork Quilt"></a><br>
 <b><a href="https://patch.gg/blendi/patchwork-quilt">Patchwork Quilt</a></b><br>
-<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 669 · <a href="https://x.com/BlendiByl/status/2120746541636047347">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 668 · <a href="https://x.com/BlendiByl/status/2120746541636047347">▶ 動画</a></sub><br>
 <sub>パッチワークでストップモーション風のゲームの一場面。マップ全体がコード。オープンソース。</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ja/prompts/?w=patchwork-quilt&ref=gh"><b>✨ プロンプトを入手</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://kevintngo.github.io/last-lantern/"><img src="../assets/gifs/459.gif" width="100%" alt="The Last Lantern — 90年代アニメ風のタワーディフェンス"></a><br>
 <b><a href="https://kevintngo.github.io/last-lantern/">The Last Lantern — 90年代アニメ風のタワーディフェンス</a></b><br>
-<sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 641 · <a href="https://x.com/kevin_t_ngo/status/2128480691809890782">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 643 · <a href="https://x.com/kevin_t_ngo/status/2128480691809890782">▶ 動画</a></sub><br>
 <sub>90年代のアニメのような見た目のタワーディフェンスゲーム。ブラウザで遊べます。fal と Fable 5.2 で制作し、プロンプトはリポジトリで公開されています。</sub><br>
 <sub><a href="https://github.com/kevintngo/last-lantern">ソースコード</a></sub>
 </td>
@@ -275,13 +275,13 @@
 <td width="33%" valign="top">
 <a href="https://benchmarks.zzz.link/drifting-game/2026-11-30/"><img src="../assets/gifs/449.gif" width="100%" alt="Snowdrift — 高速ドリフトレースゲーム"></a><br>
 <b><a href="https://benchmarks.zzz.link/drifting-game/2026-11-30/">Snowdrift — 高速ドリフトレースゲーム</a></b><br>
-<sub><a href="https://x.com/ExponentLabs_">@ExponentLabs_</a> · ♥ 558 · <a href="https://x.com/ExponentLabs_/status/2127326828301894088">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/ExponentLabs_">@ExponentLabs_</a> · ♥ 559 · <a href="https://x.com/ExponentLabs_/status/2127326828301894088">▶ 動画</a></sub><br>
 <sub>雪のコースを高速で走りドリフトするレースゲーム。PC でもスマホのブラウザでも遊べます。Claude Code と Fable 5.2 で制作。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://xikhar.github.io/blight"><img src="../assets/gifs/490.gif" width="100%" alt="BLIGHT — ソウルライクのボス戦デモ"></a><br>
 <b><a href="https://xikhar.github.io/blight">BLIGHT — ソウルライクのボス戦デモ</a></b><br>
-<sub>🆕 · <a href="https://x.com/xikhar">@xikhar</a> · ♥ 521 · <a href="https://x.com/xikhar/status/2130128573747036616">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/xikhar">@xikhar</a> · ♥ 524 · <a href="https://x.com/xikhar/status/2130128573747036616">▶ 動画</a></sub><br>
 <sub>ブラウザ上で Three.js で動くソウルライクのアクションデモ。アセットは fal 上の Tripo H3.5 などのモデルで生成し、キャラクターのリギングとアニメーションは Fable 5.2 が Blender で行った。</sub>
 </td>
 <td width="33%" valign="top">
@@ -296,13 +296,13 @@
 <td width="33%" valign="top">
 <a href="https://kengoworks.itch.io/dawnlings"><img src="../assets/gifs/344.gif" width="100%" alt="Dawnlings — 谷を傾けて、ぷにぷにを転がす"></a><br>
 <b><a href="https://kengoworks.itch.io/dawnlings">Dawnlings — 谷を傾けて、ぷにぷにを転がす</a></b><br>
-<sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 489 · <a href="https://x.com/kevin_t_ngo/status/2122969346935017497">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 488 · <a href="https://x.com/kevin_t_ngo/status/2122969346935017497">▶ 動画</a></sub><br>
 <sub>LocoRoco にインスパイアされたブラウザゲーム。大地を傾けて眠たげなぷにぷにを転がし、分裂・合体させながら谷を色鮮やかに目覚めさせる。効果音とコンセプトアートは fal で生成。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://tesana.com/game/getting-there"><img src="../assets/gifs/442.gif" width="100%" alt="Getting There — 子どもと犬と長い帰り道の絵本ゲーム"></a><br>
 <b><a href="https://tesana.com/game/getting-there">Getting There — 子どもと犬と長い帰り道の絵本ゲーム</a></b><br>
-<sub><a href="https://x.com/Rubzem">@Rubzem</a> · ♥ 484 · <a href="https://x.com/Rubzem/status/2127489547328233732">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/Rubzem">@Rubzem</a> · ♥ 482 · <a href="https://x.com/Rubzem/status/2127489547328233732">▶ 動画</a></sub><br>
 <sub>手描き風の穏やかな 2D ゲーム。ゼロから 5 時間で制作。新しい 11 章にはマチュピチュ、タージ・マハル、万里の長城、ピラミッド、リオ、蝶の森、クリスマスマーケットなどが登場。見えるもの聞こえるものはすべて AI 製。</sub>
 </td>
 <td width="33%" valign="top">
@@ -409,27 +409,27 @@
 <sub><a href="https://fablelist.000ooo.ooo/ja/prompts/?w=worm-rider&ref=gh"><b>✨ プロンプトを入手</b></a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://kevintngo.github.io/pocketling2/"><img src="../assets/gifs/497.gif" width="100%" alt="Pocketling 2 — カスタマイズできるポケットペット"></a><br>
+<b><a href="https://kevintngo.github.io/pocketling2/">Pocketling 2 — カスタマイズできるポケットペット</a></b><br>
+<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 255 · <a href="https://x.com/kevin_t_ngo/status/2130424840687636499">▶ 動画</a></sub><br>
+<sub>ワイドなピクセル画面、12 個のアクションボタン、チャームチェーンを備えた、カスタマイズできるポケットペット。fal、Fable 5.2、three.js で制作、オープンソース。</sub><br>
+<sub><a href="https://github.com/kevintngo/pocketling2">ソースコード</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://sanwan.ai/games/xingyun-moba/"><img src="../assets/gifs/256.gif" width="100%" alt="Starfall — ブラウザ MOBA"></a><br>
 <b><a href="https://sanwan.ai/games/xingyun-moba/">Starfall — ブラウザ MOBA</a></b><br>
 <sub><a href="https://x.com/FuSheng_0306">@FuSheng_0306</a> · ♥ 251 · <a href="https://x.com/FuSheng_0306/status/2121237878097207583">▶ 動画</a></sub><br>
 <sub>1 つのプロンプト、約 20 時間の Fable 5.2：5 人のヒーロー、人間プレイヤー 1 人と NPC。</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ja/prompts/?w=starfall-a-browser-moba&ref=gh"><b>✨ プロンプトを入手</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://maad-maxxing.vercel.app/"><img src="../assets/gifs/199.gif" width="100%" alt="MAAD MAXXING"></a><br>
 <b><a href="https://maad-maxxing.vercel.app/">MAAD MAXXING</a></b><br>
 <sub><a href="https://x.com/Andrew_Blumson">@Andrew_Blumson</a> · ♥ 250 · <a href="https://x.com/Andrew_Blumson/status/2120599812512833557">▶ 動画</a></sub><br>
 <sub>100% コード、アセットなし。最初の 3 ステージが遊べる。音声は ElevenLabs。</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ja/prompts/?w=maad-maxxing&ref=gh"><b>✨ プロンプトを入手</b></a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://kevintngo.github.io/pocketling2/"><img src="../assets/gifs/497.gif" width="100%" alt="Pocketling 2 — カスタマイズできるポケットペット"></a><br>
-<b><a href="https://kevintngo.github.io/pocketling2/">Pocketling 2 — カスタマイズできるポケットペット</a></b><br>
-<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 248 · <a href="https://x.com/kevin_t_ngo/status/2130424840687636499">▶ 動画</a></sub><br>
-<sub>ワイドなピクセル画面、12 個のアクションボタン、チャームチェーンを備えた、カスタマイズできるポケットペット。fal、Fable 5.2、three.js で制作、オープンソース。</sub><br>
-<sub><a href="https://github.com/kevintngo/pocketling2">ソースコード</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://frontier.every.to/experiments/first-crush"><img src="../assets/gifs/133.gif" width="100%" alt="First Crush"></a><br>
@@ -456,7 +456,7 @@
 <td width="33%" valign="top">
 <a href="https://kevintngo.github.io/pocketling/"><img src="../assets/gifs/496.gif" width="100%" alt="Pocketling — たまごっち風のバーチャルペット"></a><br>
 <b><a href="https://kevintngo.github.io/pocketling/">Pocketling — たまごっち風のバーチャルペット</a></b><br>
-<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 177 · <a href="https://x.com/kevin_t_ngo/status/2130233460816248933">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 179 · <a href="https://x.com/kevin_t_ngo/status/2130233460816248933">▶ 動画</a></sub><br>
 <sub>ブラウザでそのまま育てられる、たまごっち風のペット。Fable 5.2 と three.js で制作、オープンソース。</sub><br>
 <sub><a href="https://github.com/kevintngo/pocketling">ソースコード</a></sub>
 </td>
@@ -539,7 +539,7 @@
 <td width="33%" valign="top">
 <a href="https://kevintngo.github.io/ashgate/"><img src="../assets/gifs/493.gif" width="100%" alt="Ashgate — SFターン制RPG"></a><br>
 <b><a href="https://kevintngo.github.io/ashgate/">Ashgate — SFターン制RPG</a></b><br>
-<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 127 · <a href="https://x.com/kevin_t_ngo/status/2130441103069634673">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 135 · <a href="https://x.com/kevin_t_ngo/status/2130441103069634673">▶ 動画</a></sub><br>
 <sub>ブラウザで遊べるSFターン制RPG。fal と Fable 5.2 で制作。</sub>
 </td>
 <td width="33%" valign="top">
@@ -606,7 +606,7 @@
 <td width="33%" valign="top">
 <a href="http://drift.harma.cc/en"><img src="../assets/gifs/363.gif" width="100%" alt="DRIFT: Veresk-9"></a><br>
 <b><a href="http://drift.harma.cc/en">DRIFT: Veresk-9</a></b><br>
-<sub><a href="https://x.com/Rencrypta">@Rencrypta</a> · ♥ 78 · <a href="https://x.com/Rencrypta/status/2123527249064321465">投稿</a></sub><br>
+<sub><a href="https://x.com/Rencrypta">@Rencrypta</a> · ♥ 79 · <a href="https://x.com/Rencrypta/status/2123527249064321465">投稿</a></sub><br>
 <sub>ブラウザで遊べる一人称 3D 宇宙パズルゲーム。小惑星帯の死んだ採掘ステーションへ飛んでビーコンを止めるはずが、乗組員は避難していなかった。</sub>
 </td>
 <td width="33%" valign="top">
@@ -648,7 +648,7 @@
 <td width="33%" valign="top">
 <a href="https://tests.jazii.dev/tests/fable-5-2-leonida-springs/"><img src="../assets/gifs/491.gif" width="100%" alt="Leonida Springs — GTA 風のボートゲーム"></a><br>
 <b><a href="https://tests.jazii.dev/tests/fable-5-2-leonida-springs/">Leonida Springs — GTA 風のボートゲーム</a></b><br>
-<sub>🆕 · <a href="https://x.com/notjazii">@notjazii</a> · ♥ 66 · <a href="https://x.com/notjazii/status/2130291304059797834">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/notjazii">@notjazii</a> · ♥ 66 · <a href="https://x.com/notjazii/status/2130291304059797834">▶ 動画</a></sub><br>
 <sub>1 日で作られた GTA 風のボートゲーム。Fable 5.2 が 3D モデルに Tripo、アニメーションに Blender、レンダリングに Three.js を使った。</sub><br>
 <sub><a href="https://github.com/ItsJazii/Leonida-Springs">ソースコード</a></sub>
 </td>
@@ -677,7 +677,7 @@
 <td width="33%" valign="top">
 <a href="https://www.spawn.co/@abbidabbi/skein"><img src="../assets/gifs/488.gif" width="100%" alt="SKEIN — ブラウザで遊べるアクション戦闘のミニMMO"></a><br>
 <b><a href="https://www.spawn.co/@abbidabbi/skein">SKEIN — ブラウザで遊べるアクション戦闘のミニMMO</a></b><br>
-<sub>🆕 · <a href="https://x.com/Pumpnasterr">@Pumpnasterr</a> · ♥ 62 · <a href="https://x.com/Pumpnasterr/status/2130134186958668208">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/Pumpnasterr">@Pumpnasterr</a> · ♥ 62 · <a href="https://x.com/Pumpnasterr/status/2130134186958668208">▶ 動画</a></sub><br>
 <sub>Spawn 7 と Fable 5.2 で毎日10時間かけて制作。500以上の装備パーツ、コンボ戦闘、作者自ら書いたクエスト、壊れた世界を奪い合う2つの種族。アーリーアクセス公開中。</sub>
 </td>
 <td width="33%" valign="top">
@@ -892,7 +892,7 @@
 <td width="33%" valign="top">
 <a href="https://www.spawn.co/@babushkaenjoyer/babushka"><img src="../assets/gifs/485.gif" width="100%" alt="Babushka — 凍てつく街の MMO シューター"></a><br>
 <b><a href="https://www.spawn.co/@babushkaenjoyer/babushka">Babushka — 凍てつく街の MMO シューター</a></b><br>
-<sub>🆕 · <a href="https://x.com/BabushkaEnjoyer">@BabushkaEnjoyer</a> · ♥ 22 · <a href="https://x.com/BabushkaEnjoyer/status/2129846068888179027">投稿</a></sub><br>
+<sub><a href="https://x.com/BabushkaEnjoyer">@BabushkaEnjoyer</a> · ♥ 22 · <a href="https://x.com/BabushkaEnjoyer/status/2129846068888179027">投稿</a></sub><br>
 <sub>作者はこの世界を舞台に長編小説を何本も書いており、いま Claude Fable 5.2 を使って Spawn 上で作っている。地下鉄に乗り、自転車を盗み、クエストを受け、Black Wolves が来たら逃げろ。</sub>
 </td>
 <td width="33%" valign="top">
@@ -1010,7 +1010,7 @@
 <td width="33%" valign="top">
 <a href="https://snowrealm.yivano.com"><img src="../assets/gifs/486.gif" width="100%" alt="Snow Realm — 3D のクリスマスタウン"></a><br>
 <b><a href="https://snowrealm.yivano.com">Snow Realm — 3D のクリスマスタウン</a></b><br>
-<sub>🆕 · <a href="https://x.com/yanchuanlab">@yanchuanlab</a> · ♥ 11 · <a href="https://x.com/yanchuanlab/status/2129932310640574687">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/yanchuanlab">@yanchuanlab</a> · ♥ 11 · <a href="https://x.com/yanchuanlab/status/2129932310640574687">▶ 動画</a></sub><br>
 <sub>オーロラの下、トナカイのそりで雪の谷を飛び、花火ショーを眺め、願いごとを花火にして友だちに送れる。Fable 5.2 と Gemini Neon で12日かけて制作。</sub>
 </td>
 <td width="33%" valign="top">

@@ -194,7 +194,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://thaxnay.com/ramayana/"><img src="../assets/gifs/389.gif" width="100%" alt="Ramayana: The Sacred Fires"></a><br>
 <b><a href="https://thaxnay.com/ramayana/">Ramayana: The Sacred Fires</a></b><br>
-<sub><a href="https://x.com/Thaxnay">@Thaxnay</a> · ♥ 982 · <a href="https://x.com/Thaxnay/status/2124574054296219939">▶ Video</a></sub><br>
+<sub><a href="https://x.com/Thaxnay">@Thaxnay</a> · ♥ 981 · <a href="https://x.com/Thaxnay/status/2124574054296219939">▶ Video</a></sub><br>
 <sub>Aventura de acción en tercera persona en la que juegas como Rama: cruzas un valle abierto, proteges a los sabios y descubres secretos. Funciona en el navegador, en ordenador y en móvil.</sub>
 </td>
 <td width="33%" valign="top">
@@ -215,7 +215,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/MXxb36zKgN261ckbGhmNin"><img src="../assets/gifs/002.gif" width="100%" alt="Three Games (Saltline · The Clockmaker's Heart · Tidewright)"></a><br>
 <b><a href="https://claude.ai/artifact/MXxb36zKgN261ckbGhmNin">Three Games (Saltline · The Clockmaker's Heart · Tidewright)</a></b><br>
-<sub><a href="https://x.com/felixrieseberg">@felixrieseberg</a> · ♥ 798 · <a href="https://x.com/vineerpasam/status/2119955306096857145">▶ Video</a></sub><br>
+<sub><a href="https://x.com/felixrieseberg">@felixrieseberg</a> · ♥ 799 · <a href="https://x.com/vineerpasam/status/2119955306096857145">▶ Video</a></sub><br>
 <sub>Firmado por Felix Rieseberg: "Todos los juegos hechos con Claude Fable 5.2. Primeros borradores, sin feedback humano." El enlace más compartido del día del lanzamiento.</sub><br>
 <sub><a href="https://claude.ai/artifact/6MjtQjf4ee1ZZjEpafaEpa">The Clockmaker's Heart</a> · <a href="https://claude.ai/artifact/JTgyEMn7sn1q2riWrMb7D4">Tidewright</a></sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/es/prompts/?w=three-games-saltline-the-clockmaker-s-heart-tidewright&ref=gh"><b>✨ Consigue el prompt</b></a></sub>
@@ -253,14 +253,14 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://patch.gg/blendi/patchwork-quilt"><img src="../assets/gifs/190.gif" width="100%" alt="Patchwork Quilt"></a><br>
 <b><a href="https://patch.gg/blendi/patchwork-quilt">Patchwork Quilt</a></b><br>
-<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 669 · <a href="https://x.com/BlendiByl/status/2120746541636047347">▶ Video</a></sub><br>
+<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 668 · <a href="https://x.com/BlendiByl/status/2120746541636047347">▶ Video</a></sub><br>
 <sub>Un fragmento de juego estilo patchwork y stop-motion. Todo el mapa es código. Código abierto.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/es/prompts/?w=patchwork-quilt&ref=gh"><b>✨ Consigue el prompt</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://kevintngo.github.io/last-lantern/"><img src="../assets/gifs/459.gif" width="100%" alt="The Last Lantern — un tower defense con estilo de dibujos de los 90"></a><br>
 <b><a href="https://kevintngo.github.io/last-lantern/">The Last Lantern — un tower defense con estilo de dibujos de los 90</a></b><br>
-<sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 641 · <a href="https://x.com/kevin_t_ngo/status/2128480691809890782">▶ Video</a></sub><br>
+<sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 643 · <a href="https://x.com/kevin_t_ngo/status/2128480691809890782">▶ Video</a></sub><br>
 <sub>Un juego de tower defense que parece una caricatura de los 90, jugable en el navegador. Hecho con fal y Fable 5.2; el prompt está publicado en el repositorio.</sub><br>
 <sub><a href="https://github.com/kevintngo/last-lantern">Código fuente</a></sub>
 </td>
@@ -275,13 +275,13 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://benchmarks.zzz.link/drifting-game/2026-11-30/"><img src="../assets/gifs/449.gif" width="100%" alt="Snowdrift — un juego de carreras y derrapes a toda velocidad"></a><br>
 <b><a href="https://benchmarks.zzz.link/drifting-game/2026-11-30/">Snowdrift — un juego de carreras y derrapes a toda velocidad</a></b><br>
-<sub><a href="https://x.com/ExponentLabs_">@ExponentLabs_</a> · ♥ 558 · <a href="https://x.com/ExponentLabs_/status/2127326828301894088">▶ Video</a></sub><br>
+<sub><a href="https://x.com/ExponentLabs_">@ExponentLabs_</a> · ♥ 559 · <a href="https://x.com/ExponentLabs_/status/2127326828301894088">▶ Video</a></sub><br>
 <sub>Un juego de carreras y derrapes a alta velocidad en pistas nevadas que funciona en navegadores de escritorio y móvil. Hecho con Claude Code y Fable 5.2.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://xikhar.github.io/blight"><img src="../assets/gifs/490.gif" width="100%" alt="BLIGHT — demo de combate contra un jefe estilo soulslike"></a><br>
 <b><a href="https://xikhar.github.io/blight">BLIGHT — demo de combate contra un jefe estilo soulslike</a></b><br>
-<sub>🆕 · <a href="https://x.com/xikhar">@xikhar</a> · ♥ 521 · <a href="https://x.com/xikhar/status/2130128573747036616">▶ Video</a></sub><br>
+<sub><a href="https://x.com/xikhar">@xikhar</a> · ♥ 524 · <a href="https://x.com/xikhar/status/2130128573747036616">▶ Video</a></sub><br>
 <sub>Una demo de acción soulslike que corre en el navegador con Three.js. Los assets salieron de Tripo H3.5 y otros modelos en fal, y Fable 5.2 hizo el rigging y la animación de los personajes en Blender.</sub>
 </td>
 <td width="33%" valign="top">
@@ -296,13 +296,13 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://kengoworks.itch.io/dawnlings"><img src="../assets/gifs/344.gif" width="100%" alt="Dawnlings — inclina el valle y haz rodar a las bolitas"></a><br>
 <b><a href="https://kengoworks.itch.io/dawnlings">Dawnlings — inclina el valle y haz rodar a las bolitas</a></b><br>
-<sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 489 · <a href="https://x.com/kevin_t_ngo/status/2122969346935017497">▶ Video</a></sub><br>
+<sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 488 · <a href="https://x.com/kevin_t_ngo/status/2122969346935017497">▶ Video</a></sub><br>
 <sub>Un juego de navegador inspirado en LocoRoco: inclinas el terreno para que unas bolitas dormilonas rueden, se dividan y se unan, despertando el valle a todo color. Los efectos de sonido y el arte conceptual se generaron en fal.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://tesana.com/game/getting-there"><img src="../assets/gifs/442.gif" width="100%" alt="Getting There — un juego de cuento sobre un niño, un perro y un largo camino a casa"></a><br>
 <b><a href="https://tesana.com/game/getting-there">Getting There — un juego de cuento sobre un niño, un perro y un largo camino a casa</a></b><br>
-<sub><a href="https://x.com/Rubzem">@Rubzem</a> · ♥ 484 · <a href="https://x.com/Rubzem/status/2127489547328233732">▶ Video</a></sub><br>
+<sub><a href="https://x.com/Rubzem">@Rubzem</a> · ♥ 482 · <a href="https://x.com/Rubzem/status/2127489547328233732">▶ Video</a></sub><br>
 <sub>Un juego 2D tranquilo con aire de pintado a mano, hecho desde cero en 5 horas. Los 11 capítulos nuevos incluyen Machu Picchu, el Taj Mahal, la Gran Muralla, las pirámides, Río, un bosque de mariposas y un mercado navideño. Todo lo que ves y oyes se hizo con IA.</sub>
 </td>
 <td width="33%" valign="top">
@@ -409,27 +409,27 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <sub><a href="https://fablelist.000ooo.ooo/es/prompts/?w=worm-rider&ref=gh"><b>✨ Consigue el prompt</b></a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://kevintngo.github.io/pocketling2/"><img src="../assets/gifs/497.gif" width="100%" alt="Pocketling 2 — una mascota de bolsillo personalizable"></a><br>
+<b><a href="https://kevintngo.github.io/pocketling2/">Pocketling 2 — una mascota de bolsillo personalizable</a></b><br>
+<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 255 · <a href="https://x.com/kevin_t_ngo/status/2130424840687636499">▶ Video</a></sub><br>
+<sub>Una mascota de bolsillo personalizable con pantalla ancha de píxeles, doce botones de acción y una cadena de dijes. Hecha con fal, Fable 5.2 y three.js, de código abierto.</sub><br>
+<sub><a href="https://github.com/kevintngo/pocketling2">Código fuente</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://sanwan.ai/games/xingyun-moba/"><img src="../assets/gifs/256.gif" width="100%" alt="Starfall — un MOBA en el navegador"></a><br>
 <b><a href="https://sanwan.ai/games/xingyun-moba/">Starfall — un MOBA en el navegador</a></b><br>
 <sub><a href="https://x.com/FuSheng_0306">@FuSheng_0306</a> · ♥ 251 · <a href="https://x.com/FuSheng_0306/status/2121237878097207583">▶ Video</a></sub><br>
 <sub>Un prompt, unas 20 horas de Fable 5.2: cinco héroes, un jugador humano y NPCs.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/es/prompts/?w=starfall-a-browser-moba&ref=gh"><b>✨ Consigue el prompt</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://maad-maxxing.vercel.app/"><img src="../assets/gifs/199.gif" width="100%" alt="MAAD MAXXING"></a><br>
 <b><a href="https://maad-maxxing.vercel.app/">MAAD MAXXING</a></b><br>
 <sub><a href="https://x.com/Andrew_Blumson">@Andrew_Blumson</a> · ♥ 250 · <a href="https://x.com/Andrew_Blumson/status/2120599812512833557">▶ Video</a></sub><br>
 <sub>100% código, sin recursos. Las primeras 3 etapas son jugables; audio de ElevenLabs.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/es/prompts/?w=maad-maxxing&ref=gh"><b>✨ Consigue el prompt</b></a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://kevintngo.github.io/pocketling2/"><img src="../assets/gifs/497.gif" width="100%" alt="Pocketling 2 — una mascota de bolsillo personalizable"></a><br>
-<b><a href="https://kevintngo.github.io/pocketling2/">Pocketling 2 — una mascota de bolsillo personalizable</a></b><br>
-<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 248 · <a href="https://x.com/kevin_t_ngo/status/2130424840687636499">▶ Video</a></sub><br>
-<sub>Una mascota de bolsillo personalizable con pantalla ancha de píxeles, doce botones de acción y una cadena de dijes. Hecha con fal, Fable 5.2 y three.js, de código abierto.</sub><br>
-<sub><a href="https://github.com/kevintngo/pocketling2">Código fuente</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://frontier.every.to/experiments/first-crush"><img src="../assets/gifs/133.gif" width="100%" alt="First Crush"></a><br>
@@ -456,7 +456,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://kevintngo.github.io/pocketling/"><img src="../assets/gifs/496.gif" width="100%" alt="Pocketling — una mascota virtual inspirada en Tamagotchi"></a><br>
 <b><a href="https://kevintngo.github.io/pocketling/">Pocketling — una mascota virtual inspirada en Tamagotchi</a></b><br>
-<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 177 · <a href="https://x.com/kevin_t_ngo/status/2130233460816248933">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 179 · <a href="https://x.com/kevin_t_ngo/status/2130233460816248933">▶ Video</a></sub><br>
 <sub>Una mascota inspirada en Tamagotchi que cuidas directamente en el navegador. Hecha con Fable 5.2 y three.js, de código abierto.</sub><br>
 <sub><a href="https://github.com/kevintngo/pocketling">Código fuente</a></sub>
 </td>
@@ -539,7 +539,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://kevintngo.github.io/ashgate/"><img src="../assets/gifs/493.gif" width="100%" alt="Ashgate — un RPG por turnos de ciencia ficción"></a><br>
 <b><a href="https://kevintngo.github.io/ashgate/">Ashgate — un RPG por turnos de ciencia ficción</a></b><br>
-<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 127 · <a href="https://x.com/kevin_t_ngo/status/2130441103069634673">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 135 · <a href="https://x.com/kevin_t_ngo/status/2130441103069634673">▶ Video</a></sub><br>
 <sub>Un RPG por turnos de ciencia ficción que se juega en el navegador, hecho con fal y Fable 5.2.</sub>
 </td>
 <td width="33%" valign="top">
@@ -606,7 +606,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="http://drift.harma.cc/en"><img src="../assets/gifs/363.gif" width="100%" alt="DRIFT: Veresk-9"></a><br>
 <b><a href="http://drift.harma.cc/en">DRIFT: Veresk-9</a></b><br>
-<sub><a href="https://x.com/Rencrypta">@Rencrypta</a> · ♥ 78 · <a href="https://x.com/Rencrypta/status/2123527249064321465">Publicación</a></sub><br>
+<sub><a href="https://x.com/Rencrypta">@Rencrypta</a> · ♥ 79 · <a href="https://x.com/Rencrypta/status/2123527249064321465">Publicación</a></sub><br>
 <sub>Un juego de puzles espacial en 3D y primera persona para el navegador. Vuela a una estación minera muerta en el cinturón de asteroides para apagar su baliza y descubre que la tripulación nunca evacuó.</sub>
 </td>
 <td width="33%" valign="top">
@@ -648,7 +648,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://tests.jazii.dev/tests/fable-5-2-leonida-springs/"><img src="../assets/gifs/491.gif" width="100%" alt="Leonida Springs — un juego de lanchas al estilo GTA"></a><br>
 <b><a href="https://tests.jazii.dev/tests/fable-5-2-leonida-springs/">Leonida Springs — un juego de lanchas al estilo GTA</a></b><br>
-<sub>🆕 · <a href="https://x.com/notjazii">@notjazii</a> · ♥ 66 · <a href="https://x.com/notjazii/status/2130291304059797834">▶ Video</a></sub><br>
+<sub><a href="https://x.com/notjazii">@notjazii</a> · ♥ 66 · <a href="https://x.com/notjazii/status/2130291304059797834">▶ Video</a></sub><br>
 <sub>Un juego de lanchas al estilo GTA hecho en un día. Fable 5.2 usó Tripo para los modelos 3D, Blender para las animaciones y Three.js para el renderizado.</sub><br>
 <sub><a href="https://github.com/ItsJazii/Leonida-Springs">Código fuente</a></sub>
 </td>
@@ -677,7 +677,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://www.spawn.co/@abbidabbi/skein"><img src="../assets/gifs/488.gif" width="100%" alt="SKEIN — un micro-MMO de combate de acción en el navegador"></a><br>
 <b><a href="https://www.spawn.co/@abbidabbi/skein">SKEIN — un micro-MMO de combate de acción en el navegador</a></b><br>
-<sub>🆕 · <a href="https://x.com/Pumpnasterr">@Pumpnasterr</a> · ♥ 62 · <a href="https://x.com/Pumpnasterr/status/2130134186958668208">▶ Video</a></sub><br>
+<sub><a href="https://x.com/Pumpnasterr">@Pumpnasterr</a> · ♥ 62 · <a href="https://x.com/Pumpnasterr/status/2130134186958668208">▶ Video</a></sub><br>
 <sub>Hecho en Spawn 7 con Fable 5.2, diez horas al día: más de 500 piezas de equipo modular, combate con combos, misiones escritas a mano y dos razas que luchan por un mundo roto. Ya en acceso anticipado.</sub>
 </td>
 <td width="33%" valign="top">
@@ -892,7 +892,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://www.spawn.co/@babushkaenjoyer/babushka"><img src="../assets/gifs/485.gif" width="100%" alt="Babushka — un shooter MMO en una ciudad helada"></a><br>
 <b><a href="https://www.spawn.co/@babushkaenjoyer/babushka">Babushka — un shooter MMO en una ciudad helada</a></b><br>
-<sub>🆕 · <a href="https://x.com/BabushkaEnjoyer">@BabushkaEnjoyer</a> · ♥ 22 · <a href="https://x.com/BabushkaEnjoyer/status/2129846068888179027">Publicación</a></sub><br>
+<sub><a href="https://x.com/BabushkaEnjoyer">@BabushkaEnjoyer</a> · ♥ 22 · <a href="https://x.com/BabushkaEnjoyer/status/2129846068888179027">Publicación</a></sub><br>
 <sub>El autor escribió novelas enteras ambientadas en este mundo y ahora lo construye en Spawn con Claude Fable 5.2: sube al metro, roba una bici, acepta misiones y corre cuando lleguen los Black Wolves.</sub>
 </td>
 <td width="33%" valign="top">
@@ -1010,7 +1010,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://snowrealm.yivano.com"><img src="../assets/gifs/486.gif" width="100%" alt="Snow Realm — un pueblo navideño en 3D"></a><br>
 <b><a href="https://snowrealm.yivano.com">Snow Realm — un pueblo navideño en 3D</a></b><br>
-<sub>🆕 · <a href="https://x.com/yanchuanlab">@yanchuanlab</a> · ♥ 11 · <a href="https://x.com/yanchuanlab/status/2129932310640574687">▶ Video</a></sub><br>
+<sub><a href="https://x.com/yanchuanlab">@yanchuanlab</a> · ♥ 11 · <a href="https://x.com/yanchuanlab/status/2129932310640574687">▶ Video</a></sub><br>
 <sub>Vuela en un trineo de renos por un valle nevado bajo la aurora, mira un espectáculo de fuegos artificiales y envía un deseo en forma de fuegos artificiales a un amigo. Hecho en 12 días con Fable 5.2 y Gemini Neon.</sub>
 </td>
 <td width="33%" valign="top">

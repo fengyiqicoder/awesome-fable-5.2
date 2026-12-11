@@ -22,7 +22,7 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://github.com/trebell16/Deathnote-OP-Fable-5.2"><img src="../assets/gifs/498.gif" width="100%" alt="Das Death Note-Opening, Bild für Bild nur mit Code nachgebaut"></a><br>
 <b><a href="https://github.com/trebell16/Deathnote-OP-Fable-5.2">Das Death Note-Opening, Bild für Bild nur mit Code nachgebaut</a></b><br>
-<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 860 · <a href="https://x.com/chetaslua/status/2130932870697165115">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 1.3k · <a href="https://x.com/chetaslua/status/2130932870697165115">▶ Video</a></sub><br>
 <sub>Das erste Death Note-Opening, 80 Sekunden und 4.809 Bilder, komplett in Python (Skia, NumPy, SciPy) gezeichnet und mit FFmpeg zusammengesetzt, ohne externe Assets. Im Repository werden Produktionskosten von rund $5,000 genannt.</sub>
 </td>
 </tr>

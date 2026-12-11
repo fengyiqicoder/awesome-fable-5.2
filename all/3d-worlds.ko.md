@@ -9,7 +9,7 @@
 <td width="33%" valign="top">
 <a href="https://www.spawn.co/@j/orrow"><img src="../assets/gifs/466.gif" width="100%" alt="Orrow — Agent 1,600개가 일주일 만에 만든 오픈 월드"></a><br>
 <b><a href="https://www.spawn.co/@j/orrow">Orrow — Agent 1,600개가 일주일 만에 만든 오픈 월드</a></b><br>
-<sub><a href="https://x.com/jsnnsa">@jsnnsa</a> · ♥ 7.2k · <a href="https://x.com/jsnnsa/status/2128957518655180985">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/jsnnsa">@jsnnsa</a> · ♥ 7.1k · <a href="https://x.com/jsnnsa/status/2128957518655180985">▶ 영상</a></sub><br>
 <sub>1,600개가 넘는 Fable 5.2 Agent가 일주일 만에 만든 거대한 브라우저 세계. 모든 에셋이 코드로 만들어졌고, 저마다 이야기가 있는 장소가 수백 곳이라 다 보려면 수십 시간이 걸리지만 몇 초 만에 로딩됩니다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -60,7 +60,7 @@
 <td width="33%" valign="top">
 <a href="https://fable-rome.surge.sh/"><img src="../assets/gifs/136.gif" width="100%" alt="Rome, AD 320"></a><br>
 <b><a href="https://fable-rome.surge.sh/">Rome, AD 320</a></b><br>
-<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 975 · <a href="https://x.com/petergostev/status/2120167560700383572">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 974 · <a href="https://x.com/petergostev/status/2120167560700383572">▶ 영상</a></sub><br>
 <sub>프롬프트 하나, Fable 5.2 (Max)가 밤새 실행, $2,618.</sub><br>
 <sub><a href="https://x.com/petergostev/status/2120167560700383572">📝 제작자 공개 프롬프트 (무료)</a></sub>
 </td>
@@ -82,7 +82,7 @@
 <td width="33%" valign="top">
 <a href="http://exponential.scottsun.io"><img src="../assets/gifs/422.gif" width="100%" alt="Exponential — 브라우저에서 즐기는 1인칭 우주선"></a><br>
 <b><a href="http://exponential.scottsun.io">Exponential — 브라우저에서 즐기는 1인칭 우주선</a></b><br>
-<sub><a href="https://x.com/scottstts">@scottstts</a> · ♥ 808 · <a href="https://x.com/scottstts/status/2126411782411427883">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/scottstts">@scottstts</a> · ♥ 807 · <a href="https://x.com/scottstts/status/2126411782411427883">▶ 영상</a></sub><br>
 <sub>Fable 5.2 가 토대를 잡고 neon 으로 계속 다듬은 1인칭 3D 우주선 경험. WebGPU, 물리 기반 조명, 공간 음향으로 제작되어 완전한 사실적 우주선을 안팎으로 탐험할 수 있다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -96,7 +96,7 @@
 <td width="33%" valign="top">
 <a href="https://patch.gg/play/blendi/the-blue-hour"><img src="../assets/gifs/387.gif" width="100%" alt="The Blue Hour — 아르데코풍 밤의 도시"></a><br>
 <b><a href="https://patch.gg/play/blendi/the-blue-hour">The Blue Hour — 아르데코풍 밤의 도시</a></b><br>
-<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 664 · <a href="https://x.com/BlendiByl/status/2124439671006748853">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 663 · <a href="https://x.com/BlendiByl/status/2124439671006748853">▶ 영상</a></sub><br>
 <sub>애니메이션 '배트맨' 시리즈의 아르데코 스타일을 살린 3D 장면으로, 전부 코드로 그렸습니다. 오픈 소스.</sub>
 </td>
 <td width="33%" valign="top">
@@ -146,16 +146,16 @@
 <sub><a href="https://fablelist.000ooo.ooo/ko/prompts/?w=the-garden&ref=gh"><b>✨ 프롬프트 받기</b></a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://opengame.io/@ball-zee/a-journey"><img src="../assets/gifs/441.gif" width="100%" alt="A Journey — 오닐 실린더 안에서 서핑하는 세계"></a><br>
+<b><a href="https://opengame.io/@ball-zee/a-journey">A Journey — 오닐 실린더 안에서 서핑하는 세계</a></b><br>
+<sub><a href="https://x.com/KaladinOG">@KaladinOG</a> · ♥ 253 · <a href="https://x.com/KaladinOG/status/2127480224874889592">▶ 영상</a></sub><br>
+<sub>오닐 실린더 안쪽의 사막, 설원, 초원을 보드나 제트팩으로 탐험한다. three.js + WebGPU, Claude Fable 5.2로 며칠에 걸쳐 제작.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="http://taoistvibe.com"><img src="../assets/gifs/307.gif" width="100%" alt="Chill Taoist Vibe: 도교 사원이 있는 작은 산"></a><br>
 <b><a href="http://taoistvibe.com">Chill Taoist Vibe: 도교 사원이 있는 작은 산</a></b><br>
 <sub><a href="https://x.com/qiqileyuan">@qiqileyuan</a> · ♥ 252 · <a href="https://x.com/qiqileyuan/status/2122006851298693277">▶ 영상</a></sub><br>
 <sub>지브리풍으로 그린 작은 산 위의 도교 사원. 노도사를 따라 산을 오르고, 향을 피우고, 점괘를 뽑고, 명상할 수 있다. 흔들의자에 앉아 계절이 바뀌는 걸 지켜보기만 해도 된다. 신상과 주인공 모델은 Tripo3D로 만들었고 나머지는 전부 생성된 코드다.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://opengame.io/@ball-zee/a-journey"><img src="../assets/gifs/441.gif" width="100%" alt="A Journey — 오닐 실린더 안에서 서핑하는 세계"></a><br>
-<b><a href="https://opengame.io/@ball-zee/a-journey">A Journey — 오닐 실린더 안에서 서핑하는 세계</a></b><br>
-<sub><a href="https://x.com/KaladinOG">@KaladinOG</a> · ♥ 252 · <a href="https://x.com/KaladinOG/status/2127480224874889592">▶ 영상</a></sub><br>
-<sub>오닐 실린더 안쪽의 사막, 설원, 초원을 보드나 제트팩으로 탐험한다. three.js + WebGPU, Claude Fable 5.2로 며칠에 걸쳐 제작.</sub>
 </td>
 </tr>
 <tr>
@@ -184,7 +184,7 @@
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/2PBXuQAnWDS2NpiPXHNLfL"><img src="../assets/gifs/028.gif" width="100%" alt="Orca Jelly"></a><br>
 <b><a href="https://claude.ai/artifact/2PBXuQAnWDS2NpiPXHNLfL">Orca Jelly</a></b><br>
-<sub><a href="https://x.com/vib3coded">@vib3coded</a> · ♥ 204 · <a href="https://x.com/vib3coded/status/2119951060752375827">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/vib3coded">@vib3coded</a> · ♥ 203 · <a href="https://x.com/vib3coded/status/2119951060752375827">▶ 영상</a></sub><br>
 <sub>말랑한 소프트바디 젤리 범고래 머티리얼 스터디. 비교용으로 Opus 5.5 버전 링크 포함.</sub><br>
 <sub><a href="https://claude.ai/artifact/75KLotWzZQ5RR23BGLePb8">Opus 5.5 version</a></sub><br>
 <sub><a href="https://x.com/vib3coded/status/2119951060752375827">📝 제작자 공개 프롬프트 (무료)</a></sub>
@@ -198,7 +198,7 @@
 <td width="33%" valign="top">
 <a href="https://zalo.github.io/LanternTown/town/"><img src="../assets/gifs/404.gif" width="100%" alt="LanternTown — 등불이 켜진 마을 광장"></a><br>
 <b><a href="https://zalo.github.io/LanternTown/town/">LanternTown — 등불이 켜진 마을 광장</a></b><br>
-<sub><a href="https://x.com/makeshifted">@makeshifted</a> · ♥ 196 · <a href="https://x.com/makeshifted/status/2125331267512377844">게시물</a></sub><br>
+<sub><a href="https://x.com/makeshifted">@makeshifted</a> · ♥ 197 · <a href="https://x.com/makeshifted/status/2125331267512377844">게시물</a></sub><br>
 <sub>실험적인 three.js 마을 광장. 모든 에셋이 파라메트릭으로 정의되고 조명은 버텍스 컬러에 구워져 있어 가볍게 돌아간다.</sub><br>
 <sub><a href="https://github.com/zalo/LanternTown">소스 코드</a></sub>
 </td>
@@ -241,7 +241,7 @@
 <td width="33%" valign="top">
 <a href="https://patch.gg/blendi/impossible-spaces"><img src="../assets/gifs/135.gif" width="100%" alt="Impossible Spaces"></a><br>
 <b><a href="https://patch.gg/blendi/impossible-spaces">Impossible Spaces</a></b><br>
-<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 140 · <a href="https://x.com/BlendiByl/status/2120314459793355262">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 139 · <a href="https://x.com/BlendiByl/status/2120314459793355262">▶ 영상</a></sub><br>
 <sub>환각적인 "불가능한 공간" 체험. 오픈 소스.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ko/prompts/?w=impossible-spaces&ref=gh"><b>✨ 프롬프트 받기</b></a></sub>
 </td>

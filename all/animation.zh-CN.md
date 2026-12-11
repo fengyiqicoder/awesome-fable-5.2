@@ -22,7 +22,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/trebell16/Deathnote-OP-Fable-5.2"><img src="../assets/gifs/498.gif" width="100%" alt="Death Note 片头：纯代码逐帧重现"></a><br>
 <b><a href="https://github.com/trebell16/Deathnote-OP-Fable-5.2">Death Note 片头：纯代码逐帧重现</a></b><br>
-<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 860 · <a href="https://x.com/chetaslua/status/2130932870697165115">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 1.3k · <a href="https://x.com/chetaslua/status/2130932870697165115">▶ 视频</a></sub><br>
 <sub>《死亡笔记》第一版片头 80 秒、4809 帧，全用 Python（Skia、NumPy、SciPy）画出来再用 FFmpeg 合成，不用任何外部素材；仓库里写着整个过程花了约 5000 美元</sub>
 </td>
 </tr>

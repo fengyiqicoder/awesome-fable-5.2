@@ -22,7 +22,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/trebell16/Deathnote-OP-Fable-5.2"><img src="../assets/gifs/498.gif" width="100%" alt="Death Note のオープニングをコードだけで 1 フレームずつ再現"></a><br>
 <b><a href="https://github.com/trebell16/Deathnote-OP-Fable-5.2">Death Note のオープニングをコードだけで 1 フレームずつ再現</a></b><br>
-<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 860 · <a href="https://x.com/chetaslua/status/2130932870697165115">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 1.3k · <a href="https://x.com/chetaslua/status/2130932870697165115">▶ 動画</a></sub><br>
 <sub>Death Note 最初のオープニング（80 秒、4,809 フレーム）を、外部素材なしで Python（Skia、NumPy、SciPy）だけで描き、FFmpeg でまとめたもの。リポジトリには制作コスト約 $5,000 と記されています。</sub>
 </td>
 </tr>

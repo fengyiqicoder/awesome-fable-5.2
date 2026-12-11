@@ -25,7 +25,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/imjustnewatai/status/2120383964686729410"><img src="../assets/gifs/152.gif" width="100%" alt="A symphony shaped like a training run"></a><br>
 <b><a href="https://x.com/imjustnewatai/status/2120383964686729410">A symphony shaped like a training run</a></b><br>
-<sub><a href="https://x.com/imjustnewatai">@imjustnewatai</a> · ♥ 9.7k · <a href="https://x.com/imjustnewatai/status/2120383964686729410">▶ Video</a></sub><br>
+<sub><a href="https://x.com/imjustnewatai">@imjustnewatai</a> · ♥ 9.6k · <a href="https://x.com/imjustnewatai/status/2120383964686729410">▶ Video</a></sub><br>
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/prompts/?w=a-symphony-shaped-like-a-training-run&ref=gh"><b>✨ Get the prompt</b></a></sub>
 </td>
@@ -127,7 +127,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/mattshumer_/status/2129971500069376493"><img src="../assets/gifs/487.gif" width="100%" alt="A Pacific Rim-style 3D fight scene built in Blender, animated with Higgsfield HappyWan"></a><br>
 <b><a href="https://x.com/mattshumer_/status/2129971500069376493">A Pacific Rim-style 3D fight scene built in Blender, animated with Higgsfield HappyWan</a></b><br>
-<sub>🆕 · <a href="https://x.com/mattshumer_">@mattshumer_</a> · ♥ 4.0k · <a href="https://x.com/mattshumer_/status/2129971500069376493">▶ Video</a></sub><br>
+<sub><a href="https://x.com/mattshumer_">@mattshumer_</a> · ♥ 4.0k · <a href="https://x.com/mattshumer_/status/2129971500069376493">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -181,6 +181,12 @@ Creators posted a video but no public link. Click a preview to watch the origina
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/Stefan_3D_AI/status/2129510365717565648"><img src="../assets/gifs/477.gif" width="100%" alt="A drivable bathtub buggy in Unity with zero Unity experience"></a><br>
+<b><a href="https://x.com/Stefan_3D_AI/status/2129510365717565648">A drivable bathtub buggy in Unity with zero Unity experience</a></b><br>
+<sub><a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a> · ♥ 2.6k · <a href="https://x.com/Stefan_3D_AI/status/2129510365717565648">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/alexalbert__/status/2119916954337349737"><img src="../assets/gifs/062.gif" width="100%" alt="Da Vinci's notebooks, interactive"></a><br>
 <b><a href="https://x.com/alexalbert__/status/2119916954337349737">Da Vinci's notebooks, interactive</a></b><br>
 <sub><a href="https://x.com/alexalbert__">@alexalbert__</a> · ♥ 2.5k · <a href="https://x.com/alexalbert__/status/2119916954337349737">▶ Video</a></sub><br>
@@ -194,6 +200,8 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/prompts/?w=an-animation-made-with-blender&ref=gh"><b>✨ Get the prompt</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/ChrisGPT/status/2119998815856218494"><img src="../assets/gifs/066.gif" width="100%" alt="A message to video editors"></a><br>
 <b><a href="https://x.com/ChrisGPT/status/2119998815856218494">A message to video editors</a></b><br>
@@ -201,8 +209,6 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/prompts/?w=a-message-to-video-editors&ref=gh"><b>✨ Get the prompt</b></a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/kotaniko98765/status/2122266561960665539"><img src="../assets/gifs/340.gif" width="100%" alt="A day-trading game built over a weekend"></a><br>
 <b><a href="https://x.com/kotaniko98765/status/2122266561960665539">A day-trading game built over a weekend</a></b><br>
@@ -216,12 +222,6 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <sub>76 minutes, ~$42.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/prompts/?w=fishslop-run&ref=gh"><b>✨ Get the prompt</b></a></sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/Stefan_3D_AI/status/2129510365717565648"><img src="../assets/gifs/477.gif" width="100%" alt="A drivable bathtub buggy in Unity with zero Unity experience"></a><br>
-<b><a href="https://x.com/Stefan_3D_AI/status/2129510365717565648">A drivable bathtub buggy in Unity with zero Unity experience</a></b><br>
-<sub><a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a> · ♥ 2.3k · <a href="https://x.com/Stefan_3D_AI/status/2129510365717565648">▶ Video</a></sub><br>
-
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
@@ -234,7 +234,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/echtzeittokyo/status/2127813220690010219"><img src="../assets/gifs/453.gif" width="100%" alt="A Blade Runner street scene rebuilt in Unreal Engine 5.8 with Claude, with a full breakdown"></a><br>
 <b><a href="https://x.com/echtzeittokyo/status/2127813220690010219">A Blade Runner street scene rebuilt in Unreal Engine 5.8 with Claude, with a full breakdown</a></b><br>
-<sub><a href="https://x.com/echtzeittokyo">@echtzeittokyo</a> · ♥ 2.1k · <a href="https://x.com/echtzeittokyo/status/2127813220690010219">▶ Video</a></sub><br>
+<sub><a href="https://x.com/echtzeittokyo">@echtzeittokyo</a> · ♥ 2.0k · <a href="https://x.com/echtzeittokyo/status/2127813220690010219">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -493,14 +493,20 @@ Creators posted a video but no public link. Click a preview to watch the origina
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/PSDWizzard/status/2130790585565057337"><img src="../assets/gifs/500.gif" width="100%" alt="A rust-red heavy mech with an idle animation, made with Blender and custom skills"></a><br>
+<b><a href="https://x.com/PSDWizzard/status/2130790585565057337">A rust-red heavy mech with an idle animation, made with Blender and custom skills</a></b><br>
+<sub>🆕 · <a href="https://x.com/PSDWizzard">@PSDWizzard</a> · ♥ 914 · <a href="https://x.com/PSDWizzard/status/2130790585565057337">▶ Video</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://x.com/oalanicolas/status/2120138473826877590"><img src="../assets/gifs/239.gif" width="100%" alt="A full apartment design"></a><br>
 <b><a href="https://x.com/oalanicolas/status/2120138473826877590">A full apartment design</a></b><br>
 <sub><a href="https://x.com/oalanicolas">@oalanicolas</a> · ♥ 894 · <a href="https://x.com/oalanicolas/status/2120138473826877590">▶ Video</a></sub><br>
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/prompts/?w=a-full-apartment-design&ref=gh"><b>✨ Get the prompt</b></a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/kinderlayer/status/2120112222227648957"><img src="../assets/gifs/116.gif" width="100%" alt="Lion from a carpet (Fable vs Gemini)"></a><br>
 <b><a href="https://x.com/kinderlayer/status/2120112222227648957">Lion from a carpet (Fable vs Gemini)</a></b><br>
@@ -511,9 +517,11 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/nickvernij/status/2122361634190696575"><img src="../assets/gifs/321.gif" width="100%" alt="An Amsterdam street scene built from the Street View API"></a><br>
 <b><a href="https://x.com/nickvernij/status/2122361634190696575">An Amsterdam street scene built from the Street View API</a></b><br>
-<sub><a href="https://x.com/nickvernij">@nickvernij</a> · ♥ 868 · <a href="https://x.com/nickvernij/status/2122361634190696575">▶ Video</a></sub><br>
+<sub><a href="https://x.com/nickvernij">@nickvernij</a> · ♥ 869 · <a href="https://x.com/nickvernij/status/2122361634190696575">▶ Video</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/KHvostikk/status/2120621109125202344"><img src="../assets/gifs/242.gif" width="100%" alt="Image to 3D model with PBR textures"></a><br>
 <b><a href="https://x.com/KHvostikk/status/2120621109125202344">Image to 3D model with PBR textures</a></b><br>
@@ -521,8 +529,6 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/prompts/?w=image-to-3d-model-with-pbr-textures&ref=gh"><b>✨ Get the prompt</b></a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/ofilipeflores/status/2126690881130610888"><img src="../assets/gifs/437.gif" width="100%" alt="Rio de Janeiro made of paper, all in code with Fable 5.2 and three.js"></a><br>
 <b><a href="https://x.com/ofilipeflores/status/2126690881130610888">Rio de Janeiro made of paper, all in code with Fable 5.2 and three.js</a></b><br>
@@ -536,12 +542,6 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/prompts/?w=ai-avatar-video&ref=gh"><b>✨ Get the prompt</b></a></sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/fabianstelzer/status/2125461266999476224"><img src="../assets/gifs/409.gif" width="100%" alt=""Tuesday": a short film about the singularity in MS Paint style"></a><br>
-<b><a href="https://x.com/fabianstelzer/status/2125461266999476224">"Tuesday": a short film about the singularity in MS Paint style</a></b><br>
-<sub><a href="https://x.com/fabianstelzer">@fabianstelzer</a> · ♥ 807 · <a href="https://x.com/fabianstelzer/status/2125461266999476224">▶ Video</a></sub><br>
-
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
@@ -552,20 +552,26 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <sub><a href="https://fablelist.000ooo.ooo/prompts/?w=dragon-s-nest-three-js-tripo&ref=gh"><b>✨ Get the prompt</b></a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/fabianstelzer/status/2125461266999476224"><img src="../assets/gifs/409.gif" width="100%" alt=""Tuesday": a short film about the singularity in MS Paint style"></a><br>
+<b><a href="https://x.com/fabianstelzer/status/2125461266999476224">"Tuesday": a short film about the singularity in MS Paint style</a></b><br>
+<sub><a href="https://x.com/fabianstelzer">@fabianstelzer</a> · ♥ 806 · <a href="https://x.com/fabianstelzer/status/2125461266999476224">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/Dstudio_ai/status/2121168620760019389"><img src="../assets/gifs/270.gif" width="100%" alt="Building a VRM avatar — eye textures, jiggle parts and neck fixes, without opening Blender"></a><br>
 <b><a href="https://x.com/Dstudio_ai/status/2121168620760019389">Building a VRM avatar — eye textures, jiggle parts and neck fixes, without opening Blender</a></b><br>
 <sub><a href="https://x.com/Dstudio_ai">@Dstudio_ai</a> · ♥ 787 · <a href="https://x.com/Dstudio_ai/status/2121168620760019389">▶ Video</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/jaimintf/status/2120553374286594292"><img src="../assets/gifs/243.gif" width="100%" alt="Train seat view before you book"></a><br>
 <b><a href="https://x.com/jaimintf/status/2120553374286594292">Train seat view before you book</a></b><br>
-<sub><a href="https://x.com/jaimintf">@jaimintf</a> · ♥ 774 · <a href="https://x.com/jaimintf/status/2120553374286594292">▶ Video</a></sub><br>
+<sub><a href="https://x.com/jaimintf">@jaimintf</a> · ♥ 776 · <a href="https://x.com/jaimintf/status/2120553374286594292">▶ Video</a></sub><br>
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/prompts/?w=train-seat-view-before-you-book&ref=gh"><b>✨ Get the prompt</b></a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/ryanvogel/status/2128992855536406533"><img src="../assets/gifs/481.gif" width="100%" alt="A full UI system generated and designed from scratch"></a><br>
 <b><a href="https://x.com/ryanvogel/status/2128992855536406533">A full UI system generated and designed from scratch</a></b><br>
@@ -579,6 +585,8 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/prompts/?w=a-90s-toy-commercial&ref=gh"><b>✨ Get the prompt</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/rute1203d/status/2120077147872391540"><img src="../assets/gifs/158.gif" width="100%" alt=""Show me your best video" — with a twist"></a><br>
 <b><a href="https://x.com/rute1203d/status/2120077147872391540">"Show me your best video" — with a twist</a></b><br>
@@ -586,8 +594,12 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/prompts/?w=show-me-your-best-video-with-a-twist&ref=gh"><b>✨ Get the prompt</b></a></sub>
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/emollick/status/2130477797194055803"><img src="../assets/gifs/499.gif" width="100%" alt="The Two Singularities: an 8-minute film made entirely in code"></a><br>
+<b><a href="https://x.com/emollick/status/2130477797194055803">The Two Singularities: an 8-minute film made entirely in code</a></b><br>
+<sub>🆕 · <a href="https://x.com/emollick">@emollick</a> · ♥ 761 · <a href="https://x.com/emollick/status/2130477797194055803">▶ Video</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/anikrisn/status/2119950148294119483"><img src="../assets/gifs/241.gif" width="100%" alt="Glowing isometric pond diorama"></a><br>
 <b><a href="https://x.com/anikrisn/status/2119950148294119483">Glowing isometric pond diorama</a></b><br>
@@ -595,6 +607,8 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/prompts/?w=glowing-isometric-pond-diorama&ref=gh"><b>✨ Get the prompt</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/WesRoth/status/2119953913160093817"><img src="../assets/gifs/071.gif" width="100%" alt="One-shot reel"></a><br>
 <b><a href="https://x.com/WesRoth/status/2119953913160093817">One-shot reel</a></b><br>
@@ -608,8 +622,6 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 742 · <a href="https://x.com/chetaslua/status/2129155502840099315">▶ Video</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/JaydenDavisNC/status/2120306434575392793"><img src="../assets/gifs/194.gif" width="100%" alt="A first-person shooter in Three.js, no external assets"></a><br>
 <b><a href="https://x.com/JaydenDavisNC/status/2120306434575392793">A first-person shooter in Three.js, no external assets</a></b><br>
@@ -617,21 +629,15 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/prompts/?w=a-first-person-shooter-in-three-js-no&ref=gh"><b>✨ Get the prompt</b></a></sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/emollick/status/2130477797194055803"><img src="../assets/gifs/499.gif" width="100%" alt="The Two Singularities: an 8-minute film made entirely in code"></a><br>
-<b><a href="https://x.com/emollick/status/2130477797194055803">The Two Singularities: an 8-minute film made entirely in code</a></b><br>
-<sub>🆕 · <a href="https://x.com/emollick">@emollick</a> · ♥ 726 · <a href="https://x.com/emollick/status/2130477797194055803">▶ Video</a></sub><br>
-
-</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/adamdotnew/status/2120071630139621540"><img src="../assets/gifs/157.gif" width="100%" alt="A Tamagotchi: PCB, enclosure and render"></a><br>
 <b><a href="https://x.com/adamdotnew/status/2120071630139621540">A Tamagotchi: PCB, enclosure and render</a></b><br>
-<sub><a href="https://x.com/adamdotnew">@adamdotnew</a> · ♥ 705 · <a href="https://x.com/adamdotnew/status/2120071630139621540">▶ Video</a></sub><br>
+<sub><a href="https://x.com/adamdotnew">@adamdotnew</a> · ♥ 706 · <a href="https://x.com/adamdotnew/status/2120071630139621540">▶ Video</a></sub><br>
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/prompts/?w=a-tamagotchi-pcb-enclosure-and-render&ref=gh"><b>✨ Get the prompt</b></a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/alightinastorm/status/2120010936584945922"><img src="../assets/gifs/074.gif" width="100%" alt="AAA three.js basketball"></a><br>
 <b><a href="https://x.com/alightinastorm/status/2120010936584945922">AAA three.js basketball</a></b><br>
@@ -646,6 +652,8 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <sub>Type a character and it becomes live fluid ink, with sound.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/prompts/?w=ink-letters&ref=gh"><b>✨ Get the prompt</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/kevin_t_ngo/status/2120308118127309173"><img src="../assets/gifs/166.gif" width="100%" alt="A '90s cereal commercial"></a><br>
 <b><a href="https://x.com/kevin_t_ngo/status/2120308118127309173">A '90s cereal commercial</a></b><br>
@@ -653,8 +661,6 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/prompts/?w=a-90s-cereal-commercial&ref=gh"><b>✨ Get the prompt</b></a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/nikosolenne/status/2122497144976261202"><img src="../assets/gifs/342.gif" width="100%" alt="Website designs from a model you'd hire as a designer"></a><br>
 <b><a href="https://x.com/nikosolenne/status/2122497144976261202">Website designs from a model you'd hire as a designer</a></b><br>
@@ -668,6 +674,8 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/prompts/?w=a-looping-short-made-in-blender&ref=gh"><b>✨ Get the prompt</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/KanaWorks_AI/status/2120098607382880627"><img src="../assets/gifs/159.gif" width="100%" alt="37-second uncut flight over endless terrain"></a><br>
 <b><a href="https://x.com/KanaWorks_AI/status/2120098607382880627">37-second uncut flight over endless terrain</a></b><br>
@@ -675,12 +683,10 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/prompts/?w=37-second-uncut-flight-over-endless-terrain&ref=gh"><b>✨ Get the prompt</b></a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/theo/status/2120104895646937409"><img src="../assets/gifs/075.gif" width="100%" alt="A data-pipeline write-up that became a design"></a><br>
 <b><a href="https://x.com/theo/status/2120104895646937409">A data-pipeline write-up that became a design</a></b><br>
-<sub><a href="https://x.com/theo">@theo</a> · ♥ 637 · <a href="https://x.com/theo/status/2120104895646937409">▶ Video</a></sub><br>
+<sub><a href="https://x.com/theo">@theo</a> · ♥ 638 · <a href="https://x.com/theo/status/2120104895646937409">▶ Video</a></sub><br>
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/prompts/?w=a-data-pipeline-write-up-that-became-a&ref=gh"><b>✨ Get the prompt</b></a></sub>
 </td>
@@ -691,6 +697,8 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/prompts/?w=claude-logo-animation&ref=gh"><b>✨ Get the prompt</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/lemomo_ai/status/2120118194409193682"><img src="../assets/gifs/103.gif" width="100%" alt="A library at midnight"></a><br>
 <b><a href="https://x.com/lemomo_ai/status/2120118194409193682">A library at midnight</a></b><br>
@@ -698,18 +706,10 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <sub>24,000 pages take flight.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/prompts/?w=a-library-at-midnight&ref=gh"><b>✨ Get the prompt</b></a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/PhotoGarrido/status/2122292866894680476"><img src="../assets/gifs/322.gif" width="100%" alt="A Houdini waterfall benchmark"></a><br>
 <b><a href="https://x.com/PhotoGarrido/status/2122292866894680476">A Houdini waterfall benchmark</a></b><br>
 <sub><a href="https://x.com/PhotoGarrido">@PhotoGarrido</a> · ♥ 616 · <a href="https://x.com/PhotoGarrido/status/2122292866894680476">▶ Video</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/PSDWizzard/status/2130790585565057337"><img src="../assets/gifs/500.gif" width="100%" alt="A rust-red heavy mech with an idle animation, made with Blender and custom skills"></a><br>
-<b><a href="https://x.com/PSDWizzard/status/2130790585565057337">A rust-red heavy mech with an idle animation, made with Blender and custom skills</a></b><br>
-<sub>🆕 · <a href="https://x.com/PSDWizzard">@PSDWizzard</a> · ♥ 610 · <a href="https://x.com/PSDWizzard/status/2130790585565057337">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -760,7 +760,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/MengTo/status/2120316203738829180"><img src="../assets/gifs/196.gif" width="100%" alt="A three.js apartment recreated in Blender"></a><br>
 <b><a href="https://x.com/MengTo/status/2120316203738829180">A three.js apartment recreated in Blender</a></b><br>
-<sub><a href="https://x.com/MengTo">@MengTo</a> · ♥ 518 · <a href="https://x.com/MengTo/status/2120316203738829180">▶ Video</a></sub><br>
+<sub><a href="https://x.com/MengTo">@MengTo</a> · ♥ 519 · <a href="https://x.com/MengTo/status/2120316203738829180">▶ Video</a></sub><br>
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/prompts/?w=a-three-js-apartment-recreated-in-blender&ref=gh"><b>✨ Get the prompt</b></a></sub>
 </td>
@@ -782,7 +782,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/seiiiiiiiiiiru/status/2121724395354018201"><img src="../assets/gifs/296.gif" width="100%" alt="Claude x Blender motion capture"></a><br>
 <b><a href="https://x.com/seiiiiiiiiiiru/status/2121724395354018201">Claude x Blender motion capture</a></b><br>
-<sub><a href="https://x.com/seiiiiiiiiiiru">@seiiiiiiiiiiru</a> · ♥ 493 · <a href="https://x.com/seiiiiiiiiiiru/status/2121724395354018201">▶ Video</a></sub><br>
+<sub><a href="https://x.com/seiiiiiiiiiiru">@seiiiiiiiiiiru</a> · ♥ 492 · <a href="https://x.com/seiiiiiiiiiiru/status/2121724395354018201">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -824,7 +824,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/Stefan_3D_AI/status/2120773803869659150"><img src="../assets/gifs/244.gif" width="100%" alt="Prompt to seamless PBR material in 6 minutes"></a><br>
 <b><a href="https://x.com/Stefan_3D_AI/status/2120773803869659150">Prompt to seamless PBR material in 6 minutes</a></b><br>
-<sub><a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a> · ♥ 470 · <a href="https://x.com/Stefan_3D_AI/status/2120773803869659150">▶ Video</a></sub><br>
+<sub><a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a> · ♥ 471 · <a href="https://x.com/Stefan_3D_AI/status/2120773803869659150">▶ Video</a></sub><br>
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/prompts/?w=prompt-to-seamless-pbr-material-in-6-minutes&ref=gh"><b>✨ Get the prompt</b></a></sub>
 </td>
@@ -840,13 +840,13 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/hxhsandy/status/2129959940177756359"><img src="../assets/gifs/489.gif" width="100%" alt="A cel-shaded character and scene with a tech-style color-swap transition"></a><br>
 <b><a href="https://x.com/hxhsandy/status/2129959940177756359">A cel-shaded character and scene with a tech-style color-swap transition</a></b><br>
-<sub>🆕 · <a href="https://x.com/hxhsandy">@hxhsandy</a> · ♥ 468 · <a href="https://x.com/hxhsandy/status/2129959940177756359">▶ Video</a></sub><br>
+<sub><a href="https://x.com/hxhsandy">@hxhsandy</a> · ♥ 468 · <a href="https://x.com/hxhsandy/status/2129959940177756359">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/nakazakifam/status/2126966477441929257"><img src="../assets/gifs/438.gif" width="100%" alt="An anime reporter composited into a live-action walk vlog, no video-generation AI"></a><br>
 <b><a href="https://x.com/nakazakifam/status/2126966477441929257">An anime reporter composited into a live-action walk vlog, no video-generation AI</a></b><br>
-<sub><a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 465 · <a href="https://x.com/nakazakifam/status/2126966477441929257">▶ Video</a></sub><br>
+<sub><a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 466 · <a href="https://x.com/nakazakifam/status/2126966477441929257">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -854,7 +854,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/kevin_t_ngo/status/2128693276610097267"><img src="../assets/gifs/478.gif" width="100%" alt="A pixel animation in plain JavaScript with the pixelcore skill"></a><br>
 <b><a href="https://x.com/kevin_t_ngo/status/2128693276610097267">A pixel animation in plain JavaScript with the pixelcore skill</a></b><br>
-<sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 462 · <a href="https://x.com/kevin_t_ngo/status/2128693276610097267">▶ Video</a></sub><br>
+<sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 464 · <a href="https://x.com/kevin_t_ngo/status/2128693276610097267">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -874,13 +874,13 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/so_ainsight/status/2121970275353010214"><img src="../assets/gifs/343.gif" width="100%" alt="An AI avatar video without Higgsfield or HeyGen"></a><br>
 <b><a href="https://x.com/so_ainsight/status/2121970275353010214">An AI avatar video without Higgsfield or HeyGen</a></b><br>
-<sub><a href="https://x.com/so_ainsight">@so_ainsight</a> · ♥ 454 · <a href="https://x.com/so_ainsight/status/2121970275353010214">▶ Video</a></sub><br>
+<sub><a href="https://x.com/so_ainsight">@so_ainsight</a> · ♥ 455 · <a href="https://x.com/so_ainsight/status/2121970275353010214">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/gclue_akira/status/2124072507074646146"><img src="../assets/gifs/385.gif" width="100%" alt="Fable 5.2 rewrites the weights of a driving model so it can drive on the left"></a><br>
 <b><a href="https://x.com/gclue_akira/status/2124072507074646146">Fable 5.2 rewrites the weights of a driving model so it can drive on the left</a></b><br>
-<sub><a href="https://x.com/gclue_akira">@gclue_akira</a> · ♥ 451 · <a href="https://x.com/gclue_akira/status/2124072507074646146">▶ Video</a></sub><br>
+<sub><a href="https://x.com/gclue_akira">@gclue_akira</a> · ♥ 450 · <a href="https://x.com/gclue_akira/status/2124072507074646146">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -922,7 +922,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/bubosees/status/2128905270604550524"><img src="../assets/gifs/492.gif" width="100%" alt="A gorilla sculpted in Blender from 4 images on an old 2-core Mac with no GPU"></a><br>
 <b><a href="https://x.com/bubosees/status/2128905270604550524">A gorilla sculpted in Blender from 4 images on an old 2-core Mac with no GPU</a></b><br>
-<sub>🆕 · <a href="https://x.com/bubosees">@bubosees</a> · ♥ 419 · <a href="https://x.com/bubosees/status/2128905270604550524">▶ Video</a></sub><br>
+<sub><a href="https://x.com/bubosees">@bubosees</a> · ♥ 421 · <a href="https://x.com/bubosees/status/2128905270604550524">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -943,7 +943,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/Izkimar/status/2119931740940640542"><img src="../assets/gifs/079.gif" width="100%" alt="A stylized MMO world in a day"></a><br>
 <b><a href="https://x.com/Izkimar/status/2119931740940640542">A stylized MMO world in a day</a></b><br>
-<sub><a href="https://x.com/Izkimar">@Izkimar</a> · ♥ 369 · <a href="https://x.com/Izkimar/status/2119931740940640542">▶ Video</a></sub><br>
+<sub><a href="https://x.com/Izkimar">@Izkimar</a> · ♥ 370 · <a href="https://x.com/Izkimar/status/2119931740940640542">▶ Video</a></sub><br>
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/prompts/?w=a-stylized-mmo-world-in-a-day&ref=gh"><b>✨ Get the prompt</b></a></sub>
 </td>
@@ -984,17 +984,17 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <sub><a href="https://fablelist.000ooo.ooo/prompts/?w=app-redesign-5-1-vs-5-2&ref=gh"><b>✨ Get the prompt</b></a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/withbassam/status/2128792460310528035"><img src="../assets/gifs/482.gif" width="100%" alt="An animation of human evolution, from clay to intelligence"></a><br>
+<b><a href="https://x.com/withbassam/status/2128792460310528035">An animation of human evolution, from clay to intelligence</a></b><br>
+<sub><a href="https://x.com/withbassam">@withbassam</a> · ♥ 306 · <a href="https://x.com/withbassam/status/2128792460310528035">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/Stefan_3D_AI/status/2120041169719894165"><img src="../assets/gifs/089.gif" width="100%" alt="Blender castle (Fable vs Opus)"></a><br>
 <b><a href="https://x.com/Stefan_3D_AI/status/2120041169719894165">Blender castle (Fable vs Opus)</a></b><br>
 <sub><a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a> · ♥ 305 · <a href="https://x.com/Stefan_3D_AI/status/2120041169719894165">▶ Video</a></sub><br>
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/prompts/?w=blender-castle-fable-vs-opus&ref=gh"><b>✨ Get the prompt</b></a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/withbassam/status/2128792460310528035"><img src="../assets/gifs/482.gif" width="100%" alt="An animation of human evolution, from clay to intelligence"></a><br>
-<b><a href="https://x.com/withbassam/status/2128792460310528035">An animation of human evolution, from clay to intelligence</a></b><br>
-<sub><a href="https://x.com/withbassam">@withbassam</a> · ♥ 305 · <a href="https://x.com/withbassam/status/2128792460310528035">▶ Video</a></sub><br>
-
 </td>
 </tr>
 <tr>
@@ -1024,7 +1024,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/elvar_official/status/2121579587222016201"><img src="../assets/gifs/295.gif" width="100%" alt="43 years of gamepads in one shot"></a><br>
 <b><a href="https://x.com/elvar_official/status/2121579587222016201">43 years of gamepads in one shot</a></b><br>
-<sub><a href="https://x.com/elvar_official">@elvar_official</a> · ♥ 280 · <a href="https://x.com/elvar_official/status/2121579587222016201">▶ Video</a></sub><br>
+<sub><a href="https://x.com/elvar_official">@elvar_official</a> · ♥ 279 · <a href="https://x.com/elvar_official/status/2121579587222016201">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -1053,7 +1053,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/chetaslua/status/2120111159726727321"><img src="../assets/gifs/095.gif" width="100%" alt="Monica's apartment in three.js"></a><br>
 <b><a href="https://x.com/chetaslua/status/2120111159726727321">Monica's apartment in three.js</a></b><br>
-<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 240 · <a href="https://x.com/chetaslua/status/2120111159726727321">▶ Video</a></sub><br>
+<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 241 · <a href="https://x.com/chetaslua/status/2120111159726727321">▶ Video</a></sub><br>
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/prompts/?w=monica-s-apartment-in-three-js&ref=gh"><b>✨ Get the prompt</b></a></sub>
 </td>
@@ -1207,7 +1207,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/charliejhills/status/2120105823737397644"><img src="../assets/gifs/107.gif" width="100%" alt="Rubik's cube robot (Fable vs Opus)"></a><br>
 <b><a href="https://x.com/charliejhills/status/2120105823737397644">Rubik's cube robot (Fable vs Opus)</a></b><br>
-<sub><a href="https://x.com/charliejhills">@charliejhills</a> · ♥ 94 · <a href="https://x.com/charliejhills/status/2120105823737397644">▶ Video</a></sub><br>
+<sub><a href="https://x.com/charliejhills">@charliejhills</a> · ♥ 95 · <a href="https://x.com/charliejhills/status/2120105823737397644">▶ Video</a></sub><br>
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/prompts/?w=rubik-s-cube-robot-fable-vs-opus&ref=gh"><b>✨ Get the prompt</b></a></sub>
 </td>

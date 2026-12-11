@@ -22,7 +22,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://github.com/trebell16/Deathnote-OP-Fable-5.2"><img src="../assets/gifs/498.gif" width="100%" alt="El opening de Death Note recreado fotograma a fotograma solo con código"></a><br>
 <b><a href="https://github.com/trebell16/Deathnote-OP-Fable-5.2">El opening de Death Note recreado fotograma a fotograma solo con código</a></b><br>
-<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 860 · <a href="https://x.com/chetaslua/status/2130932870697165115">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 1.3k · <a href="https://x.com/chetaslua/status/2130932870697165115">▶ Video</a></sub><br>
 <sub>El primer opening de Death Note, 80 segundos y 4.809 fotogramas, dibujado íntegramente en Python (Skia, NumPy, SciPy) y compilado con FFmpeg, sin recursos externos. El repositorio indica un coste de producción de unos $5,000.</sub>
 </td>
 </tr>

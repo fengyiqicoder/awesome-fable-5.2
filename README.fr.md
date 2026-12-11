@@ -7,7 +7,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Works](https://img.shields.io/badge/œuvres-307-6b4eff)](#-jeux)
 [![Demos](https://img.shields.io/badge/démos_vidéo-177-ff7a59)](#-démos-vidéo)
-[![Links checked](https://img.shields.io/badge/liens_vérifiés-2026--12--10-2ea44f)](#-contribuer)
+[![Links checked](https://img.shields.io/badge/liens_vérifiés-2026--12--11-2ea44f)](#-contribuer)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · **Français** · [Deutsch](README.de.md) · [Русский](README.ru.md)
@@ -18,7 +18,7 @@
 
 </div>
 
-307 œuvres en ligne et 177 démos vidéo créées avec Claude Fable 5.2, liens vérifiés le 2026-12-10. Mis à jour chaque jour ; une ⭐ aide à continuer.
+307 œuvres en ligne et 177 démos vidéo créées avec Claude Fable 5.2, liens vérifiés le 2026-12-11. Mis à jour chaque jour ; une ⭐ aide à continuer.
 
 ## 📑 Sommaire
 
@@ -68,7 +68,7 @@
 <td width="33%" valign="top">
 <a href="https://www.spawn.co/@j/orrow"><img src="assets/gifs/466.gif" width="100%" alt="Orrow — un monde ouvert bâti par 1 600 agents en une semaine"></a><br>
 <b><a href="https://www.spawn.co/@j/orrow">Orrow — un monde ouvert bâti par 1 600 agents en une semaine</a></b><br>
-<sub><a href="https://x.com/jsnnsa">@jsnnsa</a> · ♥ 7.2k · <a href="https://x.com/jsnnsa/status/2128957518655180985">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/jsnnsa">@jsnnsa</a> · ♥ 7.1k · <a href="https://x.com/jsnnsa/status/2128957518655180985">▶ Vidéo</a></sub><br>
 <sub>Un immense monde dans le navigateur construit en une semaine par plus de 1 600 agents Fable 5.2. Tous les assets sont faits en code, il y a des centaines de lieux avec leur propre histoire, il faut des dizaines d'heures pour tout voir, et pourtant ça se charge en quelques secondes.</sub>
 </td>
 </tr>
@@ -83,19 +83,19 @@ Publiés ces 3 derniers jours, triés par j'aime.
 <td width="33%" valign="top">
 <a href="https://github.com/trebell16/Deathnote-OP-Fable-5.2"><img src="assets/gifs/498.gif" width="100%" alt="Le générique de Death Note recréé image par image, uniquement en code"></a><br>
 <b><a href="https://github.com/trebell16/Deathnote-OP-Fable-5.2">Le générique de Death Note recréé image par image, uniquement en code</a></b><br>
-<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 860 · <a href="https://x.com/chetaslua/status/2130932870697165115">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 1.3k · <a href="https://x.com/chetaslua/status/2130932870697165115">▶ Vidéo</a></sub><br>
 <sub>Le premier générique de Death Note, 80 secondes et 4 809 images, entièrement dessiné en Python (Skia, NumPy, SciPy) et assemblé avec FFmpeg, sans aucune ressource externe. Le dépôt indique un coût de production d'environ $5,000.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://xikhar.github.io/blight"><img src="assets/gifs/490.gif" width="100%" alt="BLIGHT — démo de combat de boss façon soulslike"></a><br>
 <b><a href="https://xikhar.github.io/blight">BLIGHT — démo de combat de boss façon soulslike</a></b><br>
-<sub>🆕 · <a href="https://x.com/xikhar">@xikhar</a> · ♥ 521 · <a href="https://x.com/xikhar/status/2130128573747036616">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/xikhar">@xikhar</a> · ♥ 524 · <a href="https://x.com/xikhar/status/2130128573747036616">▶ Vidéo</a></sub><br>
 <sub>Une démo d'action soulslike qui tourne dans le navigateur avec Three.js. Les assets viennent de Tripo H3.5 et d'autres modèles sur fal, et Fable 5.2 a riggé et animé les personnages dans Blender.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://kevintngo.github.io/pocketling2/"><img src="assets/gifs/497.gif" width="100%" alt="Pocketling 2 — un animal de poche personnalisable"></a><br>
 <b><a href="https://kevintngo.github.io/pocketling2/">Pocketling 2 — un animal de poche personnalisable</a></b><br>
-<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 248 · <a href="https://x.com/kevin_t_ngo/status/2130424840687636499">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 255 · <a href="https://x.com/kevin_t_ngo/status/2130424840687636499">▶ Vidéo</a></sub><br>
 <sub>Un animal de poche personnalisable avec un large écran en pixels, douze boutons d'action et une chaîne de breloques. Réalisé avec fal, Fable 5.2 et three.js, open source.</sub><br>
 <sub><a href="https://github.com/kevintngo/pocketling2">Code source</a></sub>
 </td>
@@ -297,7 +297,7 @@ Publiés ces 3 derniers jours, triés par j'aime.
 <td width="33%" valign="top">
 <a href="https://www.spawn.co/@j/orrow"><img src="assets/gifs/466.gif" width="100%" alt="Orrow — un monde ouvert bâti par 1 600 agents en une semaine"></a><br>
 <b><a href="https://www.spawn.co/@j/orrow">Orrow — un monde ouvert bâti par 1 600 agents en une semaine</a></b><br>
-<sub><a href="https://x.com/jsnnsa">@jsnnsa</a> · ♥ 7.2k · <a href="https://x.com/jsnnsa/status/2128957518655180985">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/jsnnsa">@jsnnsa</a> · ♥ 7.1k · <a href="https://x.com/jsnnsa/status/2128957518655180985">▶ Vidéo</a></sub><br>
 <sub>Un immense monde dans le navigateur construit en une semaine par plus de 1 600 agents Fable 5.2. Tous les assets sont faits en code, il y a des centaines de lieux avec leur propre histoire, il faut des dizaines d'heures pour tout voir, et pourtant ça se charge en quelques secondes.</sub>
 </td>
 <td width="33%" valign="top">
@@ -348,7 +348,7 @@ Publiés ces 3 derniers jours, triés par j'aime.
 <td width="33%" valign="top">
 <a href="https://fable-rome.surge.sh/"><img src="assets/gifs/136.gif" width="100%" alt="Rome, AD 320"></a><br>
 <b><a href="https://fable-rome.surge.sh/">Rome, AD 320</a></b><br>
-<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 975 · <a href="https://x.com/petergostev/status/2120167560700383572">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 974 · <a href="https://x.com/petergostev/status/2120167560700383572">▶ Vidéo</a></sub><br>
 <sub>Un prompt, Fable 5.2 (Max) tournant toute la nuit, 2 618 $.</sub><br>
 <sub><a href="https://x.com/petergostev/status/2120167560700383572">📝 Prompt du créateur (gratuit)</a></sub>
 </td>
@@ -370,7 +370,7 @@ Publiés ces 3 derniers jours, triés par j'aime.
 <td width="33%" valign="top">
 <a href="http://exponential.scottsun.io"><img src="assets/gifs/422.gif" width="100%" alt="Exponential — un vaisseau spatial à la première personne dans le navigateur"></a><br>
 <b><a href="http://exponential.scottsun.io">Exponential — un vaisseau spatial à la première personne dans le navigateur</a></b><br>
-<sub><a href="https://x.com/scottstts">@scottstts</a> · ♥ 808 · <a href="https://x.com/scottstts/status/2126411782411427883">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/scottstts">@scottstts</a> · ♥ 807 · <a href="https://x.com/scottstts/status/2126411782411427883">▶ Vidéo</a></sub><br>
 <sub>Une expérience de vaisseau spatial en 3D à la première personne dont Fable 5.2 a posé les fondations et que neon a continué à peaufiner. Conçue avec WebGPU, un éclairage physique et une acoustique spatiale, elle permet d'explorer un vaisseau photoréaliste complet de l'intérieur.</sub>
 </td>
 <td width="33%" valign="top">
@@ -384,7 +384,7 @@ Publiés ces 3 derniers jours, triés par j'aime.
 <td width="33%" valign="top">
 <a href="https://patch.gg/play/blendi/the-blue-hour"><img src="assets/gifs/387.gif" width="100%" alt="The Blue Hour — une ville Art déco la nuit"></a><br>
 <b><a href="https://patch.gg/play/blendi/the-blue-hour">The Blue Hour — une ville Art déco la nuit</a></b><br>
-<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 664 · <a href="https://x.com/BlendiByl/status/2124439671006748853">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 663 · <a href="https://x.com/BlendiByl/status/2124439671006748853">▶ Vidéo</a></sub><br>
 <sub>Une scène 3D dans le style Art déco de la série animée Batman, entièrement dessinée en code. Open source.</sub>
 </td>
 <td width="33%" valign="top">
@@ -434,16 +434,16 @@ Publiés ces 3 derniers jours, triés par j'aime.
 <sub><a href="https://fablelist.000ooo.ooo/fr/prompts/?w=the-garden&ref=gh"><b>✨ Obtenir le prompt</b></a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://opengame.io/@ball-zee/a-journey"><img src="assets/gifs/441.gif" width="100%" alt="A Journey — un monde à surfer à l'intérieur d'un cylindre d'O'Neill"></a><br>
+<b><a href="https://opengame.io/@ball-zee/a-journey">A Journey — un monde à surfer à l'intérieur d'un cylindre d'O'Neill</a></b><br>
+<sub><a href="https://x.com/KaladinOG">@KaladinOG</a> · ♥ 253 · <a href="https://x.com/KaladinOG/status/2127480224874889592">▶ Vidéo</a></sub><br>
+<sub>Explorez désert, neige et prairies sur la paroi intérieure d'un cylindre d'O'Neill, en planche ou en jetpack. three.js + WebGPU, réalisé avec Claude Fable 5.2 en quelques jours.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="http://taoistvibe.com"><img src="assets/gifs/307.gif" width="100%" alt="Chill Taoist Vibe : une colline et son temple taoïste"></a><br>
 <b><a href="http://taoistvibe.com">Chill Taoist Vibe : une colline et son temple taoïste</a></b><br>
 <sub><a href="https://x.com/qiqileyuan">@qiqileyuan</a> · ♥ 252 · <a href="https://x.com/qiqileyuan/status/2122006851298693277">▶ Vidéo</a></sub><br>
 <sub>Un temple taoïste façon Ghibli sur une petite montagne. Suivez le vieux prêtre vers le sommet, brûlez de l'encens, tirez une baguette divinatoire, méditez, ou restez dans le fauteuil à bascule à regarder passer les saisons. Les statues et le personnage principal viennent de Tripo3D ; tout le reste est du code généré.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://opengame.io/@ball-zee/a-journey"><img src="assets/gifs/441.gif" width="100%" alt="A Journey — un monde à surfer à l'intérieur d'un cylindre d'O'Neill"></a><br>
-<b><a href="https://opengame.io/@ball-zee/a-journey">A Journey — un monde à surfer à l'intérieur d'un cylindre d'O'Neill</a></b><br>
-<sub><a href="https://x.com/KaladinOG">@KaladinOG</a> · ♥ 252 · <a href="https://x.com/KaladinOG/status/2127480224874889592">▶ Vidéo</a></sub><br>
-<sub>Explorez désert, neige et prairies sur la paroi intérieure d'un cylindre d'O'Neill, en planche ou en jetpack. three.js + WebGPU, réalisé avec Claude Fable 5.2 en quelques jours.</sub>
 </td>
 </tr>
 <tr>
@@ -520,7 +520,7 @@ Publiés ces 3 derniers jours, triés par j'aime.
 <td width="33%" valign="top">
 <a href="https://sakuga-vfx.vercel.app"><img src="assets/gifs/299.gif" width="100%" alt="Sakuga Set"></a><br>
 <b><a href="https://sakuga-vfx.vercel.app">Sakuga Set</a></b><br>
-<sub><a href="https://x.com/crtvTeknologist">@crtvTeknologist</a> · ♥ 1.5k · <a href="https://x.com/crtvTeknologist/status/2122088829565698218">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/crtvTeknologist">@crtvTeknologist</a> · ♥ 1.6k · <a href="https://x.com/crtvTeknologist/status/2122088829565698218">▶ Vidéo</a></sub><br>
 <sub>Douze contrôles d'interface qui réagissent comme dans un anime : les boutons s'écrasent et atterrissent avec un DON !, les interrupteurs laissent une traînée et éclaboussent, les curseurs soulèvent des nuages. Tous les effets sont dessinés en code, un fichier chacun, sans dépendance.</sub><br>
 <sub><a href="https://github.com/finktheartist/sakuga-vfx">Code source</a></sub>
 </td>
@@ -596,13 +596,13 @@ Publiés ces 3 derniers jours, triés par j'aime.
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp"><img src="assets/gifs/446.gif" width="100%" alt="Pachinko Noise Synth — un synthé modulaire de harsh noise aux visuels pachinko"></a><br>
 <b><a href="https://claude.ai/artifact/72tqo4FmFx7iSwwHXGe9Bp">Pachinko Noise Synth — un synthé modulaire de harsh noise aux visuels pachinko</a></b><br>
-<sub><a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 631 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 632 · <a href="https://x.com/parhelion318/status/2127619858322079827">▶ Vidéo</a></sub><br>
 <sub>Un synthétiseur modulaire de harsh noise poussé à l'extrême, avec des visuels exubérants façon pachinko, inspiré par l'esthétique hyperbaroque. Entièrement patchable, avec des presets aléatoires et des effets punch-in. Fait avec Fable 5.2, Opus 5.5 et Astra 6.2.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://auden-english-135.netlify.app/"><img src="assets/gifs/281.gif" width="100%" alt="Le cours de poésie perdu d'Auden de 1941, reconstitué"></a><br>
 <b><a href="https://auden-english-135.netlify.app/">Le cours de poésie perdu d'Auden de 1941, reconstitué</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 594 · <a href="https://x.com/emollick/status/2121641417483169934">Publication</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 592 · <a href="https://x.com/emollick/status/2121641417483169934">Publication</a></sub><br>
 <sub>Fable 5.2 a reconstitué le cours de W. H. Auden, « le plus difficile des humanités », à partir d'un livre obscur de l'Internet Archive et de notes éparses.</sub>
 </td>
 <td width="33%" valign="top">
@@ -616,7 +616,7 @@ Publiés ces 3 derniers jours, triés par j'aime.
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/4P1urBdptp6gWiJo3R6Vpv"><img src="assets/gifs/333.gif" width="100%" alt="Sampler vidéo breakcore"></a><br>
 <b><a href="https://claude.ai/artifact/4P1urBdptp6gWiJo3R6Vpv">Sampler vidéo breakcore</a></b><br>
-<sub><a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 547 · <a href="https://x.com/parhelion318/status/2122723067533398064">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 546 · <a href="https://x.com/parhelion318/status/2122723067533398064">▶ Vidéo</a></sub><br>
 <sub>Un sampler dans le navigateur qui découpe des clips vidéo et les réarrange en rythmes breakcore.</sub>
 </td>
 <td width="33%" valign="top">
@@ -628,7 +628,7 @@ Publiés ces 3 derniers jours, triés par j'aime.
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/8yKUbL5KQgvfqcWH6UgZrq"><img src="assets/gifs/359.gif" width="100%" alt="Kastle Sim"></a><br>
 <b><a href="https://claude.ai/artifact/8yKUbL5KQgvfqcWH6UgZrq">Kastle Sim</a></b><br>
-<sub><a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 468 · <a href="https://x.com/parhelion318/status/2123344270732202421">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 467 · <a href="https://x.com/parhelion318/status/2123344270732202421">▶ Vidéo</a></sub><br>
 <sub>Une simulation dans le navigateur du mini synthé modulaire Bastl Kastle : branchez les câbles, tournez les potards et il sonne.</sub>
 </td>
 </tr>
@@ -681,7 +681,7 @@ Publiés ces 3 derniers jours, triés par j'aime.
 <td width="33%" valign="top">
 <a href="https://github.com/trebell16/Deathnote-OP-Fable-5.2"><img src="assets/gifs/498.gif" width="100%" alt="Le générique de Death Note recréé image par image, uniquement en code"></a><br>
 <b><a href="https://github.com/trebell16/Deathnote-OP-Fable-5.2">Le générique de Death Note recréé image par image, uniquement en code</a></b><br>
-<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 860 · <a href="https://x.com/chetaslua/status/2130932870697165115">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 1.3k · <a href="https://x.com/chetaslua/status/2130932870697165115">▶ Vidéo</a></sub><br>
 <sub>Le premier générique de Death Note, 80 secondes et 4 809 images, entièrement dessiné en Python (Skia, NumPy, SciPy) et assemblé avec FFmpeg, sans aucune ressource externe. Le dépôt indique un coût de production d'environ $5,000.</sub>
 </td>
 </tr>
@@ -814,7 +814,7 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <td width="33%" valign="top">
 <a href="https://x.com/imjustnewatai/status/2120383964686729410"><img src="assets/gifs/152.gif" width="100%" alt="Une symphonie en forme d'entraînement de modèle"></a><br>
 <b><a href="https://x.com/imjustnewatai/status/2120383964686729410">Une symphonie en forme d'entraînement de modèle</a></b><br>
-<sub><a href="https://x.com/imjustnewatai">@imjustnewatai</a> · ♥ 9.7k · <a href="https://x.com/imjustnewatai/status/2120383964686729410">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/imjustnewatai">@imjustnewatai</a> · ♥ 9.6k · <a href="https://x.com/imjustnewatai/status/2120383964686729410">▶ Vidéo</a></sub><br>
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/fr/prompts/?w=a-symphony-shaped-like-a-training-run&ref=gh"><b>✨ Obtenir le prompt</b></a></sub>
 </td>
@@ -916,7 +916,7 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <td width="33%" valign="top">
 <a href="https://x.com/mattshumer_/status/2129971500069376493"><img src="assets/gifs/487.gif" width="100%" alt="Une scène de combat 3D façon Pacific Rim créée dans Blender et animée avec Higgsfield HappyWan"></a><br>
 <b><a href="https://x.com/mattshumer_/status/2129971500069376493">Une scène de combat 3D façon Pacific Rim créée dans Blender et animée avec Higgsfield HappyWan</a></b><br>
-<sub>🆕 · <a href="https://x.com/mattshumer_">@mattshumer_</a> · ♥ 4.0k · <a href="https://x.com/mattshumer_/status/2129971500069376493">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/mattshumer_">@mattshumer_</a> · ♥ 4.0k · <a href="https://x.com/mattshumer_/status/2129971500069376493">▶ Vidéo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

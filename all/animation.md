@@ -22,7 +22,7 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <td width="33%" valign="top">
 <a href="https://github.com/trebell16/Deathnote-OP-Fable-5.2"><img src="../assets/gifs/498.gif" width="100%" alt="Death Note opening recreated frame by frame in pure code"></a><br>
 <b><a href="https://github.com/trebell16/Deathnote-OP-Fable-5.2">Death Note opening recreated frame by frame in pure code</a></b><br>
-<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 860 · <a href="https://x.com/chetaslua/status/2130932870697165115">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 1.3k · <a href="https://x.com/chetaslua/status/2130932870697165115">▶ Video</a></sub><br>
 <sub>The first Death Note opening, 80 seconds and 4,809 frames, drawn entirely in Python (Skia, NumPy, SciPy) and compiled with FFmpeg, with no external assets. The repo lists a build cost of about $5,000.</sub>
 </td>
 </tr>

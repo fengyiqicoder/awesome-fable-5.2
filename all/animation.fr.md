@@ -22,7 +22,7 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://github.com/trebell16/Deathnote-OP-Fable-5.2"><img src="../assets/gifs/498.gif" width="100%" alt="Le générique de Death Note recréé image par image, uniquement en code"></a><br>
 <b><a href="https://github.com/trebell16/Deathnote-OP-Fable-5.2">Le générique de Death Note recréé image par image, uniquement en code</a></b><br>
-<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 860 · <a href="https://x.com/chetaslua/status/2130932870697165115">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 1.3k · <a href="https://x.com/chetaslua/status/2130932870697165115">▶ Vidéo</a></sub><br>
 <sub>Le premier générique de Death Note, 80 secondes et 4 809 images, entièrement dessiné en Python (Skia, NumPy, SciPy) et assemblé avec FFmpeg, sans aucune ressource externe. Le dépôt indique un coût de production d'environ $5,000.</sub>
 </td>
 </tr>

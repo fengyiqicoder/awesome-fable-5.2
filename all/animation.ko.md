@@ -22,7 +22,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/trebell16/Deathnote-OP-Fable-5.2"><img src="../assets/gifs/498.gif" width="100%" alt="순수 코드로 한 프레임씩 재현한 Death Note 오프닝"></a><br>
 <b><a href="https://github.com/trebell16/Deathnote-OP-Fable-5.2">순수 코드로 한 프레임씩 재현한 Death Note 오프닝</a></b><br>
-<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 860 · <a href="https://x.com/chetaslua/status/2130932870697165115">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 1.3k · <a href="https://x.com/chetaslua/status/2130932870697165115">▶ 영상</a></sub><br>
 <sub>Death Note 첫 번째 오프닝 80초, 4,809프레임을 외부 에셋 없이 Python(Skia, NumPy, SciPy)만으로 그리고 FFmpeg로 합쳤습니다. 저장소에는 제작 비용이 약 $5,000로 적혀 있습니다.</sub>
 </td>
 </tr>

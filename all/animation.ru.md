@@ -22,7 +22,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/trebell16/Deathnote-OP-Fable-5.2"><img src="../assets/gifs/498.gif" width="100%" alt="Опенинг Death Note, покадрово воссозданный чистым кодом"></a><br>
 <b><a href="https://github.com/trebell16/Deathnote-OP-Fable-5.2">Опенинг Death Note, покадрово воссозданный чистым кодом</a></b><br>
-<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 860 · <a href="https://x.com/chetaslua/status/2130932870697165115">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 1.3k · <a href="https://x.com/chetaslua/status/2130932870697165115">▶ Видео</a></sub><br>
 <sub>Первый опенинг Death Note, 80 секунд и 4 809 кадров, целиком нарисован на Python (Skia, NumPy, SciPy) и собран в FFmpeg, без внешних ассетов. В репозитории указана стоимость работы — около $5,000.</sub>
 </td>
 </tr>

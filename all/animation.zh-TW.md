@@ -22,7 +22,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/trebell16/Deathnote-OP-Fable-5.2"><img src="../assets/gifs/498.gif" width="100%" alt="用純程式碼逐格重現 Death Note 片頭"></a><br>
 <b><a href="https://github.com/trebell16/Deathnote-OP-Fable-5.2">用純程式碼逐格重現 Death Note 片頭</a></b><br>
-<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 860 · <a href="https://x.com/chetaslua/status/2130932870697165115">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 1.3k · <a href="https://x.com/chetaslua/status/2130932870697165115">▶ 影片</a></sub><br>
 <sub>Death Note 第一版片頭，80 秒、4,809 格，全部用 Python（Skia、NumPy、SciPy）畫出來，再用 FFmpeg 合成，沒有用任何外部素材。倉庫裡列出的製作成本約 $5,000。</sub>
 </td>
 </tr>
