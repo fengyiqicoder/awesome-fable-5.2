@@ -121,7 +121,7 @@
 <td width="33%" valign="top">
 <a href="https://meshy.land/g/neon-coast-diy57ugzvugx"><img src="../assets/gifs/494.gif" width="100%" alt="Neon Coast — 해안 마을의 경찰 추격 레이싱"></a><br>
 <b><a href="https://meshy.land/g/neon-coast-diy57ugzvugx">Neon Coast — 해안 마을의 경찰 추격 레이싱</a></b><br>
-<sub>🆕 · <a href="https://x.com/IndieRoom_">@IndieRoom_</a> · ♥ 1.6k · <a href="https://x.com/IndieRoom_/status/2127679719244181962">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/IndieRoom_">@IndieRoom_</a> · ♥ 1.6k · <a href="https://x.com/IndieRoom_/status/2127679719244181962">▶ 영상</a></sub><br>
 <sub>GTA 6 출시 후에 만든 경찰 추격 레이싱 게임. 해안 마을, 자동차 12대, 뒤쫓는 경찰, 3랩 타임 어택. Fable 5.2와 Meshy Agent로 약 10시간, 170달러를 들였고 손으로 한 모델링은 없습니다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -200,7 +200,7 @@
 <td width="33%" valign="top">
 <a href="https://noclipepe.pages.dev/chase"><img src="../assets/gifs/406.gif" width="100%" alt="Red Clay Chase — 붉은 흙길 위의 경찰 추격전"></a><br>
 <b><a href="https://noclipepe.pages.dev/chase">Red Clay Chase — 붉은 흙길 위의 경찰 추격전</a></b><br>
-<sub><a href="https://x.com/noclipepe">@noclipepe</a> · ♥ 867 · <a href="https://x.com/noclipepe/status/2124805085393813586">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/noclipepe">@noclipepe</a> · ♥ 865 · <a href="https://x.com/noclipepe/status/2124805085393813586">▶ 영상</a></sub><br>
 <sub>브라우저에서 바로 즐기는 GTA 스타일 경찰 추격전. 게임 엔진도, 에셋도 전혀 쓰지 않았다. 제작자에 따르면 Fable 5.2가 2.5시간, 115달러를 들여 만들었다.</sub><br>
 <sub><a href="https://github.com/noclipepe/red-clay-chase">소스 코드</a></sub>
 </td>
@@ -209,13 +209,13 @@
 <td width="33%" valign="top">
 <a href="https://patch.gg/play/blendi/solar"><img src="../assets/gifs/323.gif" width="100%" alt="Solar — 날아다닐 수 있는 작은 태양계"></a><br>
 <b><a href="https://patch.gg/play/blendi/solar">Solar — 날아다닐 수 있는 작은 태양계</a></b><br>
-<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 801 · <a href="https://x.com/BlendiByl/status/2122673770607591855">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 802 · <a href="https://x.com/BlendiByl/status/2122673770607591855">▶ 영상</a></sub><br>
 <sub>Outer Wilds에서 영감을 받았습니다. 실제 궤도와 중력, 행성 사이를 끊김 없이 비행하며 모든 세계를 코드로 그렸습니다. 오픈 소스.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/MXxb36zKgN261ckbGhmNin"><img src="../assets/gifs/002.gif" width="100%" alt="Three Games (Saltline · The Clockmaker's Heart · Tidewright)"></a><br>
 <b><a href="https://claude.ai/artifact/MXxb36zKgN261ckbGhmNin">Three Games (Saltline · The Clockmaker's Heart · Tidewright)</a></b><br>
-<sub><a href="https://x.com/felixrieseberg">@felixrieseberg</a> · ♥ 799 · <a href="https://x.com/vineerpasam/status/2119955306096857145">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/felixrieseberg">@felixrieseberg</a> · ♥ 800 · <a href="https://x.com/vineerpasam/status/2119955306096857145">▶ 영상</a></sub><br>
 <sub>Felix Rieseberg 서명: "모든 게임은 Claude Fable 5.2로 만들었습니다. 초안 그대로, 사람의 피드백 없음." 출시 당일 가장 많이 공유된 링크.</sub><br>
 <sub><a href="https://claude.ai/artifact/6MjtQjf4ee1ZZjEpafaEpa">The Clockmaker's Heart</a> · <a href="https://claude.ai/artifact/JTgyEMn7sn1q2riWrMb7D4">Tidewright</a></sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ko/prompts/?w=three-games-saltline-the-clockmaker-s-heart-tidewright&ref=gh"><b>✨ 프롬프트 받기</b></a></sub>
@@ -245,7 +245,7 @@
 <td width="33%" valign="top">
 <a href="https://aphelion.pplx.app"><img src="../assets/gifs/439.gif" width="100%" alt="Aphelion Station — Quake 3에서 영감을 받은 아레나 슈터"></a><br>
 <b><a href="https://aphelion.pplx.app">Aphelion Station — Quake 3에서 영감을 받은 아레나 슈터</a></b><br>
-<sub><a href="https://x.com/AravSrinivas">@AravSrinivas</a> · ♥ 699 · <a href="https://x.com/AravSrinivas/status/2127435993674641499">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/AravSrinivas">@AravSrinivas</a> · ♥ 700 · <a href="https://x.com/AravSrinivas/status/2127435993674641499">▶ 영상</a></sub><br>
 <sub>브라우저 아레나 슈터. 우주 정거장 안에서 무장 경비병과 싸우며 탁 트인 갑판까지 나아간다. 에너지 무기는 네 가지. 플라즈마 탄, 레일 빔, 로켓 궤적, 아크 번개, 빛나는 그을음 자국까지 모두 실시간 셰이더다. Perplexity의 멀티 에이전트 모드에서 Fable 5.2가 오케스트레이터, Gemini Neon이 서브에이전트를 맡아 제작했고 비용은 약 $1240.</sub>
 </td>
 </tr>
@@ -275,7 +275,7 @@
 <td width="33%" valign="top">
 <a href="https://benchmarks.zzz.link/drifting-game/2026-11-30/"><img src="../assets/gifs/449.gif" width="100%" alt="Snowdrift — 고속 드리프트 레이싱 게임"></a><br>
 <b><a href="https://benchmarks.zzz.link/drifting-game/2026-11-30/">Snowdrift — 고속 드리프트 레이싱 게임</a></b><br>
-<sub><a href="https://x.com/ExponentLabs_">@ExponentLabs_</a> · ♥ 559 · <a href="https://x.com/ExponentLabs_/status/2127326828301894088">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/ExponentLabs_">@ExponentLabs_</a> · ♥ 557 · <a href="https://x.com/ExponentLabs_/status/2127326828301894088">▶ 영상</a></sub><br>
 <sub>눈 덮인 트랙을 고속으로 달리며 드리프트하는 레이싱 게임으로, PC와 모바일 브라우저에서 모두 플레이할 수 있습니다. Claude Code와 Fable 5.2로 만들었습니다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -296,13 +296,13 @@
 <td width="33%" valign="top">
 <a href="https://kengoworks.itch.io/dawnlings"><img src="../assets/gifs/344.gif" width="100%" alt="Dawnlings — 계곡을 기울여 말랑이를 굴리기"></a><br>
 <b><a href="https://kengoworks.itch.io/dawnlings">Dawnlings — 계곡을 기울여 말랑이를 굴리기</a></b><br>
-<sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 488 · <a href="https://x.com/kevin_t_ngo/status/2122969346935017497">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 487 · <a href="https://x.com/kevin_t_ngo/status/2122969346935017497">▶ 영상</a></sub><br>
 <sub>LocoRoco에서 영감을 받은 브라우저 게임. 땅을 기울여 졸린 말랑이들을 굴리고, 나누고, 합치며 계곡을 색으로 깨운다. 효과음과 콘셉트 아트는 fal로 생성했다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://tesana.com/game/getting-there"><img src="../assets/gifs/442.gif" width="100%" alt="Getting There — 아이와 개, 그리고 먼 귀갓길을 그린 그림책 게임"></a><br>
 <b><a href="https://tesana.com/game/getting-there">Getting There — 아이와 개, 그리고 먼 귀갓길을 그린 그림책 게임</a></b><br>
-<sub><a href="https://x.com/Rubzem">@Rubzem</a> · ♥ 484 · <a href="https://x.com/Rubzem/status/2127489547328233732">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/Rubzem">@Rubzem</a> · ♥ 485 · <a href="https://x.com/Rubzem/status/2127489547328233732">▶ 영상</a></sub><br>
 <sub>손으로 그린 듯한 느낌의 잔잔한 2D 게임. 처음부터 5시간 만에 만들었다. 새로 추가된 11개 챕터에는 마추픽추, 타지마할, 만리장성, 피라미드, 리우, 나비 숲, 크리스마스 마켓 등이 있다. 보이고 들리는 모든 것이 AI로 만들어졌다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -361,14 +361,14 @@
 <td width="33%" valign="top">
 <a href="https://unsung-vale.vercel.app/"><img src="../assets/gifs/262.gif" width="100%" alt="Unsung Vale — 오픈 월드 RPG"></a><br>
 <b><a href="https://unsung-vale.vercel.app/">Unsung Vale — 오픈 월드 RPG</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 303 · <a href="https://x.com/LexnLin/status/2121253191748669705">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 304 · <a href="https://x.com/LexnLin/status/2121253191748669705">▶ 영상</a></sub><br>
 <sub>3인칭 오픈 월드 RPG 데모. 에셋 없음: 화면에 보이는 모든 것이 코드로 제작.</sub><br>
 <sub><a href="https://github.com/Leonxlnx/unsung-vale">소스 코드</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://dread-and-district.netlify.app"><img src="../assets/gifs/130.gif" width="100%" alt="Dread & District"></a><br>
 <b><a href="https://dread-and-district.netlify.app">Dread & District</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 301 · <a href="https://x.com/emollick/status/2120248525254742318">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 300 · <a href="https://x.com/emollick/status/2120248525254742318">▶ 영상</a></sub><br>
 <sub>"마음이 담긴" 판타지 운송 시뮬레이션: 막연한 한 단락에서 시작해, 여러 에이전트가 아트, 세계관, 농담을 두고 논쟁. 좋은 물류가 악을 이깁니다.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ko/prompts/?w=dread-district&ref=gh"><b>✨ 프롬프트 받기</b></a></sub>
 </td>
@@ -402,6 +402,13 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://kevintngo.github.io/pocketling2/"><img src="../assets/gifs/497.gif" width="100%" alt="Pocketling 2 — 꾸밀 수 있는 포켓 펫"></a><br>
+<b><a href="https://kevintngo.github.io/pocketling2/">Pocketling 2 — 꾸밀 수 있는 포켓 펫</a></b><br>
+<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 259 · <a href="https://x.com/kevin_t_ngo/status/2130424840687636499">▶ 영상</a></sub><br>
+<sub>와이드 픽셀 화면, 액션 버튼 12개, 참 체인이 달린 커스터마이즈 가능한 포켓 펫. fal, Fable 5.2, three.js로 제작했고 오픈소스입니다.</sub><br>
+<sub><a href="https://github.com/kevintngo/pocketling2">소스 코드</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/amirmushichge/worm-rider"><img src="../assets/gifs/015.gif" width="100%" alt="Worm Rider"></a><br>
 <b><a href="https://github.com/amirmushichge/worm-rider">Worm Rider</a></b><br>
 <sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 257 · <a href="https://x.com/AmirMushich/status/2119937977426338283">▶ 영상</a></sub><br>
@@ -409,16 +416,9 @@
 <sub><a href="https://fablelist.000ooo.ooo/ko/prompts/?w=worm-rider&ref=gh"><b>✨ 프롬프트 받기</b></a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://kevintngo.github.io/pocketling2/"><img src="../assets/gifs/497.gif" width="100%" alt="Pocketling 2 — 꾸밀 수 있는 포켓 펫"></a><br>
-<b><a href="https://kevintngo.github.io/pocketling2/">Pocketling 2 — 꾸밀 수 있는 포켓 펫</a></b><br>
-<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 257 · <a href="https://x.com/kevin_t_ngo/status/2130424840687636499">▶ 영상</a></sub><br>
-<sub>와이드 픽셀 화면, 액션 버튼 12개, 참 체인이 달린 커스터마이즈 가능한 포켓 펫. fal, Fable 5.2, three.js로 제작했고 오픈소스입니다.</sub><br>
-<sub><a href="https://github.com/kevintngo/pocketling2">소스 코드</a></sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://sanwan.ai/games/xingyun-moba/"><img src="../assets/gifs/256.gif" width="100%" alt="Starfall — 브라우저 MOBA"></a><br>
 <b><a href="https://sanwan.ai/games/xingyun-moba/">Starfall — 브라우저 MOBA</a></b><br>
-<sub><a href="https://x.com/FuSheng_0306">@FuSheng_0306</a> · ♥ 251 · <a href="https://x.com/FuSheng_0306/status/2121237878097207583">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/FuSheng_0306">@FuSheng_0306</a> · ♥ 252 · <a href="https://x.com/FuSheng_0306/status/2121237878097207583">▶ 영상</a></sub><br>
 <sub>프롬프트 하나, Fable 5.2로 약 20시간: 영웅 5명, 사람 플레이어 1명, NPC.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ko/prompts/?w=starfall-a-browser-moba&ref=gh"><b>✨ 프롬프트 받기</b></a></sub>
 </td>
@@ -449,14 +449,14 @@
 <td width="33%" valign="top">
 <a href="https://noclipepe.pages.dev/dino"><img src="../assets/gifs/011.gif" width="100%" alt="Rambo Dino"></a><br>
 <b><a href="https://noclipepe.pages.dev/dino">Rambo Dino</a></b><br>
-<sub><a href="https://x.com/noclipepe">@noclipepe</a> · ♥ 182 · <a href="https://x.com/noclipepe/status/2119927838321328577">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/noclipepe">@noclipepe</a> · ♥ 181 · <a href="https://x.com/noclipepe/status/2119927838321328577">▶ 영상</a></sub><br>
 <sub>크롬 공룡 게임을 다시 만들었어요. Opus 5.5, Gemini 4 Carbon, GPT-6 Astra와 비교.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ko/prompts/?w=rambo-dino&ref=gh"><b>✨ 프롬프트 받기</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://kevintngo.github.io/pocketling/"><img src="../assets/gifs/496.gif" width="100%" alt="Pocketling — 다마고치에서 영감을 받은 가상 펫"></a><br>
 <b><a href="https://kevintngo.github.io/pocketling/">Pocketling — 다마고치에서 영감을 받은 가상 펫</a></b><br>
-<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 179 · <a href="https://x.com/kevin_t_ngo/status/2130233460816248933">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 180 · <a href="https://x.com/kevin_t_ngo/status/2130233460816248933">▶ 영상</a></sub><br>
 <sub>브라우저에서 바로 키우는 다마고치풍 펫. Fable 5.2와 three.js로 제작했고 오픈소스입니다.</sub><br>
 <sub><a href="https://github.com/kevintngo/pocketling">소스 코드</a></sub>
 </td>
@@ -508,7 +508,7 @@
 <td width="33%" valign="top">
 <a href="https://patch.gg/play/blendi/kickoff"><img src="../assets/gifs/418.gif" width="100%" alt="KICKOFF — 브라우저에서 돌아가는 로켓 리그"></a><br>
 <b><a href="https://patch.gg/play/blendi/kickoff">KICKOFF — 브라우저에서 돌아가는 로켓 리그</a></b><br>
-<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 149 · <a href="https://x.com/BlendiByl/status/2126219474768740761">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 148 · <a href="https://x.com/BlendiByl/status/2126219474768740761">▶ 영상</a></sub><br>
 <sub>Fable 5.2로 만든 로켓 리그 스타일의 카 사커 게임. 브라우저에서 돌아가고 조작감이 매우 설득력 있으며 오픈소스다.</sub>
 </td>
 </tr>
@@ -539,7 +539,7 @@
 <td width="33%" valign="top">
 <a href="https://kevintngo.github.io/ashgate/"><img src="../assets/gifs/493.gif" width="100%" alt="Ashgate — SF 턴제 RPG"></a><br>
 <b><a href="https://kevintngo.github.io/ashgate/">Ashgate — SF 턴제 RPG</a></b><br>
-<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 136 · <a href="https://x.com/kevin_t_ngo/status/2130441103069634673">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 139 · <a href="https://x.com/kevin_t_ngo/status/2130441103069634673">▶ 영상</a></sub><br>
 <sub>브라우저에서 바로 플레이하는 SF 턴제 RPG. fal과 Fable 5.2로 만들었습니다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -782,7 +782,7 @@
 <td width="33%" valign="top">
 <a href="http://lumbre-game.vercel.app"><img src="../assets/gifs/501.gif" width="100%" alt="Lumbre — 순수 WebGL로 그린 비 내리는 느린 횡스크롤 게임"></a><br>
 <b><a href="http://lumbre-game.vercel.app">Lumbre — 순수 WebGL로 그린 비 내리는 느린 횡스크롤 게임</a></b><br>
-<sub>🆕 · <a href="https://x.com/agrande">@agrande</a> · ♥ 41 · <a href="https://x.com/agrande/status/2131077790426611978">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/agrande">@agrande</a> · ♥ 43 · <a href="https://x.com/agrande/status/2131077790426611978">▶ 영상</a></sub><br>
 <sub>브라우저에서 즐기는 느린 횡스크롤 게임. 게임 엔진도 이미지 파일도 없이 모든 픽셀을 순수 WebGL 코드로 그리고, 빗소리는 실시간으로 합성하며, 게임 전체가 521 KB짜리 HTML 파일 하나입니다. 코드는 전부 Fable 5.2가 작성했고, 참고 아트와 음악은 fal로 만들었습니다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -1006,26 +1006,26 @@
 <sub><a href="https://fablelist.000ooo.ooo/ko/prompts/?w=silicon-seduction&ref=gh"><b>✨ 프롬프트 받기</b></a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://snowrealm.yivano.com"><img src="../assets/gifs/486.gif" width="100%" alt="Snow Realm — 3D 크리스마스 마을"></a><br>
+<b><a href="https://snowrealm.yivano.com">Snow Realm — 3D 크리스마스 마을</a></b><br>
+<sub><a href="https://x.com/yanchuanlab">@yanchuanlab</a> · ♥ 12 · <a href="https://x.com/yanchuanlab/status/2129932310640574687">▶ 영상</a></sub><br>
+<sub>오로라 아래 순록 썰매를 타고 눈 덮인 계곡을 날고, 불꽃놀이를 보고, 소원을 불꽃으로 만들어 친구에게 보낼 수 있다. Fable 5.2와 Gemini Neon으로 12일 만에 제작.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://www.aigameshare.com/games/island-god-game?play=1&mode=fullscreen"><img src="../assets/gifs/232.gif" width="100%" alt="Handful: Island God"></a><br>
 <b><a href="https://www.aigameshare.com/games/island-god-game?play=1&mode=fullscreen">Handful: Island God</a></b><br>
 <sub><a href="https://x.com/_nilni">@_nilni</a> · ♥ 11 · <a href="https://x.com/_nilni/status/2120639452146250153">▶ 영상</a></sub><br>
 <sub>신이 되어 작은 점들을 빛으로 이끄세요.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ko/prompts/?w=handful-island-god&ref=gh"><b>✨ 프롬프트 받기</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://wavedash.com/games/reef-dive"><img src="../assets/gifs/252.gif" width="100%" alt="Reef Dive"></a><br>
 <b><a href="https://wavedash.com/games/reef-dive">Reef Dive</a></b><br>
 <sub><a href="https://x.com/boona11">@boona11</a> · ♥ 11 · <a href="https://x.com/boona11/status/2120886837422195123">▶ 영상</a></sub><br>
 <sub>작성자가 Fable 5.2에게 하루 동안 맡겨 훨씬 큰 게임처럼 느껴지게 만든 three.js 다이빙 게임.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/ko/prompts/?w=reef-dive&ref=gh"><b>✨ 프롬프트 받기</b></a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://snowrealm.yivano.com"><img src="../assets/gifs/486.gif" width="100%" alt="Snow Realm — 3D 크리스마스 마을"></a><br>
-<b><a href="https://snowrealm.yivano.com">Snow Realm — 3D 크리스마스 마을</a></b><br>
-<sub><a href="https://x.com/yanchuanlab">@yanchuanlab</a> · ♥ 11 · <a href="https://x.com/yanchuanlab/status/2129932310640574687">▶ 영상</a></sub><br>
-<sub>오로라 아래 순록 썰매를 타고 눈 덮인 계곡을 날고, 불꽃놀이를 보고, 소원을 불꽃으로 만들어 친구에게 보낼 수 있다. Fable 5.2와 Gemini Neon으로 12일 만에 제작.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://aashishgtbit.github.io/PaletteRider/"><img src="../assets/gifs/275.gif" width="100%" alt="PaletteRider — 명화 속을 자전거로 달리기"></a><br>

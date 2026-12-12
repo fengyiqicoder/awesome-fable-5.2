@@ -9,7 +9,7 @@
 <td width="33%" valign="top">
 <a href="https://www.spawn.co/@j/orrow"><img src="../assets/gifs/466.gif" width="100%" alt="Orrow — открытый мир, который 1600 агентов построили за неделю"></a><br>
 <b><a href="https://www.spawn.co/@j/orrow">Orrow — открытый мир, который 1600 агентов построили за неделю</a></b><br>
-<sub><a href="https://x.com/jsnnsa">@jsnnsa</a> · ♥ 7.1k · <a href="https://x.com/jsnnsa/status/2128957518655180985">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/jsnnsa">@jsnnsa</a> · ♥ 7.2k · <a href="https://x.com/jsnnsa/status/2128957518655180985">▶ Видео</a></sub><br>
 <sub>Огромный мир в браузере, построенный за неделю более чем 1600 агентами Fable 5.2. Все ассеты сделаны кодом, сотни мест со своими историями, чтобы увидеть всё, нужны десятки часов, а загружается он за секунды.</sub>
 </td>
 <td width="33%" valign="top">
@@ -60,7 +60,7 @@
 <td width="33%" valign="top">
 <a href="https://fable-rome.surge.sh/"><img src="../assets/gifs/136.gif" width="100%" alt="Rome, AD 320"></a><br>
 <b><a href="https://fable-rome.surge.sh/">Rome, AD 320</a></b><br>
-<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 973 · <a href="https://x.com/petergostev/status/2120167560700383572">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 972 · <a href="https://x.com/petergostev/status/2120167560700383572">▶ Видео</a></sub><br>
 <sub>Один промпт, Fable 5.2 (Max) работал всю ночь, 2 618 $.</sub><br>
 <sub><a href="https://x.com/petergostev/status/2120167560700383572">📝 Промпт автора (бесплатно)</a></sub>
 </td>
@@ -82,7 +82,7 @@
 <td width="33%" valign="top">
 <a href="http://exponential.scottsun.io"><img src="../assets/gifs/422.gif" width="100%" alt="Exponential — космический корабль от первого лица в браузере"></a><br>
 <b><a href="http://exponential.scottsun.io">Exponential — космический корабль от первого лица в браузере</a></b><br>
-<sub><a href="https://x.com/scottstts">@scottstts</a> · ♥ 807 · <a href="https://x.com/scottstts/status/2126411782411427883">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/scottstts">@scottstts</a> · ♥ 806 · <a href="https://x.com/scottstts/status/2126411782411427883">▶ Видео</a></sub><br>
 <sub>Трёхмерный опыт космического корабля от первого лица, основу которого заложил Fable 5.2, а neon продолжал дорабатывать. Сделан на WebGPU с физически корректным освещением и пространственным звуком и позволяет исследовать полноценный фотореалистичный корабль изнутри наружу.</sub>
 </td>
 <td width="33%" valign="top">
@@ -96,7 +96,7 @@
 <td width="33%" valign="top">
 <a href="https://patch.gg/play/blendi/the-blue-hour"><img src="../assets/gifs/387.gif" width="100%" alt="The Blue Hour — ночной город в стиле ар-деко"></a><br>
 <b><a href="https://patch.gg/play/blendi/the-blue-hour">The Blue Hour — ночной город в стиле ар-деко</a></b><br>
-<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 663 · <a href="https://x.com/BlendiByl/status/2124439671006748853">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 664 · <a href="https://x.com/BlendiByl/status/2124439671006748853">▶ Видео</a></sub><br>
 <sub>3D-сцена в стиле ар-деко из мультсериала о Бэтмене, целиком нарисованная кодом. Открытый исходный код.</sub>
 </td>
 <td width="33%" valign="top">
@@ -250,7 +250,7 @@
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/HCzUsvWqERjQcgJjRuUUFo"><img src="../assets/gifs/386.gif" width="100%" alt="Rain-Soaked Noodle Stall — пиксельная диорама"></a><br>
 <b><a href="https://claude.ai/artifact/HCzUsvWqERjQcgJjRuUUFo">Rain-Soaked Noodle Stall — пиксельная диорама</a></b><br>
-<sub><a href="https://x.com/CapyCola">@CapyCola</a> · ♥ 138 · <a href="https://x.com/CapyCola/status/2124115057101664380">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/CapyCola">@CapyCola</a> · ♥ 137 · <a href="https://x.com/CapyCola/status/2124115057101664380">▶ Видео</a></sub><br>
 <sub>Лапшичная под дождём, качающиеся фонари, кастрюля супа, за которой никто не следит, и кот, который так и не ушёл. Пиксельная сцена, которую можно перетаскивать и вращать, чтобы рассмотреть с любой стороны; сделана с помощью Fable 5.2 и Ink Studio.</sub><br>
 <sub><a href="https://github.com/cola5939/pixel-dioramas">Исходный код</a></sub>
 </td>

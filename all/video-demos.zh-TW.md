@@ -168,7 +168,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/Stefan_3D_AI/status/2129510365717565648"><img src="../assets/gifs/477.gif" width="100%" alt="零 Unity 經驗做出能開的浴缸越野車"></a><br>
 <b><a href="https://x.com/Stefan_3D_AI/status/2129510365717565648">零 Unity 經驗做出能開的浴缸越野車</a></b><br>
-<sub><a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a> · ♥ 2.8k · <a href="https://x.com/Stefan_3D_AI/status/2129510365717565648">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a> · ♥ 3.1k · <a href="https://x.com/Stefan_3D_AI/status/2129510365717565648">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -234,7 +234,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/echtzeittokyo/status/2127813220690010219"><img src="../assets/gifs/453.gif" width="100%" alt="用 Claude 在 Unreal Engine 5.8 重建《銀翼殺手》街景，附完整製作拆解"></a><br>
 <b><a href="https://x.com/echtzeittokyo/status/2127813220690010219">用 Claude 在 Unreal Engine 5.8 重建《銀翼殺手》街景，附完整製作拆解</a></b><br>
-<sub><a href="https://x.com/echtzeittokyo">@echtzeittokyo</a> · ♥ 2.0k · <a href="https://x.com/echtzeittokyo/status/2127813220690010219">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/echtzeittokyo">@echtzeittokyo</a> · ♥ 2.1k · <a href="https://x.com/echtzeittokyo/status/2127813220690010219">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -283,7 +283,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/mattshumer_/status/2130384945474335173"><img src="../assets/gifs/495.gif" width="100%" alt="Vibe Directing：在 Blender 裡搭好場景，再用 Higgsfield HappyWan 做成動畫"></a><br>
 <b><a href="https://x.com/mattshumer_/status/2130384945474335173">Vibe Directing：在 Blender 裡搭好場景，再用 Higgsfield HappyWan 做成動畫</a></b><br>
-<sub>🆕 · <a href="https://x.com/mattshumer_">@mattshumer_</a> · ♥ 1.9k · <a href="https://x.com/mattshumer_/status/2130384945474335173">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/mattshumer_">@mattshumer_</a> · ♥ 1.9k · <a href="https://x.com/mattshumer_/status/2130384945474335173">▶ 影片</a></sub><br>
 
 </td>
 </tr>
@@ -475,7 +475,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/AstrablueAI/status/2121635642836918385"><img src="../assets/gifs/292.gif" width="100%" alt="FABLE-OUS：一次生成的音樂錄影帶"></a><br>
 <b><a href="https://x.com/AstrablueAI/status/2121635642836918385">FABLE-OUS：一次生成的音樂錄影帶</a></b><br>
-<sub><a href="https://x.com/AstrablueAI">@AstrablueAI</a> · ♥ 978 · <a href="https://x.com/AstrablueAI/status/2121635642836918385">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/AstrablueAI">@AstrablueAI</a> · ♥ 979 · <a href="https://x.com/AstrablueAI/status/2121635642836918385">▶ 影片</a></sub><br>
 
 </td>
 </tr>
@@ -489,13 +489,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/PSDWizzard/status/2130790585565057337"><img src="../assets/gifs/500.gif" width="100%" alt="鏽紅色重型機甲，附待機動畫，用 Blender 和自製 skill 做成"></a><br>
 <b><a href="https://x.com/PSDWizzard/status/2130790585565057337">鏽紅色重型機甲，附待機動畫，用 Blender 和自製 skill 做成</a></b><br>
-<sub>🆕 · <a href="https://x.com/PSDWizzard">@PSDWizzard</a> · ♥ 937 · <a href="https://x.com/PSDWizzard/status/2130790585565057337">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/PSDWizzard">@PSDWizzard</a> · ♥ 946 · <a href="https://x.com/PSDWizzard/status/2130790585565057337">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/maxt3chno/status/2123157986713747468"><img src="../assets/gifs/354.gif" width="100%" alt="5 小時做出的水上摩托車，和 GTA 6 比一比"></a><br>
 <b><a href="https://x.com/maxt3chno/status/2123157986713747468">5 小時做出的水上摩托車，和 GTA 6 比一比</a></b><br>
-<sub><a href="https://x.com/maxt3chno">@maxt3chno</a> · ♥ 917 · <a href="https://x.com/maxt3chno/status/2123157986713747468">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/maxt3chno">@maxt3chno</a> · ♥ 916 · <a href="https://x.com/maxt3chno/status/2123157986713747468">▶ 影片</a></sub><br>
 
 </td>
 </tr>
@@ -517,7 +517,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/nickvernij/status/2122361634190696575"><img src="../assets/gifs/321.gif" width="100%" alt="用 Street View API 生成的阿姆斯特丹街景"></a><br>
 <b><a href="https://x.com/nickvernij/status/2122361634190696575">用 Street View API 生成的阿姆斯特丹街景</a></b><br>
-<sub><a href="https://x.com/nickvernij">@nickvernij</a> · ♥ 868 · <a href="https://x.com/nickvernij/status/2122361634190696575">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/nickvernij">@nickvernij</a> · ♥ 867 · <a href="https://x.com/nickvernij/status/2122361634190696575">▶ 影片</a></sub><br>
 
 </td>
 </tr>
@@ -532,7 +532,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/ofilipeflores/status/2126690881130610888"><img src="../assets/gifs/437.gif" width="100%" alt="紙做的里約熱內盧，全用 Fable 5.2 和 three.js 的程式碼寫成"></a><br>
 <b><a href="https://x.com/ofilipeflores/status/2126690881130610888">紙做的里約熱內盧，全用 Fable 5.2 和 three.js 的程式碼寫成</a></b><br>
-<sub><a href="https://x.com/ofilipeflores">@ofilipeflores</a> · ♥ 858 · <a href="https://x.com/ofilipeflores/status/2126690881130610888">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/ofilipeflores">@ofilipeflores</a> · ♥ 856 · <a href="https://x.com/ofilipeflores/status/2126690881130610888">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -544,6 +544,12 @@
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://x.com/emollick/status/2130477797194055803"><img src="../assets/gifs/499.gif" width="100%" alt="The Two Singularities：一部完全用程式碼做成的 8 分鐘短片"></a><br>
+<b><a href="https://x.com/emollick/status/2130477797194055803">The Two Singularities：一部完全用程式碼做成的 8 分鐘短片</a></b><br>
+<sub>🆕 · <a href="https://x.com/emollick">@emollick</a> · ♥ 810 · <a href="https://x.com/emollick/status/2130477797194055803">▶ 影片</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/fabianstelzer/status/2125461266999476224"><img src="../assets/gifs/409.gif" width="100%" alt="《Tuesday》：MS Paint 畫風的奇點短片"></a><br>
 <b><a href="https://x.com/fabianstelzer/status/2125461266999476224">《Tuesday》：MS Paint 畫風的奇點短片</a></b><br>
@@ -557,18 +563,18 @@
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/zh-tw/prompts/?w=dragon-s-nest-three-js-tripo&ref=gh"><b>✨ 取得提示詞</b></a></sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Stefan_3D_AI/status/2131301826431705456"><img src="../assets/gifs/504.gif" width="100%" alt="一張照片不到兩小時變成帶臉部表情綁定的 MetaHuman"></a><br>
+<b><a href="https://x.com/Stefan_3D_AI/status/2131301826431705456">一張照片不到兩小時變成帶臉部表情綁定的 MetaHuman</a></b><br>
+<sub>🆕 · <a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a> · ♥ 788 · <a href="https://x.com/Stefan_3D_AI/status/2131301826431705456">▶ 影片</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/Dstudio_ai/status/2121168620760019389"><img src="../assets/gifs/270.gif" width="100%" alt="製作 VRM 虛擬形象——眼睛貼圖、擺動部件與頸部修正，全程不用開 Blender"></a><br>
 <b><a href="https://x.com/Dstudio_ai/status/2121168620760019389">製作 VRM 虛擬形象——眼睛貼圖、擺動部件與頸部修正，全程不用開 Blender</a></b><br>
 <sub><a href="https://x.com/Dstudio_ai">@Dstudio_ai</a> · ♥ 787 · <a href="https://x.com/Dstudio_ai/status/2121168620760019389">▶ 影片</a></sub><br>
-
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/emollick/status/2130477797194055803"><img src="../assets/gifs/499.gif" width="100%" alt="The Two Singularities：一部完全用程式碼做成的 8 分鐘短片"></a><br>
-<b><a href="https://x.com/emollick/status/2130477797194055803">The Two Singularities：一部完全用程式碼做成的 8 分鐘短片</a></b><br>
-<sub>🆕 · <a href="https://x.com/emollick">@emollick</a> · ♥ 787 · <a href="https://x.com/emollick/status/2130477797194055803">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -578,14 +584,14 @@
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/zh-tw/prompts/?w=train-seat-view-before-you-book&ref=gh"><b>✨ 取得提示詞</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/ryanvogel/status/2128992855536406533"><img src="../assets/gifs/481.gif" width="100%" alt="從零生成並設計的一整套 UI 系統"></a><br>
 <b><a href="https://x.com/ryanvogel/status/2128992855536406533">從零生成並設計的一整套 UI 系統</a></b><br>
-<sub><a href="https://x.com/ryanvogel">@ryanvogel</a> · ♥ 770 · <a href="https://x.com/ryanvogel/status/2128992855536406533">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/ryanvogel">@ryanvogel</a> · ♥ 771 · <a href="https://x.com/ryanvogel/status/2128992855536406533">▶ 影片</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/kevin_t_ngo/status/2119972124211454139"><img src="../assets/gifs/165.gif" width="100%" alt="90 年代玩具廣告"></a><br>
 <b><a href="https://x.com/kevin_t_ngo/status/2119972124211454139">90 年代玩具廣告</a></b><br>
@@ -600,6 +606,8 @@
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/zh-tw/prompts/?w=show-me-your-best-video-with-a-twist&ref=gh"><b>✨ 取得提示詞</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/anikrisn/status/2119950148294119483"><img src="../assets/gifs/241.gif" width="100%" alt="發光的等角池塘縮景"></a><br>
 <b><a href="https://x.com/anikrisn/status/2119950148294119483">發光的等角池塘縮景</a></b><br>
@@ -607,8 +615,6 @@
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/zh-tw/prompts/?w=glowing-isometric-pond-diorama&ref=gh"><b>✨ 取得提示詞</b></a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/WesRoth/status/2119953913160093817"><img src="../assets/gifs/071.gif" width="100%" alt="一次到位的短影音"></a><br>
 <b><a href="https://x.com/WesRoth/status/2119953913160093817">一次到位的短影音</a></b><br>
@@ -619,25 +625,33 @@
 <td width="33%" valign="top">
 <a href="https://x.com/chetaslua/status/2129155502840099315"><img src="../assets/gifs/476.gif" width="100%" alt="純程式碼做的動畫：著色器、GLSL 數學加上程式寫的配樂"></a><br>
 <b><a href="https://x.com/chetaslua/status/2129155502840099315">純程式碼做的動畫：著色器、GLSL 數學加上程式寫的配樂</a></b><br>
-<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 742 · <a href="https://x.com/chetaslua/status/2129155502840099315">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 743 · <a href="https://x.com/chetaslua/status/2129155502840099315">▶ 影片</a></sub><br>
 
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/JaydenDavisNC/status/2120306434575392793"><img src="../assets/gifs/194.gif" width="100%" alt="Three.js 第一人稱射擊，無外部素材"></a><br>
-<b><a href="https://x.com/JaydenDavisNC/status/2120306434575392793">Three.js 第一人稱射擊，無外部素材</a></b><br>
-<sub><a href="https://x.com/JaydenDavisNC">@JaydenDavisNC</a> · ♥ 735 · <a href="https://x.com/JaydenDavisNC/status/2120306434575392793">▶ 影片</a></sub><br>
-<br>
-<sub><a href="https://fablelist.000ooo.ooo/zh-tw/prompts/?w=a-first-person-shooter-in-three-js-no&ref=gh"><b>✨ 取得提示詞</b></a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/JaydenDavisNC/status/2120306434575392793"><img src="../assets/gifs/194.gif" width="100%" alt="Three.js 第一人稱射擊，無外部素材"></a><br>
+<b><a href="https://x.com/JaydenDavisNC/status/2120306434575392793">Three.js 第一人稱射擊，無外部素材</a></b><br>
+<sub><a href="https://x.com/JaydenDavisNC">@JaydenDavisNC</a> · ♥ 734 · <a href="https://x.com/JaydenDavisNC/status/2120306434575392793">▶ 影片</a></sub><br>
+<br>
+<sub><a href="https://fablelist.000ooo.ooo/zh-tw/prompts/?w=a-first-person-shooter-in-three-js-no&ref=gh"><b>✨ 取得提示詞</b></a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/tobiadonadon_/status/2131135023382237526"><img src="../assets/gifs/503.gif" width="100%" alt="用 Nano Banana 3 和 Fable 5.2 做的分層照片網頁"></a><br>
+<b><a href="https://x.com/tobiadonadon_/status/2131135023382237526">用 Nano Banana 3 和 Fable 5.2 做的分層照片網頁</a></b><br>
+<sub>🆕 · <a href="https://x.com/tobiadonadon_">@tobiadonadon_</a> · ♥ 719 · <a href="https://x.com/tobiadonadon_/status/2131135023382237526">▶ 影片</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/adamdotnew/status/2120071630139621540"><img src="../assets/gifs/157.gif" width="100%" alt="電子雞：電路板、外殼與渲染"></a><br>
 <b><a href="https://x.com/adamdotnew/status/2120071630139621540">電子雞：電路板、外殼與渲染</a></b><br>
-<sub><a href="https://x.com/adamdotnew">@adamdotnew</a> · ♥ 706 · <a href="https://x.com/adamdotnew/status/2120071630139621540">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/adamdotnew">@adamdotnew</a> · ♥ 705 · <a href="https://x.com/adamdotnew/status/2120071630139621540">▶ 影片</a></sub><br>
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/zh-tw/prompts/?w=a-tamagotchi-pcb-enclosure-and-render&ref=gh"><b>✨ 取得提示詞</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/alightinastorm/status/2120010936584945922"><img src="../assets/gifs/074.gif" width="100%" alt="AAA 等級 three.js 籃球"></a><br>
 <b><a href="https://x.com/alightinastorm/status/2120010936584945922">AAA 等級 three.js 籃球</a></b><br>
@@ -652,8 +666,6 @@
 <sub>輸入一個字元，它就變成即時流動的墨水，還有聲音。</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/zh-tw/prompts/?w=ink-letters&ref=gh"><b>✨ 取得提示詞</b></a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/kevin_t_ngo/status/2120308118127309173"><img src="../assets/gifs/166.gif" width="100%" alt="90 年代穀片廣告"></a><br>
 <b><a href="https://x.com/kevin_t_ngo/status/2120308118127309173">90 年代穀片廣告</a></b><br>
@@ -661,10 +673,12 @@
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/zh-tw/prompts/?w=a-90s-cereal-commercial&ref=gh"><b>✨ 取得提示詞</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/nikosolenne/status/2122497144976261202"><img src="../assets/gifs/342.gif" width="100%" alt="來自一個你會想雇來當設計師的模型的網站設計"></a><br>
 <b><a href="https://x.com/nikosolenne/status/2122497144976261202">來自一個你會想雇來當設計師的模型的網站設計</a></b><br>
-<sub><a href="https://x.com/nikosolenne">@nikosolenne</a> · ♥ 676 · <a href="https://x.com/nikosolenne/status/2122497144976261202">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/nikosolenne">@nikosolenne</a> · ♥ 675 · <a href="https://x.com/nikosolenne/status/2122497144976261202">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -674,8 +688,6 @@
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/zh-tw/prompts/?w=a-looping-short-made-in-blender&ref=gh"><b>✨ 取得提示詞</b></a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/KanaWorks_AI/status/2120098607382880627"><img src="../assets/gifs/159.gif" width="100%" alt="37 秒不剪接飛越無盡地形"></a><br>
 <b><a href="https://x.com/KanaWorks_AI/status/2120098607382880627">37 秒不剪接飛越無盡地形</a></b><br>
@@ -683,6 +695,8 @@
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/zh-tw/prompts/?w=37-second-uncut-flight-over-endless-terrain&ref=gh"><b>✨ 取得提示詞</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/theo/status/2120104895646937409"><img src="../assets/gifs/075.gif" width="100%" alt="變成設計稿的資料管線文件"></a><br>
 <b><a href="https://x.com/theo/status/2120104895646937409">變成設計稿的資料管線文件</a></b><br>
@@ -697,8 +711,6 @@
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/zh-tw/prompts/?w=claude-logo-animation&ref=gh"><b>✨ 取得提示詞</b></a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/lemomo_ai/status/2120118194409193682"><img src="../assets/gifs/103.gif" width="100%" alt="午夜的圖書館"></a><br>
 <b><a href="https://x.com/lemomo_ai/status/2120118194409193682">午夜的圖書館</a></b><br>
@@ -706,10 +718,12 @@
 <sub>24,000 頁書頁飛向空中。</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/zh-tw/prompts/?w=a-library-at-midnight&ref=gh"><b>✨ 取得提示詞</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/PhotoGarrido/status/2122292866894680476"><img src="../assets/gifs/322.gif" width="100%" alt="Houdini 瀑布基準測試"></a><br>
 <b><a href="https://x.com/PhotoGarrido/status/2122292866894680476">Houdini 瀑布基準測試</a></b><br>
-<sub><a href="https://x.com/PhotoGarrido">@PhotoGarrido</a> · ♥ 615 · <a href="https://x.com/PhotoGarrido/status/2122292866894680476">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/PhotoGarrido">@PhotoGarrido</a> · ♥ 616 · <a href="https://x.com/PhotoGarrido/status/2122292866894680476">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -719,8 +733,6 @@
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/zh-tw/prompts/?w=three-js-brush-stroke-shader-breakdown&ref=gh"><b>✨ 取得提示詞</b></a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/kevin_t_ngo/status/2120540964909711415"><img src="../assets/gifs/167.gif" width="100%" alt="動畫節目片頭"></a><br>
 <b><a href="https://x.com/kevin_t_ngo/status/2120540964909711415">動畫節目片頭</a></b><br>
@@ -728,34 +740,30 @@
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/zh-tw/prompts/?w=an-animated-show-intro&ref=gh"><b>✨ 取得提示詞</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/MrTacticalX/status/2120342453807157720"><img src="../assets/gifs/161.gif" width="100%" alt="Blender 裡的機械鍵盤，連打字都有"></a><br>
 <b><a href="https://x.com/MrTacticalX/status/2120342453807157720">Blender 裡的機械鍵盤，連打字都有</a></b><br>
-<sub><a href="https://x.com/MrTacticalX">@MrTacticalX</a> · ♥ 562 · <a href="https://x.com/MrTacticalX/status/2120342453807157720">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/MrTacticalX">@MrTacticalX</a> · ♥ 561 · <a href="https://x.com/MrTacticalX/status/2120342453807157720">▶ 影片</a></sub><br>
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/zh-tw/prompts/?w=a-mechanical-keyboard-in-blender-typing-included&ref=gh"><b>✨ 取得提示詞</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/dom_scholz/status/2119933150025363661"><img src="../assets/gifs/072.gif" width="100%" alt="Opus 5.5 vs Fable 5.2"></a><br>
 <b><a href="https://x.com/dom_scholz/status/2119933150025363661">Opus 5.5 vs Fable 5.2</a></b><br>
-<sub><a href="https://x.com/dom_scholz">@dom_scholz</a> · ♥ 558 · <a href="https://x.com/dom_scholz/status/2119933150025363661">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/dom_scholz">@dom_scholz</a> · ♥ 559 · <a href="https://x.com/dom_scholz/status/2119933150025363661">▶ 影片</a></sub><br>
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/zh-tw/prompts/?w=opus-5-5-vs-fable-5-2&ref=gh"><b>✨ 取得提示詞</b></a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/LongLeRobot/status/2126094850835534049"><img src="../assets/gifs/421.gif" width="100%" alt="把 Fable 5.2 接到 SO-101 機械臂上，給它四支麥克筆，讓它畫黃仁勳；附程式碼和模擬"></a><br>
 <b><a href="https://x.com/LongLeRobot/status/2126094850835534049">把 Fable 5.2 接到 SO-101 機械臂上，給它四支麥克筆，讓它畫黃仁勳；附程式碼和模擬</a></b><br>
 <sub><a href="https://x.com/LongLeRobot">@LongLeRobot</a> · ♥ 554 · <a href="https://x.com/LongLeRobot/status/2126094850835534049">▶ 影片</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/tobiadonadon_/status/2131135023382237526"><img src="../assets/gifs/503.gif" width="100%" alt="用 Nano Banana 3 和 Fable 5.2 做的分層照片網頁"></a><br>
-<b><a href="https://x.com/tobiadonadon_/status/2131135023382237526">用 Nano Banana 3 和 Fable 5.2 做的分層照片網頁</a></b><br>
-<sub>🆕 · <a href="https://x.com/tobiadonadon_">@tobiadonadon_</a> · ♥ 547 · <a href="https://x.com/tobiadonadon_/status/2131135023382237526">▶ 影片</a></sub><br>
-
-</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/thomaszhou_/status/2120389154970509666"><img src="../assets/gifs/162.gif" width="100%" alt="「Beauty」：一句話生成的短片"></a><br>
 <b><a href="https://x.com/thomaszhou_/status/2120389154970509666">「Beauty」：一句話生成的短片</a></b><br>
@@ -763,12 +771,10 @@
 <br>
 <sub><a href="https://x.com/thomaszhou_/status/2120389154970509666">📝 作者公開的提示詞（免費）</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/MengTo/status/2120316203738829180"><img src="../assets/gifs/196.gif" width="100%" alt="在 Blender 重現的 three.js 公寓"></a><br>
 <b><a href="https://x.com/MengTo/status/2120316203738829180">在 Blender 重現的 three.js 公寓</a></b><br>
-<sub><a href="https://x.com/MengTo">@MengTo</a> · ♥ 518 · <a href="https://x.com/MengTo/status/2120316203738829180">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/MengTo">@MengTo</a> · ♥ 519 · <a href="https://x.com/MengTo/status/2120316203738829180">▶ 影片</a></sub><br>
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/zh-tw/prompts/?w=a-three-js-apartment-recreated-in-blender&ref=gh"><b>✨ 取得提示詞</b></a></sub>
 </td>
@@ -778,6 +784,8 @@
 <sub><a href="https://x.com/rileybrown">@rileybrown</a> · ♥ 502 · <a href="https://x.com/rileybrown/status/2119973951027724385">▶ 影片</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/oalanicolas/status/2120266468780585456"><img src="../assets/gifs/163.gif" width="100%" alt="尚未蓋好的房子的導覽"></a><br>
 <b><a href="https://x.com/oalanicolas/status/2120266468780585456">尚未蓋好的房子的導覽</a></b><br>
@@ -785,8 +793,6 @@
 <br>
 <sub><a href="https://x.com/oalanicolas/status/2120266468780585456">📝 作者公開的提示詞（免費）</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/seiiiiiiiiiiru/status/2121724395354018201"><img src="../assets/gifs/296.gif" width="100%" alt="Claude x Blender 動作捕捉"></a><br>
 <b><a href="https://x.com/seiiiiiiiiiiru/status/2121724395354018201">Claude x Blender 動作捕捉</a></b><br>
@@ -800,14 +806,14 @@
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/zh-tw/prompts/?w=realistic-3d-farm-game-pure-code-3-prompts&ref=gh"><b>✨ 取得提示詞</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/MartinOesterhel/status/2120464036030517525"><img src="../assets/gifs/283.gif" width="100%" alt="土壤質地三角圖的預告片"></a><br>
 <b><a href="https://x.com/MartinOesterhel/status/2120464036030517525">土壤質地三角圖的預告片</a></b><br>
-<sub><a href="https://x.com/MartinOesterhel">@MartinOesterhel</a> · ♥ 488 · <a href="https://x.com/MartinOesterhel/status/2120464036030517525">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/MartinOesterhel">@MartinOesterhel</a> · ♥ 489 · <a href="https://x.com/MartinOesterhel/status/2120464036030517525">▶ 影片</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/jeanalexandre_b/status/2120783430606840084"><img src="../assets/gifs/287.gif" width="100%" alt="用 10 萬個色點重畫一張照片，只用程式碼"></a><br>
 <b><a href="https://x.com/jeanalexandre_b/status/2120783430606840084">用 10 萬個色點重畫一張照片，只用程式碼</a></b><br>
@@ -820,20 +826,14 @@
 <sub><a href="https://x.com/gavinpurcell">@gavinpurcell</a> · ♥ 476 · <a href="https://x.com/gavinpurcell/status/2121407421465985382">▶ 影片</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/semichenkko/status/2119960596951236675"><img src="../assets/gifs/094.gif" width="100%" alt="漂浮在空中的 1886 年紐約"></a><br>
 <b><a href="https://x.com/semichenkko/status/2119960596951236675">漂浮在空中的 1886 年紐約</a></b><br>
 <sub><a href="https://x.com/semichenkko">@semichenkko</a> · ♥ 475 · <a href="https://x.com/semichenkko/status/2119960596951236675">▶ 影片</a></sub><br>
 <br>
 <sub><a href="https://x.com/semichenkko/status/2119960596951236675">📝 作者公開的提示詞（免費）</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/Stefan_3D_AI/status/2131301826431705456"><img src="../assets/gifs/504.gif" width="100%" alt="一張照片不到兩小時變成帶臉部表情綁定的 MetaHuman"></a><br>
-<b><a href="https://x.com/Stefan_3D_AI/status/2131301826431705456">一張照片不到兩小時變成帶臉部表情綁定的 MetaHuman</a></b><br>
-<sub>🆕 · <a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a> · ♥ 473 · <a href="https://x.com/Stefan_3D_AI/status/2131301826431705456">▶ 影片</a></sub><br>
-
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Stefan_3D_AI/status/2120773803869659150"><img src="../assets/gifs/244.gif" width="100%" alt="6 分鐘從提示做出無縫 PBR 材質"></a><br>
@@ -874,7 +874,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/amrnth0/status/2120849097871810973"><img src="../assets/gifs/284.gif" width="100%" alt="用動畫解說 Railway 遭駭事件"></a><br>
 <b><a href="https://x.com/amrnth0/status/2120849097871810973">用動畫解說 Railway 遭駭事件</a></b><br>
-<sub><a href="https://x.com/amrnth0">@amrnth0</a> · ♥ 458 · <a href="https://x.com/amrnth0/status/2120849097871810973">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/amrnth0">@amrnth0</a> · ♥ 459 · <a href="https://x.com/amrnth0/status/2120849097871810973">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -962,15 +962,15 @@
 <sub><a href="https://fablelist.000ooo.ooo/zh-tw/prompts/?w=a-stylized-mmo-world-in-a-day&ref=gh"><b>✨ 取得提示詞</b></a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/Formulasearch/status/2124831184358445175"><img src="../assets/gifs/400.gif" width="100%" alt="指揮 Fable 和 Astra 做出的數位孿生城市沙盤"></a><br>
-<b><a href="https://x.com/Formulasearch/status/2124831184358445175">指揮 Fable 和 Astra 做出的數位孿生城市沙盤</a></b><br>
-<sub><a href="https://x.com/Formulasearch">@Formulasearch</a> · ♥ 356 · <a href="https://x.com/Formulasearch/status/2124831184358445175">▶ 影片</a></sub><br>
+<a href="https://x.com/nakazakifam/status/2129361295195635842"><img src="../assets/gifs/479.gif" width="100%" alt="低成本、能即時對話的動漫角色化身，不用影片模型"></a><br>
+<b><a href="https://x.com/nakazakifam/status/2129361295195635842">低成本、能即時對話的動漫角色化身，不用影片模型</a></b><br>
+<sub><a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 356 · <a href="https://x.com/nakazakifam/status/2129361295195635842">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/nakazakifam/status/2129361295195635842"><img src="../assets/gifs/479.gif" width="100%" alt="低成本、能即時對話的動漫角色化身，不用影片模型"></a><br>
-<b><a href="https://x.com/nakazakifam/status/2129361295195635842">低成本、能即時對話的動漫角色化身，不用影片模型</a></b><br>
-<sub><a href="https://x.com/nakazakifam">@nakazakifam</a> · ♥ 355 · <a href="https://x.com/nakazakifam/status/2129361295195635842">▶ 影片</a></sub><br>
+<a href="https://x.com/Formulasearch/status/2124831184358445175"><img src="../assets/gifs/400.gif" width="100%" alt="指揮 Fable 和 Astra 做出的數位孿生城市沙盤"></a><br>
+<b><a href="https://x.com/Formulasearch/status/2124831184358445175">指揮 Fable 和 Astra 做出的數位孿生城市沙盤</a></b><br>
+<sub><a href="https://x.com/Formulasearch">@Formulasearch</a> · ♥ 355 · <a href="https://x.com/Formulasearch/status/2124831184358445175">▶ 影片</a></sub><br>
 
 </td>
 </tr>
@@ -978,7 +978,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/Bhavani_00007/status/2119902204320780676"><img src="../assets/gifs/077.gif" width="100%" alt="火箭發射（Fable vs Opus）"></a><br>
 <b><a href="https://x.com/Bhavani_00007/status/2119902204320780676">火箭發射（Fable vs Opus）</a></b><br>
-<sub><a href="https://x.com/Bhavani_00007">@Bhavani_00007</a> · ♥ 329 · <a href="https://x.com/Bhavani_00007/status/2119902204320780676">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/Bhavani_00007">@Bhavani_00007</a> · ♥ 328 · <a href="https://x.com/Bhavani_00007/status/2119902204320780676">▶ 影片</a></sub><br>
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/zh-tw/prompts/?w=rocket-launch-fable-vs-opus&ref=gh"><b>✨ 取得提示詞</b></a></sub>
 </td>
@@ -1022,7 +1022,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/EvanMilenko/status/2119969113762082931"><img src="../assets/gifs/091.gif" width="100%" alt="劍術對戰遊戲"></a><br>
 <b><a href="https://x.com/EvanMilenko/status/2119969113762082931">劍術對戰遊戲</a></b><br>
-<sub><a href="https://x.com/EvanMilenko">@EvanMilenko</a> · ♥ 286 · <a href="https://x.com/EvanMilenko/status/2119969113762082931">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/EvanMilenko">@EvanMilenko</a> · ♥ 287 · <a href="https://x.com/EvanMilenko/status/2119969113762082931">▶ 影片</a></sub><br>
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/zh-tw/prompts/?w=sword-fighting-game&ref=gh"><b>✨ 取得提示詞</b></a></sub>
 </td>
@@ -1136,7 +1136,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/EvanMilenko/status/2120322640048959503"><img src="../assets/gifs/170.gif" width="100%" alt="Three.js 龍遊戲"></a><br>
 <b><a href="https://x.com/EvanMilenko/status/2120322640048959503">Three.js 龍遊戲</a></b><br>
-<sub><a href="https://x.com/EvanMilenko">@EvanMilenko</a> · ♥ 158 · <a href="https://x.com/EvanMilenko/status/2120322640048959503">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/EvanMilenko">@EvanMilenko</a> · ♥ 159 · <a href="https://x.com/EvanMilenko/status/2120322640048959503">▶ 影片</a></sub><br>
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/zh-tw/prompts/?w=a-dragon-game-in-three-js&ref=gh"><b>✨ 取得提示詞</b></a></sub>
 </td>
@@ -1219,7 +1219,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/charliejhills/status/2120105823737397644"><img src="../assets/gifs/107.gif" width="100%" alt="魔術方塊機器人（Fable vs Opus）"></a><br>
 <b><a href="https://x.com/charliejhills/status/2120105823737397644">魔術方塊機器人（Fable vs Opus）</a></b><br>
-<sub><a href="https://x.com/charliejhills">@charliejhills</a> · ♥ 95 · <a href="https://x.com/charliejhills/status/2120105823737397644">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/charliejhills">@charliejhills</a> · ♥ 94 · <a href="https://x.com/charliejhills/status/2120105823737397644">▶ 影片</a></sub><br>
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/zh-tw/prompts/?w=rubik-s-cube-robot-fable-vs-opus&ref=gh"><b>✨ 取得提示詞</b></a></sub>
 </td>
@@ -1251,7 +1251,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/leppppp1/status/2119960122713899015"><img src="../assets/gifs/112.gif" width="100%" alt="四個模型，同一個文字特效"></a><br>
 <b><a href="https://x.com/leppppp1/status/2119960122713899015">四個模型，同一個文字特效</a></b><br>
-<sub><a href="https://x.com/leppppp1">@leppppp1</a> · ♥ 78 · <a href="https://x.com/leppppp1/status/2119960122713899015">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/leppppp1">@leppppp1</a> · ♥ 79 · <a href="https://x.com/leppppp1/status/2119960122713899015">▶ 影片</a></sub><br>
 <br>
 <sub><a href="https://fablelist.000ooo.ooo/zh-tw/prompts/?w=four-models-one-text-effect&ref=gh"><b>✨ 取得提示詞</b></a></sub>
 </td>
@@ -1288,7 +1288,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/flxrnc/status/2119961301791174720"><img src="../assets/gifs/119.gif" width="100%" alt="發表首日的影片（附提示 PDF）"></a><br>
 <b><a href="https://x.com/flxrnc/status/2119961301791174720">發表首日的影片（附提示 PDF）</a></b><br>
-<sub><a href="https://x.com/flxrnc">@flxrnc</a> · ♥ 43 · <a href="https://x.com/flxrnc/status/2119961301791174720">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/flxrnc">@flxrnc</a> · ♥ 42 · <a href="https://x.com/flxrnc/status/2119961301791174720">▶ 影片</a></sub><br>
 <br>
 <sub><a href="https://x.com/flxrnc/status/2119961301791174720">📝 作者公開的提示詞（免費）</a></sub>
 </td>

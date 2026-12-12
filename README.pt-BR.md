@@ -7,7 +7,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Works](https://img.shields.io/badge/obras-309-6b4eff)](#-jogos)
 [![Demos](https://img.shields.io/badge/demos_em_vídeo-179-ff7a59)](#-demos-em-vídeo)
-[![Links checked](https://img.shields.io/badge/links_conferidos-2026--12--11-2ea44f)](#-contribuir)
+[![Links checked](https://img.shields.io/badge/links_conferidos-2026--12--12-2ea44f)](#-contribuir)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · **Português** · [Français](README.fr.md) · [Deutsch](README.de.md) · [Русский](README.ru.md)
@@ -18,7 +18,7 @@
 
 </div>
 
-309 obras no ar e 179 demos em vídeo feitas com o Claude Fable 5.2, links conferidos em 2026-12-11. Atualizado todo dia; uma ⭐ ajuda.
+309 obras no ar e 179 demos em vídeo feitas com o Claude Fable 5.2, links conferidos em 2026-12-12. Atualizado todo dia; uma ⭐ ajuda.
 
 ## 📑 Conteúdo
 
@@ -68,7 +68,7 @@
 <td width="33%" valign="top">
 <a href="https://www.spawn.co/@j/orrow"><img src="assets/gifs/466.gif" width="100%" alt="Orrow — um mundo aberto feito por 1.600 agentes em uma semana"></a><br>
 <b><a href="https://www.spawn.co/@j/orrow">Orrow — um mundo aberto feito por 1.600 agentes em uma semana</a></b><br>
-<sub><a href="https://x.com/jsnnsa">@jsnnsa</a> · ♥ 7.1k · <a href="https://x.com/jsnnsa/status/2128957518655180985">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/jsnnsa">@jsnnsa</a> · ♥ 7.2k · <a href="https://x.com/jsnnsa/status/2128957518655180985">▶ Vídeo</a></sub><br>
 <sub>Um mundo enorme no navegador construído em uma semana por mais de 1.600 agentes do Fable 5.2. Todos os assets são feitos em código, há centenas de lugares com histórias próprias, leva dezenas de horas para ver tudo e mesmo assim carrega em segundos.</sub>
 </td>
 </tr>
@@ -87,17 +87,16 @@ Publicados nos últimos 3 dias, por curtidas.
 <sub>A primeira abertura de Death Note, 80 segundos e 4.809 quadros, desenhada inteiramente em Python (Skia, NumPy, SciPy) e compilada com FFmpeg, sem recursos externos. O repositório informa um custo de produção de cerca de $5,000.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://kevintngo.github.io/pocketling2/"><img src="assets/gifs/497.gif" width="100%" alt="Pocketling 2 — um bichinho de bolso personalizável"></a><br>
-<b><a href="https://kevintngo.github.io/pocketling2/">Pocketling 2 — um bichinho de bolso personalizável</a></b><br>
-<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 257 · <a href="https://x.com/kevin_t_ngo/status/2130424840687636499">▶ Vídeo</a></sub><br>
-<sub>Um bichinho de bolso personalizável com tela larga de pixels, doze botões de ação e uma corrente de pingentes. Feito com fal, Fable 5.2 e three.js, de código aberto.</sub><br>
-<sub><a href="https://github.com/kevintngo/pocketling2">Código-fonte</a></sub>
+<a href="http://lumbre-game.vercel.app"><img src="assets/gifs/501.gif" width="100%" alt="Lumbre — um side-scroller lento e chuvoso em WebGL puro"></a><br>
+<b><a href="http://lumbre-game.vercel.app">Lumbre — um side-scroller lento e chuvoso em WebGL puro</a></b><br>
+<sub>🆕 · <a href="https://x.com/agrande">@agrande</a> · ♥ 43 · <a href="https://x.com/agrande/status/2131077790426611978">▶ Vídeo</a></sub><br>
+<sub>Um jogo de rolagem lateral tranquilo para jogar no navegador. Sem motor de jogo e sem arquivos de imagem: cada pixel é desenhado por código em WebGL puro, a chuva é sintetizada ao vivo e o jogo inteiro é um único arquivo HTML de 521 KB. Fable 5.2 escreveu todo o código; fal fez a arte de referência e a música.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://kevintngo.github.io/ashgate/"><img src="assets/gifs/493.gif" width="100%" alt="Ashgate — um RPG de ficção científica por turnos"></a><br>
-<b><a href="https://kevintngo.github.io/ashgate/">Ashgate — um RPG de ficção científica por turnos</a></b><br>
-<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 136 · <a href="https://x.com/kevin_t_ngo/status/2130441103069634673">▶ Vídeo</a></sub><br>
-<sub>Um RPG de ficção científica por turnos para jogar no navegador, feito com fal e Fable 5.2.</sub>
+<a href="https://meshy.land/s/DBSgC7"><img src="assets/gifs/502.gif" width="100%" alt="BRICK SIEGE — jogo 3D de destruição de fortalezas de tijolos"></a><br>
+<b><a href="https://meshy.land/s/DBSgC7">BRICK SIEGE — jogo 3D de destruição de fortalezas de tijolos</a></b><br>
+<sub>🆕 · <a href="https://x.com/junchengyan">@junchengyan</a> · ♥ 14 · <a href="https://x.com/junchengyan/status/2130607786925117822">▶ Vídeo</a></sub><br>
+<sub>Um jogo 3D de destruição de tijolos no estilo Angry Birds: destrua fortalezas de tijolos com estilingue, catapulta e canhão e derrube todos os guardas. Código de Fable 5.2 e GPT 6 Astra na plataforma Meshy Agent, com arte das fases gerada proceduralmente.</sub>
 </td>
 </tr>
 </table>
@@ -221,7 +220,7 @@ Publicados nos últimos 3 dias, por curtidas.
 <td width="33%" valign="top">
 <a href="https://meshy.land/g/neon-coast-diy57ugzvugx"><img src="assets/gifs/494.gif" width="100%" alt="Neon Coast — corrida com perseguição policial em uma cidade litorânea"></a><br>
 <b><a href="https://meshy.land/g/neon-coast-diy57ugzvugx">Neon Coast — corrida com perseguição policial em uma cidade litorânea</a></b><br>
-<sub>🆕 · <a href="https://x.com/IndieRoom_">@IndieRoom_</a> · ♥ 1.6k · <a href="https://x.com/IndieRoom_/status/2127679719244181962">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/IndieRoom_">@IndieRoom_</a> · ♥ 1.6k · <a href="https://x.com/IndieRoom_/status/2127679719244181962">▶ Vídeo</a></sub><br>
 <sub>Um jogo de corrida com perseguição policial feito depois do lançamento de GTA 6: uma cidade litorânea, 12 carros, a polícia na sua cola e 3 voltas cronometradas. Feito com Fable 5.2 e Meshy Agent em cerca de 10 horas por 170 dólares, sem modelagem manual.</sub>
 </td>
 <td width="33%" valign="top">
@@ -297,7 +296,7 @@ Publicados nos últimos 3 dias, por curtidas.
 <td width="33%" valign="top">
 <a href="https://www.spawn.co/@j/orrow"><img src="assets/gifs/466.gif" width="100%" alt="Orrow — um mundo aberto feito por 1.600 agentes em uma semana"></a><br>
 <b><a href="https://www.spawn.co/@j/orrow">Orrow — um mundo aberto feito por 1.600 agentes em uma semana</a></b><br>
-<sub><a href="https://x.com/jsnnsa">@jsnnsa</a> · ♥ 7.1k · <a href="https://x.com/jsnnsa/status/2128957518655180985">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/jsnnsa">@jsnnsa</a> · ♥ 7.2k · <a href="https://x.com/jsnnsa/status/2128957518655180985">▶ Vídeo</a></sub><br>
 <sub>Um mundo enorme no navegador construído em uma semana por mais de 1.600 agentes do Fable 5.2. Todos os assets são feitos em código, há centenas de lugares com histórias próprias, leva dezenas de horas para ver tudo e mesmo assim carrega em segundos.</sub>
 </td>
 <td width="33%" valign="top">
@@ -348,7 +347,7 @@ Publicados nos últimos 3 dias, por curtidas.
 <td width="33%" valign="top">
 <a href="https://fable-rome.surge.sh/"><img src="assets/gifs/136.gif" width="100%" alt="Rome, AD 320"></a><br>
 <b><a href="https://fable-rome.surge.sh/">Rome, AD 320</a></b><br>
-<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 973 · <a href="https://x.com/petergostev/status/2120167560700383572">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 972 · <a href="https://x.com/petergostev/status/2120167560700383572">▶ Vídeo</a></sub><br>
 <sub>Um prompt, Fable 5.2 (Max) rodando a noite toda, US$ 2.618.</sub><br>
 <sub><a href="https://x.com/petergostev/status/2120167560700383572">📝 Prompt do criador (grátis)</a></sub>
 </td>
@@ -370,7 +369,7 @@ Publicados nos últimos 3 dias, por curtidas.
 <td width="33%" valign="top">
 <a href="http://exponential.scottsun.io"><img src="assets/gifs/422.gif" width="100%" alt="Exponential — uma nave espacial em primeira pessoa no navegador"></a><br>
 <b><a href="http://exponential.scottsun.io">Exponential — uma nave espacial em primeira pessoa no navegador</a></b><br>
-<sub><a href="https://x.com/scottstts">@scottstts</a> · ♥ 807 · <a href="https://x.com/scottstts/status/2126411782411427883">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/scottstts">@scottstts</a> · ♥ 806 · <a href="https://x.com/scottstts/status/2126411782411427883">▶ Vídeo</a></sub><br>
 <sub>Uma experiência de nave espacial em 3D e primeira pessoa cuja base foi criada pelo Fable 5.2 e que neon continuou aprimorando. Feita com WebGPU, iluminação baseada em física e acústica espacial, permite explorar uma nave fotorrealista completa de dentro para fora.</sub>
 </td>
 <td width="33%" valign="top">
@@ -384,7 +383,7 @@ Publicados nos últimos 3 dias, por curtidas.
 <td width="33%" valign="top">
 <a href="https://patch.gg/play/blendi/the-blue-hour"><img src="assets/gifs/387.gif" width="100%" alt="The Blue Hour — uma cidade art déco à noite"></a><br>
 <b><a href="https://patch.gg/play/blendi/the-blue-hour">The Blue Hour — uma cidade art déco à noite</a></b><br>
-<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 663 · <a href="https://x.com/BlendiByl/status/2124439671006748853">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 664 · <a href="https://x.com/BlendiByl/status/2124439671006748853">▶ Vídeo</a></sub><br>
 <sub>Uma cena 3D no estilo art déco da série animada do Batman, toda desenhada em código. Código aberto.</sub>
 </td>
 <td width="33%" valign="top">
@@ -616,13 +615,13 @@ Publicados nos últimos 3 dias, por curtidas.
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/4P1urBdptp6gWiJo3R6Vpv"><img src="assets/gifs/333.gif" width="100%" alt="Sampler de vídeo breakcore"></a><br>
 <b><a href="https://claude.ai/artifact/4P1urBdptp6gWiJo3R6Vpv">Sampler de vídeo breakcore</a></b><br>
-<sub><a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 546 · <a href="https://x.com/parhelion318/status/2122723067533398064">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/parhelion318">@parhelion318</a> · ♥ 547 · <a href="https://x.com/parhelion318/status/2122723067533398064">▶ Vídeo</a></sub><br>
 <sub>Um sampler no navegador que pica clipes de vídeo e os reorganiza em ritmos de breakcore.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://www.bubbbly.com/christmas-cards"><img src="assets/gifs/315.gif" width="100%" alt="Christmas Cards: cartões de Natal interativos"></a><br>
 <b><a href="https://www.bubbbly.com/christmas-cards">Christmas Cards: cartões de Natal interativos</a></b><br>
-<sub><a href="https://x.com/ann_nnng">@ann_nnng</a> · ♥ 490 · <a href="https://x.com/ann_nnng/status/2122283549000712249">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/ann_nnng">@ann_nnng</a> · ♥ 491 · <a href="https://x.com/ann_nnng/status/2122283549000712249">▶ Vídeo</a></sub><br>
 <sub>Um conjunto de cartões de Natal interativos, como um gato de cachecol vermelho no parapeito da janela vendo a neve cair.</sub>
 </td>
 <td width="33%" valign="top">
@@ -644,14 +643,14 @@ Publicados nos últimos 3 dias, por curtidas.
 <td width="33%" valign="top">
 <a href="https://gsplan.org"><img src="assets/gifs/206.gif" width="100%" alt="Vista dos assentos do Galatasaray"></a><br>
 <b><a href="https://gsplan.org">Vista dos assentos do Galatasaray</a></b><br>
-<sub><a href="https://x.com/molenbeek84">@molenbeek84</a> · ♥ 428 · <a href="https://x.com/molenbeek84/status/2120847639411331097">Post</a></sub><br>
+<sub><a href="https://x.com/molenbeek84">@molenbeek84</a> · ♥ 429 · <a href="https://x.com/molenbeek84/status/2120847639411331097">Post</a></sub><br>
 <sub>Veja a vista do campo de cada setor do RAMS Park antes de comprar o ingresso.</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/pt/prompts/?w=galatasaray-seat-view&ref=gh"><b>✨ Pegue o prompt</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://guizang.ai"><img src="assets/gifs/469.gif" width="100%" alt="Guizang — um site pessoal"></a><br>
 <b><a href="https://guizang.ai">Guizang — um site pessoal</a></b><br>
-<sub><a href="https://x.com/op7418">@op7418</a> · ♥ 404 · <a href="https://x.com/op7418/status/2129473465493471252">Post</a></sub><br>
+<sub><a href="https://x.com/op7418">@op7418</a> · ♥ 403 · <a href="https://x.com/op7418/status/2129473465493471252">Post</a></sub><br>
 <sub>Um designer e criador refez seu site pessoal principalmente com Fable 5.2, Google Neon e Opus 5.5, com assets do Jimeng CLI e do Tripo CLI e dados do seu projeto pessoal de memória para Agent.</sub>
 </td>
 </tr>
@@ -711,13 +710,13 @@ Publicados nos últimos 3 dias, por curtidas.
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/mechanical-moon"><img src="assets/gifs/336.gif" width="100%" alt="Mechanical Moon"></a><br>
 <b><a href="https://github.com/Leonxlnx/mechanical-moon">Mechanical Moon</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 359 · <a href="https://x.com/LexnLin/status/2122823164635881853">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 360 · <a href="https://x.com/LexnLin/status/2122823164635881853">▶ Vídeo</a></sub><br>
 <sub>Um filme procedural de 45 segundos no Blender: uma lua rachada com uma megaestrutura dourada de relojoaria dentro, construída só com scripts Python e renderizada no EEVEE.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/castle-cinematic"><img src="assets/gifs/302.gif" width="100%" alt="Castle Cinematic"></a><br>
 <b><a href="https://github.com/Leonxlnx/castle-cinematic">Castle Cinematic</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 328 · <a href="https://x.com/LexnLin/status/2122112228522623459">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 329 · <a href="https://x.com/LexnLin/status/2122112228522623459">▶ Vídeo</a></sub><br>
 <sub>Um filme de 45 segundos em 4K de um castelo gótico no alto de um penhasco ao pôr do sol. Cada quadro vem de cerca de 9.000 linhas de Python no Blender, sem assets 3D nem texturas.</sub>
 </td>
 <td width="33%" valign="top">
@@ -957,7 +956,7 @@ Os criadores postaram um vídeo, mas não um link. Clique na prévia para ver o 
 <td width="33%" valign="top">
 <a href="https://x.com/Stefan_3D_AI/status/2129510365717565648"><img src="assets/gifs/477.gif" width="100%" alt="Um buggy-banheira dirigível no Unity sem nenhuma experiência em Unity"></a><br>
 <b><a href="https://x.com/Stefan_3D_AI/status/2129510365717565648">Um buggy-banheira dirigível no Unity sem nenhuma experiência em Unity</a></b><br>
-<sub><a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a> · ♥ 2.8k · <a href="https://x.com/Stefan_3D_AI/status/2129510365717565648">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a> · ♥ 3.1k · <a href="https://x.com/Stefan_3D_AI/status/2129510365717565648">▶ Vídeo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

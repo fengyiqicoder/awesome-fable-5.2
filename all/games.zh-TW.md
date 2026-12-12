@@ -121,7 +121,7 @@
 <td width="33%" valign="top">
 <a href="https://meshy.land/g/neon-coast-diy57ugzvugx"><img src="../assets/gifs/494.gif" width="100%" alt="Neon Coast — 海濱小鎮的警匪追車賽車"></a><br>
 <b><a href="https://meshy.land/g/neon-coast-diy57ugzvugx">Neon Coast — 海濱小鎮的警匪追車賽車</a></b><br>
-<sub>🆕 · <a href="https://x.com/IndieRoom_">@IndieRoom_</a> · ♥ 1.6k · <a href="https://x.com/IndieRoom_/status/2127679719244181962">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/IndieRoom_">@IndieRoom_</a> · ♥ 1.6k · <a href="https://x.com/IndieRoom_/status/2127679719244181962">▶ 影片</a></sub><br>
 <sub>GTA 6 發售後做的警匪追車賽車：海濱小鎮、12 輛車、警察緊追在後、3 圈計時。用 Fable 5.2 和 Meshy Agent 做了約 10 小時、花了 170 美元，沒有手工建模。</sub>
 </td>
 <td width="33%" valign="top">
@@ -200,7 +200,7 @@
 <td width="33%" valign="top">
 <a href="https://noclipepe.pages.dev/chase"><img src="../assets/gifs/406.gif" width="100%" alt="Red Clay Chase — 紅土路上的警匪追車"></a><br>
 <b><a href="https://noclipepe.pages.dev/chase">Red Clay Chase — 紅土路上的警匪追車</a></b><br>
-<sub><a href="https://x.com/noclipepe">@noclipepe</a> · ♥ 867 · <a href="https://x.com/noclipepe/status/2124805085393813586">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/noclipepe">@noclipepe</a> · ♥ 865 · <a href="https://x.com/noclipepe/status/2124805085393813586">▶ 影片</a></sub><br>
 <sub>GTA 風格的警匪追車，瀏覽器打開就能玩。沒用遊戲引擎，也沒用任何素材。作者說 Fable 5.2 花了 2.5 小時、115 美元。</sub><br>
 <sub><a href="https://github.com/noclipepe/red-clay-chase">原始碼</a></sub>
 </td>
@@ -209,13 +209,13 @@
 <td width="33%" valign="top">
 <a href="https://patch.gg/play/blendi/solar"><img src="../assets/gifs/323.gif" width="100%" alt="Solar：可以飛來飛去的迷你太陽系"></a><br>
 <b><a href="https://patch.gg/play/blendi/solar">Solar：可以飛來飛去的迷你太陽系</a></b><br>
-<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 801 · <a href="https://x.com/BlendiByl/status/2122673770607591855">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 802 · <a href="https://x.com/BlendiByl/status/2122673770607591855">▶ 影片</a></sub><br>
 <sub>靈感來自 Outer Wilds：真實的軌道與重力，行星之間一路不中斷地飛行，每顆星球都由程式碼畫出。開源。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/MXxb36zKgN261ckbGhmNin"><img src="../assets/gifs/002.gif" width="100%" alt="Three Games（Saltline · The Clockmaker's Heart · Tidewright）"></a><br>
 <b><a href="https://claude.ai/artifact/MXxb36zKgN261ckbGhmNin">Three Games（Saltline · The Clockmaker's Heart · Tidewright）</a></b><br>
-<sub><a href="https://x.com/felixrieseberg">@felixrieseberg</a> · ♥ 799 · <a href="https://x.com/vineerpasam/status/2119955306096857145">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/felixrieseberg">@felixrieseberg</a> · ♥ 800 · <a href="https://x.com/vineerpasam/status/2119955306096857145">▶ 影片</a></sub><br>
 <sub>由 Felix Rieseberg 署名：「所有遊戲皆以 Claude Fable 5.2 製作。初稿，無人工回饋。」發表當天轉發最多的連結。</sub><br>
 <sub><a href="https://claude.ai/artifact/6MjtQjf4ee1ZZjEpafaEpa">The Clockmaker's Heart</a> · <a href="https://claude.ai/artifact/JTgyEMn7sn1q2riWrMb7D4">Tidewright</a></sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/zh-tw/prompts/?w=three-games-saltline-the-clockmaker-s-heart-tidewright&ref=gh"><b>✨ 取得提示詞</b></a></sub>
@@ -245,7 +245,7 @@
 <td width="33%" valign="top">
 <a href="https://aphelion.pplx.app"><img src="../assets/gifs/439.gif" width="100%" alt="Aphelion Station — 受 Quake 3 啟發的競技場射擊遊戲"></a><br>
 <b><a href="https://aphelion.pplx.app">Aphelion Station — 受 Quake 3 啟發的競技場射擊遊戲</a></b><br>
-<sub><a href="https://x.com/AravSrinivas">@AravSrinivas</a> · ♥ 699 · <a href="https://x.com/AravSrinivas/status/2127435993674641499">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/AravSrinivas">@AravSrinivas</a> · ♥ 700 · <a href="https://x.com/AravSrinivas/status/2127435993674641499">▶ 影片</a></sub><br>
 <sub>瀏覽器競技場射擊：在太空站裡一路打倒武裝守衛，殺到露天甲板，有四種能量武器。電漿彈、軌道砲光束、火箭尾跡、電弧閃電和發光的焦痕全是即時著色器。在 Perplexity 的多 Agent 模式下製作，Fable 5.2 擔任總指揮、Gemini Neon 擔任子 Agent，花費約 $1240。</sub>
 </td>
 </tr>
@@ -275,7 +275,7 @@
 <td width="33%" valign="top">
 <a href="https://benchmarks.zzz.link/drifting-game/2026-11-30/"><img src="../assets/gifs/449.gif" width="100%" alt="Snowdrift — 高速甩尾賽車遊戲"></a><br>
 <b><a href="https://benchmarks.zzz.link/drifting-game/2026-11-30/">Snowdrift — 高速甩尾賽車遊戲</a></b><br>
-<sub><a href="https://x.com/ExponentLabs_">@ExponentLabs_</a> · ♥ 559 · <a href="https://x.com/ExponentLabs_/status/2127326828301894088">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/ExponentLabs_">@ExponentLabs_</a> · ♥ 557 · <a href="https://x.com/ExponentLabs_/status/2127326828301894088">▶ 影片</a></sub><br>
 <sub>在雪地賽道上高速競速、甩尾的遊戲，電腦和手機瀏覽器都能玩。用 Claude Code 和 Fable 5.2 做的。</sub>
 </td>
 <td width="33%" valign="top">
@@ -296,13 +296,13 @@
 <td width="33%" valign="top">
 <a href="https://kengoworks.itch.io/dawnlings"><img src="../assets/gifs/344.gif" width="100%" alt="Dawnlings — 傾斜山谷，讓糰子滾起來"></a><br>
 <b><a href="https://kengoworks.itch.io/dawnlings">Dawnlings — 傾斜山谷，讓糰子滾起來</a></b><br>
-<sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 488 · <a href="https://x.com/kevin_t_ngo/status/2122969346935017497">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 487 · <a href="https://x.com/kevin_t_ngo/status/2122969346935017497">▶ 影片</a></sub><br>
 <sub>致敬 LocoRoco 的瀏覽器遊戲：傾斜地面，讓愛睏的小糰子滾動、分裂、合體，把山谷喚醒成彩色。音效和概念圖用 fal 生成。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://tesana.com/game/getting-there"><img src="../assets/gifs/442.gif" width="100%" alt="Getting There — 一個小孩、一隻狗和漫長回家路的繪本遊戲"></a><br>
 <b><a href="https://tesana.com/game/getting-there">Getting There — 一個小孩、一隻狗和漫長回家路的繪本遊戲</a></b><br>
-<sub><a href="https://x.com/Rubzem">@Rubzem</a> · ♥ 484 · <a href="https://x.com/Rubzem/status/2127489547328233732">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/Rubzem">@Rubzem</a> · ♥ 485 · <a href="https://x.com/Rubzem/status/2127489547328233732">▶ 影片</a></sub><br>
 <sub>帶手繪質感的平靜 2D 遊戲，5 小時從零做出。新增 11 個章節，包括馬丘比丘、泰姬瑪哈陵、長城、金字塔、里約、蝴蝶森林和聖誕市集。你看到和聽到的一切都由 AI 製作。</sub>
 </td>
 <td width="33%" valign="top">
@@ -361,14 +361,14 @@
 <td width="33%" valign="top">
 <a href="https://unsung-vale.vercel.app/"><img src="../assets/gifs/262.gif" width="100%" alt="Unsung Vale — 開放世界 RPG"></a><br>
 <b><a href="https://unsung-vale.vercel.app/">Unsung Vale — 開放世界 RPG</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 303 · <a href="https://x.com/LexnLin/status/2121253191748669705">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 304 · <a href="https://x.com/LexnLin/status/2121253191748669705">▶ 影片</a></sub><br>
 <sub>第三人稱開放世界 RPG 展示。沒有素材：畫面上的一切都由程式碼做成。</sub><br>
 <sub><a href="https://github.com/Leonxlnx/unsung-vale">原始碼</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://dread-and-district.netlify.app"><img src="../assets/gifs/130.gif" width="100%" alt="Dread & District"></a><br>
 <b><a href="https://dread-and-district.netlify.app">Dread & District</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 301 · <a href="https://x.com/emollick/status/2120248525254742318">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 300 · <a href="https://x.com/emollick/status/2120248525254742318">▶ 影片</a></sub><br>
 <sub>一款「有溫度」的奇幻運輸模擬：一段模糊的描述，接著一群 Agent 為美術、世界觀與笑點爭論不休。好的物流能擊敗邪惡。</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/zh-tw/prompts/?w=dread-district&ref=gh"><b>✨ 取得提示詞</b></a></sub>
 </td>
@@ -402,6 +402,13 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://kevintngo.github.io/pocketling2/"><img src="../assets/gifs/497.gif" width="100%" alt="Pocketling 2 — 可自訂的口袋寵物"></a><br>
+<b><a href="https://kevintngo.github.io/pocketling2/">Pocketling 2 — 可自訂的口袋寵物</a></b><br>
+<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 259 · <a href="https://x.com/kevin_t_ngo/status/2130424840687636499">▶ 影片</a></sub><br>
+<sub>可自訂的口袋寵物，有寬螢幕像素畫面、十二顆動作按鍵和一串吊飾。用 fal、Fable 5.2 和 three.js 製作，已開源。</sub><br>
+<sub><a href="https://github.com/kevintngo/pocketling2">原始碼</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/amirmushichge/worm-rider"><img src="../assets/gifs/015.gif" width="100%" alt="Worm Rider"></a><br>
 <b><a href="https://github.com/amirmushichge/worm-rider">Worm Rider</a></b><br>
 <sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 257 · <a href="https://x.com/AmirMushich/status/2119937977426338283">▶ 影片</a></sub><br>
@@ -409,16 +416,9 @@
 <sub><a href="https://fablelist.000ooo.ooo/zh-tw/prompts/?w=worm-rider&ref=gh"><b>✨ 取得提示詞</b></a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://kevintngo.github.io/pocketling2/"><img src="../assets/gifs/497.gif" width="100%" alt="Pocketling 2 — 可自訂的口袋寵物"></a><br>
-<b><a href="https://kevintngo.github.io/pocketling2/">Pocketling 2 — 可自訂的口袋寵物</a></b><br>
-<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 257 · <a href="https://x.com/kevin_t_ngo/status/2130424840687636499">▶ 影片</a></sub><br>
-<sub>可自訂的口袋寵物，有寬螢幕像素畫面、十二顆動作按鍵和一串吊飾。用 fal、Fable 5.2 和 three.js 製作，已開源。</sub><br>
-<sub><a href="https://github.com/kevintngo/pocketling2">原始碼</a></sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://sanwan.ai/games/xingyun-moba/"><img src="../assets/gifs/256.gif" width="100%" alt="Starfall — 瀏覽器 MOBA"></a><br>
 <b><a href="https://sanwan.ai/games/xingyun-moba/">Starfall — 瀏覽器 MOBA</a></b><br>
-<sub><a href="https://x.com/FuSheng_0306">@FuSheng_0306</a> · ♥ 251 · <a href="https://x.com/FuSheng_0306/status/2121237878097207583">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/FuSheng_0306">@FuSheng_0306</a> · ♥ 252 · <a href="https://x.com/FuSheng_0306/status/2121237878097207583">▶ 影片</a></sub><br>
 <sub>一則提示、約 20 小時的 Fable 5.2：五名英雄、一名真人玩家與 NPC。</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/zh-tw/prompts/?w=starfall-a-browser-moba&ref=gh"><b>✨ 取得提示詞</b></a></sub>
 </td>
@@ -449,14 +449,14 @@
 <td width="33%" valign="top">
 <a href="https://noclipepe.pages.dev/dino"><img src="../assets/gifs/011.gif" width="100%" alt="Rambo Dino"></a><br>
 <b><a href="https://noclipepe.pages.dev/dino">Rambo Dino</a></b><br>
-<sub><a href="https://x.com/noclipepe">@noclipepe</a> · ♥ 182 · <a href="https://x.com/noclipepe/status/2119927838321328577">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/noclipepe">@noclipepe</a> · ♥ 181 · <a href="https://x.com/noclipepe/status/2119927838321328577">▶ 影片</a></sub><br>
 <sub>重新打造的 Chrome 小恐龍遊戲。並與 Opus 5.5、Gemini 4 Carbon、GPT-6 Astra 比較。</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/zh-tw/prompts/?w=rambo-dino&ref=gh"><b>✨ 取得提示詞</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://kevintngo.github.io/pocketling/"><img src="../assets/gifs/496.gif" width="100%" alt="Pocketling — 向塔麻可吉致敬的電子寵物"></a><br>
 <b><a href="https://kevintngo.github.io/pocketling/">Pocketling — 向塔麻可吉致敬的電子寵物</a></b><br>
-<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 179 · <a href="https://x.com/kevin_t_ngo/status/2130233460816248933">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 180 · <a href="https://x.com/kevin_t_ngo/status/2130233460816248933">▶ 影片</a></sub><br>
 <sub>向塔麻可吉致敬的電子寵物，直接在瀏覽器裡養。用 Fable 5.2 和 three.js 製作，已開源。</sub><br>
 <sub><a href="https://github.com/kevintngo/pocketling">原始碼</a></sub>
 </td>
@@ -508,7 +508,7 @@
 <td width="33%" valign="top">
 <a href="https://patch.gg/play/blendi/kickoff"><img src="../assets/gifs/418.gif" width="100%" alt="KICKOFF — 跑在瀏覽器裡的火箭聯盟"></a><br>
 <b><a href="https://patch.gg/play/blendi/kickoff">KICKOFF — 跑在瀏覽器裡的火箭聯盟</a></b><br>
-<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 149 · <a href="https://x.com/BlendiByl/status/2126219474768740761">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 148 · <a href="https://x.com/BlendiByl/status/2126219474768740761">▶ 影片</a></sub><br>
 <sub>用 Fable 5.2 做的火箭聯盟式足球車遊戲，跑在瀏覽器裡，手感做得很足，而且開源。</sub>
 </td>
 </tr>
@@ -539,7 +539,7 @@
 <td width="33%" valign="top">
 <a href="https://kevintngo.github.io/ashgate/"><img src="../assets/gifs/493.gif" width="100%" alt="Ashgate — 科幻回合制 RPG"></a><br>
 <b><a href="https://kevintngo.github.io/ashgate/">Ashgate — 科幻回合制 RPG</a></b><br>
-<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 136 · <a href="https://x.com/kevin_t_ngo/status/2130441103069634673">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 139 · <a href="https://x.com/kevin_t_ngo/status/2130441103069634673">▶ 影片</a></sub><br>
 <sub>可以直接在瀏覽器裡玩的科幻回合制 RPG，用 fal 和 Fable 5.2 做的。</sub>
 </td>
 <td width="33%" valign="top">
@@ -782,7 +782,7 @@
 <td width="33%" valign="top">
 <a href="http://lumbre-game.vercel.app"><img src="../assets/gifs/501.gif" width="100%" alt="Lumbre — 以原生 WebGL 寫成的雨中慢步調橫向卷軸遊戲"></a><br>
 <b><a href="http://lumbre-game.vercel.app">Lumbre — 以原生 WebGL 寫成的雨中慢步調橫向卷軸遊戲</a></b><br>
-<sub>🆕 · <a href="https://x.com/agrande">@agrande</a> · ♥ 41 · <a href="https://x.com/agrande/status/2131077790426611978">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/agrande">@agrande</a> · ♥ 43 · <a href="https://x.com/agrande/status/2131077790426611978">▶ 影片</a></sub><br>
 <sub>在瀏覽器裡玩的慢步調橫向卷軸遊戲。沒有遊戲引擎，也沒有圖片檔：每個像素都由原生 WebGL 程式碼繪出，雨聲即時合成，整個遊戲就是一個 521 KB 的 HTML 檔。程式碼全由 Fable 5.2 撰寫；參考美術和音樂由 fal 製作。</sub>
 </td>
 <td width="33%" valign="top">
@@ -1006,26 +1006,26 @@
 <sub><a href="https://fablelist.000ooo.ooo/zh-tw/prompts/?w=silicon-seduction&ref=gh"><b>✨ 取得提示詞</b></a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://snowrealm.yivano.com"><img src="../assets/gifs/486.gif" width="100%" alt="Snow Realm — 3D 聖誕小鎮"></a><br>
+<b><a href="https://snowrealm.yivano.com">Snow Realm — 3D 聖誕小鎮</a></b><br>
+<sub><a href="https://x.com/yanchuanlab">@yanchuanlab</a> · ♥ 12 · <a href="https://x.com/yanchuanlab/status/2129932310640574687">▶ 影片</a></sub><br>
+<sub>坐著麋鹿雪橇飛過極光下的雪谷，看一場煙火秀，再把一句祝福變成煙火送給朋友。用 Fable 5.2 和 Gemini Neon 花 12 天做成。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://www.aigameshare.com/games/island-god-game?play=1&mode=fullscreen"><img src="../assets/gifs/232.gif" width="100%" alt="Handful: Island God"></a><br>
 <b><a href="https://www.aigameshare.com/games/island-god-game?play=1&mode=fullscreen">Handful: Island God</a></b><br>
 <sub><a href="https://x.com/_nilni">@_nilni</a> · ♥ 11 · <a href="https://x.com/_nilni/status/2120639452146250153">▶ 影片</a></sub><br>
 <sub>扮演神明，引導小圓點走向光明。</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/zh-tw/prompts/?w=handful-island-god&ref=gh"><b>✨ 取得提示詞</b></a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://wavedash.com/games/reef-dive"><img src="../assets/gifs/252.gif" width="100%" alt="Reef Dive"></a><br>
 <b><a href="https://wavedash.com/games/reef-dive">Reef Dive</a></b><br>
 <sub><a href="https://x.com/boona11">@boona11</a> · ♥ 11 · <a href="https://x.com/boona11/status/2120886837422195123">▶ 影片</a></sub><br>
 <sub>作者把這款 three.js 潛水遊戲交給 Fable 5.2 一天，讓它變得像規模大得多的遊戲。</sub><br>
 <sub><a href="https://fablelist.000ooo.ooo/zh-tw/prompts/?w=reef-dive&ref=gh"><b>✨ 取得提示詞</b></a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://snowrealm.yivano.com"><img src="../assets/gifs/486.gif" width="100%" alt="Snow Realm — 3D 聖誕小鎮"></a><br>
-<b><a href="https://snowrealm.yivano.com">Snow Realm — 3D 聖誕小鎮</a></b><br>
-<sub><a href="https://x.com/yanchuanlab">@yanchuanlab</a> · ♥ 11 · <a href="https://x.com/yanchuanlab/status/2129932310640574687">▶ 影片</a></sub><br>
-<sub>坐著麋鹿雪橇飛過極光下的雪谷，看一場煙火秀，再把一句祝福變成煙火送給朋友。用 Fable 5.2 和 Gemini Neon 花 12 天做成。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://aashishgtbit.github.io/PaletteRider/"><img src="../assets/gifs/275.gif" width="100%" alt="PaletteRider — 騎車穿越名畫"></a><br>
